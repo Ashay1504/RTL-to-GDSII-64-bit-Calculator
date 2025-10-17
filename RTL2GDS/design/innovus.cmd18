@@ -1,0 +1,48 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Sun Oct 12 04:20:53 2025                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v25.11-s102_1 (64bit) 08/27/2025 13:03 (Linux 4.18.0-305.el8.x86_64)
+#@(#)CDS: NanoRoute 25.11-s102_1 NR250730-0928/25_11-UB (database version 18.20.674) {superthreading v2.20}
+#@(#)CDS: AAE 25.11-s028 (64bit) 08/27/2025 (Linux 4.18.0-305.el8.x86_64)
+#@(#)CDS: CTE 25.11-s034_1 () Aug 18 2025 08:55:47 ( )
+#@(#)CDS: SYNTECH 25.11-s013_1 () Jul 30 2025 05:18:51 ( )
+#@(#)CDS: CPE v25.11-s029
+#@(#)CDS: IQuantus/TQuantus 24.1.0-s290 (64bit) Sun Jul 20 21:40:56 PDT 2025 (Linux 4.18.0-305.el8.x86_64)
+
+pwd /nethome/user/Physical-Design-Onboarding-Project/RTL2GDS/design
+read_db dbs/postroute.enc_10
+check_drc
+delete_routes -regular_wire_with_drc
+route_design
+check_drc
+route_eco -fix_drc
+check_drc
+route_eco -fix_drc
+check_drc
+set_layer_preference violation -is_visible 1
+gui_select -point {437.49400 1097.27200}
+gui_select -rect {437.08400 1097.37100 437.89900 1097.16500}
+delete_selected_from_floorplan
+set_layer_preference node_module -is_visible 0
+set_layer_preference node_module -is_visible 1
+gui_select -point {437.24500 1097.28400}
+gui_select -point {437.55400 1097.25200}
+gui_select -point {437.43800 1097.24700}
+gui_select -point {436.54300 1097.48100}
+check_drc
+gui_select -point {437.52200 1097.23200}
+gui_select -point {735.72900 1099.14900}
+gui_select -point {735.72900 1099.14900}
+set_layer_preference node_track -is_visible 1
+set_layer_preference node_overlay -is_visible 1
+gui_select -rect {471.44300 1002.41700 505.99000 784.77000}
+check_drc
+gui_select -rect {1348.94100 1346.16200 1262.57300 1304.70500}
+gui_select -point {736.92200 1095.90000}
+gui_select -point {736.85300 1095.72500}
+gui_select -point {736.82400 1095.90000}
+check_drc

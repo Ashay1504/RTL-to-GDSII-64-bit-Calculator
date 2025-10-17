@@ -1,0 +1,8 @@
+**INFO: Starting Blocking QThread with 1 CPU
+   ____________________________________________________________________
+__/ message from Blocking QThread
+*** QThread MetricCollect [begin] (opt_design #1) : mem = 1.5M
+Ending "set_metric_additional_insts" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2845.1M, current mem=2158.9M)
+Ending "set_metric_inst_count_area" (total cpu=0:00:00.1, real=0:00:01.0, peak res=2172.3M, current mem=2164.8M)
+*** QThread MetricCollect [finish] (opt_design #1) : cpu/real = 0:00:01.0/0:00:01.0 (1.0), mem = 72.8M
+_______________________________________________________________________

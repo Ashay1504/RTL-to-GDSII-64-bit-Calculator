@@ -1,0 +1,27 @@
+[10/12 01:16:16      0s] 
+[10/12 01:16:16      0s] Cadence Innovus(TM) Implementation System.
+[10/12 01:16:16      0s] Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+[10/12 01:16:16      0s] 
+[10/12 01:16:16      0s] Version:	v25.11-s102_1, built Wed Aug 27 13:03:08 PDT 2025
+[10/12 01:16:16      0s] Options:	-batch -stylus -log /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/logs/cts.report_postcts -disable_user_startup -execute if {[catch {init_flow  {flow_script {} yaml_script /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/scripts/flow.yaml flow_no_check 0 parent_uuid fd5af270-9fd2-41c1-9921-92469c93cea7 previous_uuid {} top_dir /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design flow_dir ./. status_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/cts.report_postcts_10 metrics_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.metrics.d/cts.report_postcts_10 run_tag {} db {enc /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/cts.enc_10 top_lvl {}} db_is_ref_run 0 branch {} caller_data {group 0 process_branch 3 trunk_process 0 flowtool_hostname ece-rschsrv.ece.gatech.edu flowtool_pid 283702} flow {flow flow:report_postcts tool innovus tool_options -disable_user_startup no_sync 0 sync 0 db {enc dbs/cts.enc_10 top_lvl {}} dir ./. branch {} caller_data {group 0 process_branch 3} include_in_metrics 1 parent_uuid fd5af270-9fd2-41c1-9921-92469c93cea7 after {} defer 0 child_of {flow:flow_current flow:implementation flow:cts}} flow_name flow:report_postcts first_step {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_start} step flow_step:report_start features {} str report_start child_of {flow:flow_current flow:implementation flow:cts}} interactive 0 interactive_run 0 enabled_features {} inject_tcl {} trunk_process 0 aum_upload false tool_options -disable_user_startup overwrite 0 last_step {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_finish} step flow_step:report_finish features {} str report_finish child_of {flow:flow_current flow:implementation flow:cts}} child_of {flow:flow_current flow:implementation flow:cts} log_prefix /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/logs/cts.report_postcts}; run_flow -from {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_start} step flow_step:report_start features {} str report_start child_of {flow:flow_current flow:implementation flow:cts}} -to {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_finish} step flow_step:report_finish features {} str report_finish child_of {flow:flow_current flow:implementation flow:cts}}} msg]} { puts [concat {Tcl error:} $errorInfo]; set fp [open {/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/cts.report_postcts_10} a]; puts $fp {}; puts $fp [list [list script run_tcl status error flow {flow:report_postcts} branch {} flow_working_directory {./.} flow_starting_db {enc /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/cts.enc_10 top_lvl {}} {tool_options} {-disable_user_startup} steps_run [get_db flow_step_canonical_current] msg $msg]]; close $fp; exit 1 }; exit 0 
+[10/12 01:16:16      0s] Date:		Sun Oct 12 01:16:16 2025
+[10/12 01:16:16      0s] Host:		ece-rschsrv.ece.gatech.edu (x86_64 w/Linux 4.18.0-553.69.1.el8_10.x86_64) (22cores*88cpus*Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz 56320KB)
+[10/12 01:16:16      0s] OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+[10/12 01:16:16      0s] 
+[10/12 01:16:16      0s] License:
+[10/12 01:16:16      0s] 		[01:16:16.185721] Configured Lic search path (25.01-s002): 5280@ece-winlic.ece.gatech.edu
+[10/12 01:16:16      0s] 
+[10/12 01:16:16      0s] 		invs	Innovus Implementation System	25.1	checkout succeeded
+[10/12 01:16:16      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[10/12 01:16:17      0s] **ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+[10/12 01:16:17      0s] Type 'man IMPOAX-124' for more detail.
+[10/12 01:16:17      0s] **ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+[10/12 01:16:17      0s] Type 'man IMPOAX-332' for more detail.
+[10/12 01:16:17      0s] INFO: OA features are disabled in this session.
+[10/12 01:16:33     16s] Memory management switch to non-aggressive memory release mode.
+[10/12 01:16:33     16s] 
+[10/12 01:16:33     16s] OS Mmap count monitoring thread starts. Limit of OS Mmap count is 65530
+[10/12 01:16:33     16s] 
+[10/12 01:16:33     16s] 
+[10/12 01:16:33     16s] 
+[10/12 01:16:36     19s] Reset Parastics called with the command setExtractRCMode -reset

@@ -1,0 +1,2942 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v25.11-s102_1, built Wed Aug 27 13:03:08 PDT 2025
+Options:	-stylus 
+Date:		Sat Oct 11 13:44:53 2025
+Host:		ece-rschsrv.ece.gatech.edu (x86_64 w/Linux 4.18.0-553.69.1.el8_10.x86_64) (22cores*88cpus*Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz 56320KB)
+OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+
+License:
+		[13:44:53.185761] Configured Lic search path (25.01-s002): 5280@ece-winlic.ece.gatech.edu
+
+		invs	Innovus Implementation System	25.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+**ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+Type 'man IMPOAX-124' for more detail.
+**ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+Type 'man IMPOAX-332' for more detail.
+INFO: OA features are disabled in this session.
+
+
+Create and set the environment variable TMPDIR to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/innovus_temp_2283268_d65e8a84-b39c-46dd-b64a-db91c473b5d9_ece-rschsrv.ece.gatech.edu_akumar933_jCZR8P.
+
+Change the soft stacksize limit to 0.2%RAM (515 mbytes). Set global soft_stack_size_limit to change the value.
+[INFO] Loading Pegasus 24.13 fill procedures
+Info: Process UID = 2283268 / d65e8a84-b39c-46dd-b64a-db91c473b5d9 / NpIJ5GVqJx
+
+**INFO:  MMMC transition support version v31-84 
+
+@innovus 1> pwd /nethome/user/Physical-Design-Onboarding-Project/RTL2GDS/design
+wrong # args: should be "pwd"
+wrong # args: should be "pwd"
+@innovus 2> innovus -stylus -db dbs/postroute.enc_3
+wrong # args: should be "innovus"
+wrong # args: should be "innovus"
+@innovus 3> read_db dbs/postroute.enc_3
+#% Begin load design ... (date=10/11 13:46:26, mem=2069.6M)
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+AAE_INFO: switching set_db delaycal_enable_si from false to true ...
+AAE_INFO: The setting is changed from false to true in set_db delaycal_enable_si
+**WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+Loading design 'top_lvl' saved by 'Innovus' '25.11-s102_1' on 'Sat Oct 11 13:35:44 2025'.
+**ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+Type 'man IMPOAX-124' for more detail.
+**ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+Type 'man IMPOAX-332' for more detail.
+Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/cadence_sky130/sky130_scl_9T_0.0.5/lib/sky130_tt_1.8_25_nldm.lib' ...
+Read 109 cells in library 'sky130_tt_1.8_25' 
+Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/sram_sky130/lib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib' ...
+Read 1 cells in library 'sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib' 
+ff_v1.98_0C tt_v1.8_25C ss_v1.62_125C
+Nominal_25C
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/libs/lef/sky130_scl_9T.tlef ...
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/libs/lef/sky130_scl_9T.lef ...
+Set DBUPerIGU to M2 pitch 460.
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/libs/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef ...
+**WARN: (IMPLF-200):	Pin 'din0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPLF-201):	Pin 'dout0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/viewDefinition.tcl
+% Begin Load netlist data ... (date=10/11 13:46:30, mem=2094.4M)
+*** Begin netlist parsing (mem=2094.4M) ***
+Created 110 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.v.bin'
+
+*** Memory Usage v#1 (Current mem = 2101.684M, initial mem = 970.164M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2101.7M) ***
+% End Load netlist data ... (date=10/11 13:46:30, total cpu=0:00:00.0, real=0:00:00.0, peak res=2102.0M, current mem=2102.0M)
+Top level cell is top_lvl.
+Hooked 110 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell top_lvl ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 119 modules.
+** info: there are 873 stdCell insts.
+** info: there are 873 stdCell insts with at least one signal pin.
+** info: there are 2 macros.
+
+*** Memory Usage v#1 (Current mem = 2142.012M, initial mem = 970.164M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+Loading preference file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/gui.pref.tcl ...
+**WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+Change floorplan default-technical-site to 'CoreSite'.
+*Info: initialize multi-corner CTS.
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.fp.gz (mem = 2471.2M).
+% Begin Load floorplan data ... (date=10/11 13:46:33, mem=2471.9M)
+*info: reset 1329 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 1025800 1301800)
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+ ... processed partition successfully.
+Reading binary special route file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.fp.spr.gz (Created by Innovus v25.11-s102_1 on Sat Oct 11 13:35:42 2025, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2473.5M, current mem=2473.5M)
+There are 7 nets with weight being set
+There are 7 nets with bottomPreferredRoutingLayer being set
+There are 21 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Delete all existing relative floorplan constraints.
+% End Load floorplan data ... (date=10/11 13:46:33, total cpu=0:00:00.1, real=0:00:00.0, peak res=2474.2M, current mem=2474.2M)
+Reading congestion map file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=10/11 13:46:33, mem=2474.2M)
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=10/11 13:46:33, total cpu=0:00:00.1, real=0:00:00.0, peak res=2476.8M, current mem=2476.8M)
+Loading place ...
+% Begin Load placement data ... (date=10/11 13:46:33, mem=2476.8M)
+Reading placement file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v25.11-s102_1 on Sat Oct 11 13:35:42 2025, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:01.0 mem=2480.4M) ***
+Total net length = 1.518e+05 (1.047e+05 4.705e+04) (ext = 2.801e+04)
+% End Load placement data ... (date=10/11 13:46:34, total cpu=0:00:00.1, real=0:00:01.0, peak res=2480.4M, current mem=2478.1M)
+Reading PG file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.pg.gz, version#2, (Created by Innovus v25.11-s102_1 on       Sat Oct 11 13:35:42 2025)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2478.5M) ***
+% Begin Load routing data ... (date=10/11 13:46:34, mem=2478.4M)
+Reading routing file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.route.gz.
+Reading Innovus routing data (Created by Innovus v25.11-s102_1 on Sat Oct 11 13:35:42 2025 Format: 23.1) ...
+*** Total 1311 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2479.7M) ***
+% End Load routing data ... (date=10/11 13:46:34, total cpu=0:00:00.1, real=0:00:00.0, peak res=2478.7M, current mem=2478.7M)
+Loading Drc markers ...
+... 32 markers are loaded ...
+... 32 geometry drc markers are loaded ...
+... 0 antenna drc markers are loaded ...
+TAT_INFO: ::restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+Reading property file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2482.5M) ***
+Reading dirtyarea snapshot file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.db.da.gz (Create by Innovus v25.11-s102_1 on Sat Oct 11 13:35:43 2025, version: 8).
+ff_v1.98_0C_Nominal_25 tt_v1.8_25C_Nominal_25 ss_v1.62_125C_Nominal_25
+Change floorplan default-technical-site to 'CoreSite'.
+Extraction setup Started for TopCell top_lvl 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Loading preRoute extracted patterns from file '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl.techData.gz' ...
+Completed (cpu: 0:00:00.3 real: 0:00:00.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: tt_v1.8_25C_Nominal_25_func
+    RC-Corner Name        : Nominal_25C
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/libs/mmmc/Nominal_25C/qrcTechFile'
+Initializing multi-corner resistance tables ...
+Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=10/11 13:46:36, mem=2504.0M)
+source /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/top_lvl_power_constraints.tcl
+'set_default_switching_activity' finished successfully.
+% End Load power constraints ... (date=10/11 13:46:36, total cpu=0:00:00.1, real=0:00:00.0, peak res=2527.2M, current mem=2527.2M)
+ff_v1.98_0C_Nominal_25 tt_v1.8_25C_Nominal_25 ss_v1.62_125C_Nominal_25
+% Begin load AAE data ... (date=10/11 13:46:37, mem=2544.2M)
+**WARN: (IMPESI-3505):	set_db delaycal_eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+AAE DB initialization (MEM=2561.355469 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End load AAE data ... (date=10/11 13:46:37, total cpu=0:00:00.6, real=0:00:00.0, peak res=2561.7M, current mem=2561.7M)
+Restoring CCOpt config...
+  Extracting original clock gating for core_clock...
+    clock_tree core_clock contains 90 sinks and 0 clock gates.
+  Extracting original clock gating for core_clock done.
+  The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+  The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+timing_aocv_enable_gba_combine_launch_capture
+timing_enable_backward_compatible_latch_thru_mt_mode
+timing_enable_separate_device_slew_effect_sensitivities
+#% End load design ... (date=10/11 13:46:37, total cpu=0:00:09.0, real=0:00:11.0, peak res=2574.7M, current mem=2566.1M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200           60  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-201           64  Pin '%s' in macro '%s' has no ANTENNADIF...
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   IMPDBTCL-321        15  The attribute '%s' still works but will ...
+WARNING   IMPDB-6501           2  "set_db design_process_node" will be obs...
+WARNING   IMPESI-3505          1  set_db delaycal_eng_%s (default=%s) will...
+ERROR     IMPOAX-124           1  OpenAccess (OA) shared library installat...
+ERROR     IMPOAX-332           1  Failed to initialize OpenAccess (OA) dat...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+*** Message Summary: 148 warning(s), 2 error(s)
+
+0
+@innovus 4> check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 2808.2) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 16 Viols.
+
+ Violation Summary By Layer and Type:
+
+	         MetSpc    Short   Totals
+	met4         15        1       16
+	Totals       15        1       16
+
+ *** End Verify DRC (CPU TIME: 0:00:00.6  ELAPSED TIME: 0:00:03.0  MEM: -0.1M) ***
+
+1
+@innovus 5> set_layer_preference violation -is_visible 1
+@innovus 6> delete_routes -regular_wire_with
+@innovus 7> delete_routes -regular_wire_with_drc
+@innovus 8> route_design
+#% Begin route_design (date=10/11 13:49:10, mem=3082.6M)
+#route_design: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3082.63 (MB), peak = 3131.31 (MB)
+AAE_INFO: Pre Route call back at the beginning of routeDesign
+#**INFO: setDesignMode -flowEffort standard
+#**INFO: setDesignMode -powerEffort none
+**INFO: User settings:
+delaycal_enable_high_fanout                                                         true
+delaycal_enable_ideal_seq_async_pins                                                false
+delaycal_enable_si                                                                  true
+delaycal_eng_enablepreplacedflow                                                    false
+delaycal_ignore_net_load                                                            false
+delaycal_socv_accuracy_mode                                                         low
+setAnalysisMode -monteCarlo                                                         false
+setDelayCalMode -enable_hier_save_restore_flow                                      false
+setDelayCalMode -engine                                                             aae
+design_bottom_routing_layer                                                         met1
+design_flow_effort                                                                  standard
+design_power_effort                                                                 none
+design_process_node                                                                 130
+design_top_routing_layer                                                            met5
+extract_rc_assume_metal_fill                                                        0.0
+extract_rc_coupled                                                                  true
+extract_rc_coupling_cap_threshold                                                   0.4
+extract_rc_engine                                                                   post_route
+extract_rc_net_count_in_memory                                                      100000
+extract_rc_post_route_no_clean_rcdb                                                 true
+extract_rc_pre_place_site_size                                                      4.6
+extract_rc_pre_place_wire_length_slope                                              1.9
+extract_rc_pre_place_wire_length_y0                                                 2.0
+extract_rc_relative_cap_threshold                                                   1.0
+extract_rc_shrink_factor                                                            1.0
+extract_rc_total_cap_threshold                                                      0.0
+extract_design_signature                                                            90348985
+extract_rc_model_file                                                               /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/libs/misc/rc_model.bin
+route_detail_antenna_factor                                                         1.0
+route_detail_post_route_spread_wire                                                 auto
+route_detail_use_lef_pin_taper_rule                                                 true
+route_detail_use_min_spacing_for_blockage                                           auto
+route_exp_design_mode_bottom_routing_layer                                          1
+route_exp_design_mode_top_routing_layer                                             5
+route_exp_import_backside_layer_on_frontside                                        true
+route_extract_third_party_compatible                                                false
+route_global_exp_timing_driven_std_delay                                            37.6
+route_global_exp_timing_driven_use_tif_timing_engine_for_import_design              false
+route_re_insert_filler_cell_list                                                    {FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64}
+route_re_insert_filler_cell_list_from_file                                          false
+route_route_side                                                                    front
+route_strict_honor_route_rule                                                       false
+route_with_si_post_route_fix                                                        false
+setNanoRouteMode -drouteStartIteration                                              0
+setNanoRouteMode -timingEngine                                                      .timing_file_2052123_292b441f-aeb8-4c86-b02f-5b6f3fe88eb2.tif.gz
+setActiveLogicViewMode -keepHighFanoutCriticalInsts                                 false
+getAnalysisMode -monteCarlo                                                         false
+getDelayCalMode -enable_hier_save_restore_flow                                      false
+getDelayCalMode -engine                                                             aae
+getImportMode -config                                                               true
+getHierMode -disableArt                                                             false
+getHierMode -reportPostRouteArtTiming                                               false
+get_power_analysis_mode -honor_net_activity_for_tcf                                 false
+get_power_analysis_mode -honor_sublevel_activity                                    true
+getNanoRouteMode -drouteStartIteration                                              0
+getNanoRouteMode -timingEngine                                                      .timing_file_2052123_292b441f-aeb8-4c86-b02f-5b6f3fe88eb2.tif.gz
+getAnalysisMode -monteCarlo                                                         false
+#**INFO: multi-cut via swapping will be performed after routing.
+#**INFO: All auto set options tuned by route_design will be restored to their original settings on command completion.
+**WARN: (IMPSP-362):	Site 'CoreSite' has one std.Cell height, so ignoring its X-symmetry.
+Type 'man IMPSP-362' for more detail.
+Begin checking placement ... (start mem=3082.9M, init mem=3094.4M)
+*info: Placed = 10777          (Fixed = 8)
+*info: Unplaced = 0           
+Placement Density:100.00%(914140/914140)
+Placement Density (including fixed std cells):100.00%(914140/914140)
+Finished check_place (total: cpu=0:00:00.2, real=0:00:00.0; vio checks: cpu=0:00:00.1, real=0:00:00.0; mem=3097.6M)
+#WARNING (NRIG-87) Timing file ".timing_file_2052123_292b441f-aeb8-4c86-b02f-5b6f3fe88eb2.tif.gz" not found, resetting timing engine to default for this session.
+
+changeUseClockNetStatus Option :  -ignoreSkipRoutingNets -noFixedNetWires 
+*** Changed status on (0) nets in Clock.
+*** End changeUseClockNetStatus (cpu=0:00:00.0, real=0:00:00.0, mem=3098.4M) ***
+#Start route 7 clock and analog nets...
+
+route_global_detail
+
+#Start route_global_detail on Sat Oct 11 13:49:10 2025
+#
+Initializing multi-corner resistance tables ...
+#NanoRoute Version 25.11-s102_1 NR250730-0928/25_11-UB
+#Skip comparing routing design signature in db-snapshot flow
+#Total number of trivial nets (e.g. < 2 pins) = 323 (skipped).
+#Total number of bad nets (internal attribute) = 1 (skipped).
+#Total number of nets with skipped attribute = 999 (skipped).
+#Total number of routable nets = 6.
+#Total number of nets in the design = 1329.
+#1 skipped net do not has any wires.
+#6 routable nets have routed wires.
+#999 skipped nets have only detail routed wires.
+#6 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#No nets have been global routed.
+#Start routing data preparation on Sat Oct 11 13:49:10 2025
+#
+#WARNING (NRDB-2040) Rule LEF_DEFAULT doesn't specify any vias that satisfy all of the area rules for layer met3 
+#Rebuild pin access data for design.
+#WARNING (NRDB-1028) Some option affecting pin access calculation is set by the user. Pin access is to be recalculated. This incurs runtime.
+#Initial pin access analysis.
+#Detail pin access analysis.
+#Done pin access analysis.
+# met1         H   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met2         V   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met3         H   Track-Pitch = 0.6100    Line-2-Via Pitch = 0.6100
+# met4         V   Track-Pitch = 0.6150    Line-2-Via Pitch = 0.6150
+# met5         H   Track-Pitch = 3.6600    Line-2-Via Pitch = 3.2000
+#Bottom routing layer index=1(met1), bottom routing layer for shielding=1(met1), bottom shield layer=1(met1) top shield layer=5(met5)
+#shield_bottom_stripe_layer=1(met1), shield_top_stripe_layer=5(met5)
+#pin_access_rlayer=2(met2) num_routing_layer=5 top_routing_layer=5 top_ripin_layer=5
+#shield_top_dpt_rlayer=-1 top_rlayer=5 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3118.18 (MB), peak = 3152.68 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer met3's pitch = 0.6150.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3128.99 (MB), peak = 3152.68 (MB)
+#
+#Open-net flag of net LTIEHI_NET was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net read was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_addr[7] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_addr[8] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_addr[1] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_addr[0] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_addr[0] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_addr[1] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_addr[4] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_addr[6] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_addr[2] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_addr[3] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_addr[5] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net CTS_4 was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[30] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[31] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[29] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[28] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[25] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[27] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[26] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[24] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[23] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[22] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[21] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[20] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[17] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[19] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[18] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[16] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[62] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[15] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[57] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[60] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[13] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[14] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[56] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[54] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[61] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[63] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[58] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[59] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[55] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[12] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[53] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[11] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[10] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[51] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[9] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[52] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[7] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[8] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[49] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[6] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[46] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[5] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[50] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[47] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[44] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[4] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[3] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[43] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[48] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[45] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[40] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[2] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[41] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[39] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[42] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[1] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[36] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[38] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[32] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net r_data_B[0] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[33] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[35] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[37] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Open-net flag of net w_data[34] was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Finished routing data preparation on Sat Oct 11 13:49:11 2025
+#
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 21.98 (MB)
+#Total memory = 3129.07 (MB)
+#Peak memory = 3152.68 (MB)
+#
+#
+#Start global routing on Sat Oct 11 13:49:11 2025
+#
+#
+#Start global routing initialization on Sat Oct 11 13:49:11 2025
+#
+#Number of eco nets is 0
+#
+#Start global routing data preparation on Sat Oct 11 13:49:11 2025
+#
+#Start routing resource analysis on Sat Oct 11 13:49:11 2025
+#
+#Routing resource analysis is done on Sat Oct 11 13:49:11 2025
+#
+#  Resource Analysis:
+#
+#               Routing  #Avail      #Track     #Total     %Gcell
+#  Layer      Direction   Track     Blocked      Gcell    Blocked
+#  --------------------------------------------------------------
+#  met1           H        1877         952       15651    22.47%
+#  met2           V        1437         792       15651    21.62%
+#  met3           H        1453         663       15651    21.70%
+#  met4           V        1073         594       15651    21.58%
+#  met5           H         232         123       15651    11.74%
+#  --------------------------------------------------------------
+#  Total                   6073      34.15%       78255    19.82%
+#
+#  17 nets (1.28%) with 1 preferred extra spacing.
+#
+#
+#
+#Global routing data preparation is done on Sat Oct 11 13:49:11 2025
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3130.92 (MB), peak = 3152.68 (MB)
+#
+#
+#Global routing initialization is done on Sat Oct 11 13:49:11 2025
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3130.92 (MB), peak = 3152.68 (MB)
+#
+#start global routing iteration 1...
+#WARNING (NRGR-59) Pin clk1 of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1650.2100 445.5300 1650.2900 446.2900 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin clk1 (inst sram_B) of net CTS_4.
+#WARNING (NRGR-62) NET CTS_4 is an open net.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3131.38 (MB), peak = 3152.68 (MB)
+#
+#start global routing iteration 2...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3131.38 (MB), peak = 3152.68 (MB)
+#
+#
+#Total number of trivial nets (e.g. < 2 pins) = 323 (skipped).
+#Total number of bad nets (internal attribute) = 1 (skipped).
+#Total number of nets with skipped attribute = 999 (skipped).
+#Total number of routable nets = 6.
+#Total number of nets in the design = 1329.
+#
+#1 skipped net do not has any wires.
+#6 routable nets have routed wires.
+#999 skipped nets have only detail routed wires.
+#6 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#No nets have been global routed.
+#
+#Routing constraints summary of the whole design:
+#---------------------------------------------------------------
+#        Rules   Pref Extra Space   Avoid Detour   Unconstrained  
+#---------------------------------------------------------------
+#      Default                 17              7             982  
+#---------------------------------------------------------------
+#        Total                 17              7             982  
+#---------------------------------------------------------------
+#
+#
+#  Congestion Analysis: (blocked Gcells are excluded)
+#
+#                 OverCon          
+#                  #Gcell    %Gcell
+#     Layer           (1)   OverCon  Flow/Cap
+#  ----------------------------------------------
+#  met1          0(0.00%)   (0.00%)     0.15  
+#  met2          0(0.00%)   (0.00%)     0.17  
+#  met3          0(0.00%)   (0.00%)     0.12  
+#  met4          0(0.00%)   (0.00%)     0.01  
+#  met5          0(0.00%)   (0.00%)     0.01  
+#  ----------------------------------------------
+#     Total      0(0.00%)   (0.00%)
+#
+#  The worst congested Gcell overcon (routing demand over resource in number of tracks) = 1
+#  Overflow after GR: 0.00% H + 0.00% V
+#
+#Complete Global Routing.
+#There is 1 open net. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    CTS_4  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 6
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |         10|   97|
+#  met2 ( 2V) |        235|   98|
+#  met3 ( 3H) |       2150|   68|
+#  met4 ( 4V) |        671|    0|
+#  met5 ( 5H) |          0|    0|
+#-------------+-----------+-----+
+#  Total      |       3066|  263|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 2433 um.
+#Max overcon = 0 track.
+#Total overcon = 0.00%.
+#Worst layer Gcell overcon rate = 0.00%.
+#
+#Global routing statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 3.00 (MB)
+#Total memory = 3132.07 (MB)
+#Peak memory = 3152.68 (MB)
+#
+#Finished global routing on Sat Oct 11 13:49:11 2025
+#
+#
+#Routing data preparation, pin analysis, global routing and track assignment statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 24.02 (MB)
+#Total memory = 3130.80 (MB)
+#Peak memory = 3152.68 (MB)
+#
+#Start Detail Routing..
+#start initial detail routing ...
+# ECO: 8.70% of the total area was rechecked for DRC, and 0.00% required routing.
+#   number of violations = 0
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3142.66 (MB), peak = 3213.11 (MB)
+#Complete Detail Routing.
+#There is 1 open net. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    CTS_4  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 6
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |         10|   97|
+#  met2 ( 2V) |        235|   98|
+#  met3 ( 3H) |       2150|   68|
+#  met4 ( 4V) |        671|    0|
+#  met5 ( 5H) |          0|    0|
+#-------------+-----------+-----+
+#  Total      |       3066|  263|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 2433 um.
+#Total number of DRC violations = 0
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 11.86 (MB)
+#Total memory = 3142.66 (MB)
+#Peak memory = 3213.11 (MB)
+#route_detail Statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 11.86 (MB)
+#Total memory = 3142.66 (MB)
+#Peak memory = 3213.11 (MB)
+#
+#route_global_detail statistics:
+#Cpu time = 00:00:02
+#Elapsed time = 00:00:02
+#Increased memory = 37.53 (MB)
+#Total memory = 3136.46 (MB)
+#Peak memory = 3213.11 (MB)
+#Number of warnings = 6
+#Total number of warnings = 7
+#Number of fails = 0
+#Total number of fails = 0
+#Complete route_global_detail on Sat Oct 11 13:49:12 2025
+#
+#**INFO: auto set of droutePostRouteSwapVia to multiCut
+
+route_global_detail
+
+#Start route_global_detail on Sat Oct 11 13:49:12 2025
+#
+#Warning: design is detail-routed. Trial route is skipped!
+Initializing multi-corner resistance tables ...
+#NanoRoute Version 25.11-s102_1 NR250730-0928/25_11-UB
+#Total number of trivial nets (e.g. < 2 pins) = 323 (skipped).
+#Total number of bad nets (internal attribute) = 1 (skipped).
+#Total number of routable nets = 1005.
+#Total number of nets in the design = 1329.
+#85 routable nets do not have any wires.
+#1 skipped net do not has any wires.
+#920 routable nets have routed wires.
+#85 nets will be global routed.
+#16 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#Start routing data preparation on Sat Oct 11 13:49:12 2025
+#
+#Initial pin access analysis.
+#Detail pin access analysis.
+#Done pin access analysis.
+# met1         H   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met2         V   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met3         H   Track-Pitch = 0.6100    Line-2-Via Pitch = 0.6100
+# met4         V   Track-Pitch = 0.6150    Line-2-Via Pitch = 0.6150
+# met5         H   Track-Pitch = 3.6600    Line-2-Via Pitch = 3.2000
+#Bottom routing layer index=1(met1), bottom routing layer for shielding=1(met1), bottom shield layer=1(met1) top shield layer=5(met5)
+#shield_bottom_stripe_layer=1(met1), shield_top_stripe_layer=5(met5)
+#pin_access_rlayer=2(met2) num_routing_layer=5 top_routing_layer=5 top_ripin_layer=5
+#shield_top_dpt_rlayer=-1 top_rlayer=5 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3143.26 (MB), peak = 3213.11 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer met3's pitch = 0.6150.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3152.98 (MB), peak = 3213.11 (MB)
+#
+#Open-net flag of net CTS_4 was set in DB in the previous run. It is reset for re-global-routing.
+#
+#Finished routing data preparation on Sat Oct 11 13:49:12 2025
+#
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 17.55 (MB)
+#Total memory = 3152.98 (MB)
+#Peak memory = 3213.11 (MB)
+#
+#
+#Start global routing on Sat Oct 11 13:49:12 2025
+#
+#
+#Start global routing initialization on Sat Oct 11 13:49:12 2025
+#
+#Number of eco nets is 0
+#
+#Start global routing data preparation on Sat Oct 11 13:49:12 2025
+#
+#Start routing resource analysis on Sat Oct 11 13:49:12 2025
+#
+#Routing resource analysis is done on Sat Oct 11 13:49:13 2025
+#
+#  Resource Analysis:
+#
+#               Routing  #Avail      #Track     #Total     %Gcell
+#  Layer      Direction   Track     Blocked      Gcell    Blocked
+#  --------------------------------------------------------------
+#  met1           H        1877         952       15651    22.47%
+#  met2           V        1437         792       15651    21.62%
+#  met3           H        1453         663       15651    21.70%
+#  met4           V        1073         594       15651    21.58%
+#  met5           H         232         123       15651    11.74%
+#  --------------------------------------------------------------
+#  Total                   6073      34.15%       78255    19.82%
+#
+#  17 nets (1.28%) with 1 preferred extra spacing.
+#
+#
+#
+#Global routing data preparation is done on Sat Oct 11 13:49:13 2025
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3154.50 (MB), peak = 3213.11 (MB)
+#
+#
+#Global routing initialization is done on Sat Oct 11 13:49:13 2025
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3154.50 (MB), peak = 3213.11 (MB)
+#
+#start global routing iteration 1...
+#WARNING (NRGR-59) Pin wmask0[0] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1087.1700 30.0500 1087.2500 30.8100 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin wmask0[0] (inst sram_B) of net LTIEHI_NET.
+#WARNING (NRGR-62) NET LTIEHI_NET is an open net.
+#WARNING (NRGR-59) Pin wmask0[1] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1093.9700 30.0500 1094.0500 30.8100 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin wmask0[1] (inst sram_B) of net LTIEHI_NET.
+#WARNING (NRGR-62) NET LTIEHI_NET is an open net.
+#WARNING (NRGR-59) Pin wmask0[2] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1098.7300 30.0500 1098.8100 30.8100 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin wmask0[2] (inst sram_B) of net LTIEHI_NET.
+#WARNING (NRGR-62) NET LTIEHI_NET is an open net.
+#WARNING (NRGR-59) Pin wmask0[3] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1104.8500 30.0500 1104.9300 30.8100 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin wmask0[3] (inst sram_B) of net LTIEHI_NET.
+#WARNING (NRGR-62) NET LTIEHI_NET is an open net.
+#WARNING (NRGR-59) Pin csb1 of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1678.0900 425.8100 1678.8500 425.8900 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin csb1 (inst sram_B) of net read.
+#WARNING (NRGR-62) NET read is an open net.
+#WARNING (NRGR-59) Pin addr1[7] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1612.1300 30.0500 1612.2100 30.8100 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr1[7] (inst sram_B) of net r_addr[7].
+#WARNING (NRGR-62) NET r_addr[7] is an open net.
+#WARNING (NRGR-59) Pin addr1[8] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1612.8100 30.0500 1612.8900 30.8100 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr1[8] (inst sram_B) of net r_addr[8].
+#WARNING (NRGR-62) NET r_addr[8] is an open net.
+#WARNING (NRGR-59) Pin addr1[1] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1588.3300 445.5300 1588.4100 446.2900 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr1[1] (inst sram_B) of net r_addr[1].
+#WARNING (NRGR-62) NET r_addr[1] is an open net.
+#WARNING (NRGR-59) Pin addr1[0] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1594.4500 445.5300 1594.5300 446.2900 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr1[0] (inst sram_B) of net r_addr[0].
+#WARNING (NRGR-62) NET r_addr[0] is an open net.
+#WARNING (NRGR-59) Pin addr0[0] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1076.2900 30.0500 1076.3700 30.8100 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr0[0] (inst sram_B) of net w_addr[0].
+#WARNING (NRGR-62) NET w_addr[0] is an open net.
+#WARNING (NRGR-59) Pin addr0[1] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1081.7300 30.0500 1081.8100 30.8100 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr0[1] (inst sram_B) of net w_addr[1].
+#WARNING (NRGR-62) NET w_addr[1] is an open net.
+#WARNING (NRGR-59) Pin addr1[4] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1678.0900 111.6500 1678.8500 111.7300 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr1[4] (inst sram_B) of net r_addr[4].
+#WARNING (NRGR-62) NET r_addr[4] is an open net.
+#WARNING (NRGR-59) Pin addr1[6] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1678.0900 98.0500 1678.8500 98.1300 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr1[6] (inst sram_B) of net r_addr[6].
+#WARNING (NRGR-62) NET r_addr[6] is an open net.
+#WARNING (NRGR-59) Pin addr1[2] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1678.0900 126.6100 1678.8500 126.6900 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr1[2] (inst sram_B) of net r_addr[2].
+#WARNING (NRGR-62) NET r_addr[2] is an open net.
+#WARNING (NRGR-59) Pin addr1[3] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1678.0900 118.4500 1678.8500 118.5300 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr1[3] (inst sram_B) of net r_addr[3].
+#WARNING (NRGR-62) NET r_addr[3] is an open net.
+#WARNING (NRGR-59) Pin addr1[5] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1678.0900 104.1700 1678.8500 104.2500 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin addr1[5] (inst sram_B) of net r_addr[5].
+#WARNING (NRGR-62) NET r_addr[5] is an open net.
+#WARNING (NRGR-59) Pin clk1 of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1650.2100 445.5300 1650.2900 446.2900 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin clk1 (inst sram_B) of net CTS_4.
+#WARNING (NRGR-62) NET CTS_4 is an open net.
+#WARNING (NRGR-59) Pin dout1[30] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1512.8500 445.5300 1512.9300 446.2900 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin dout1[30] (inst sram_B) of net r_data_B[30].
+#WARNING (NRGR-62) NET r_data_B[30] is an open net.
+#WARNING (NRGR-59) Pin dout1[31] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1526.4500 445.5300 1526.5300 446.2900 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin dout1[31] (inst sram_B) of net r_data_B[31].
+#WARNING (NRGR-62) NET r_data_B[31] is an open net.
+#WARNING (NRGR-59) Pin dout1[29] of instance sram_B (cell sky130_sram_2kbyte_1rw1r_32x512_8,abstract) is not accessible. NanoRoute will continue but the pin is not accessible and will result in an open net. To correct this problem please check the manufacturing grid, placement and pin shape.
+#WARNING (NRGR-178) Internal error in trying to handle out-of-range Pin conn @ ( 1501.2900 445.5300 1501.3700 446.2900 ) in routing scope ( -0.0060 -0.0060 1025.8040 1301.8040 ). Report to Cadence.
+#WARNING (NRGR-58) Open net found. No geo on pin dout1[29] (inst sram_B) of net r_data_B[29].
+#WARNING (NRGR-62) NET r_data_B[29] is an open net.
+#WARNING (EMS-27) Message (NRGR-59) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#WARNING (EMS-27) Message (NRGR-178) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#WARNING (EMS-27) Message (NRGR-58) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#WARNING (EMS-27) Message (NRGR-62) has exceeded the current message display limit of 20.
+#To increase the message display limit, refer to the product command reference manual.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3155.01 (MB), peak = 3213.11 (MB)
+#
+#start global routing iteration 2...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3155.01 (MB), peak = 3213.11 (MB)
+#
+#
+#Total number of trivial nets (e.g. < 2 pins) = 323 (skipped).
+#Total number of bad nets (internal attribute) = 78 (skipped).
+#Total number of routable nets = 928.
+#Total number of nets in the design = 1329.
+#
+#78 skipped nets do not have any wires.
+#928 routable nets have routed wires.
+#16 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#
+#Routed nets constraints summary:
+#-----------------------------
+#        Rules   Unconstrained  
+#-----------------------------
+#      Default               8  
+#-----------------------------
+#        Total               8  
+#-----------------------------
+#
+#Routing constraints summary of the whole design:
+#------------------------------------------------
+#        Rules   Pref Extra Space   Unconstrained  
+#------------------------------------------------
+#      Default                 17             989  
+#------------------------------------------------
+#        Total                 17             989  
+#------------------------------------------------
+#
+#
+#  Congestion Analysis: (blocked Gcells are excluded)
+#
+#                 OverCon          
+#                  #Gcell    %Gcell
+#     Layer           (1)   OverCon  Flow/Cap
+#  ----------------------------------------------
+#  met1          0(0.00%)   (0.00%)     0.15  
+#  met2          0(0.00%)   (0.00%)     0.17  
+#  met3          0(0.00%)   (0.00%)     0.12  
+#  met4          0(0.00%)   (0.00%)     0.01  
+#  met5          0(0.00%)   (0.00%)     0.01  
+#  ----------------------------------------------
+#     Total      0(0.00%)   (0.00%)
+#
+#  The worst congested Gcell overcon (routing demand over resource in number of tracks) = 1
+#  Overflow after GR: 0.00% H + 0.00% V
+#
+#Hotspot report including placement blocked areas
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |      layer     |    max hotspot    |   total hotspot   |            hotspot bbox             |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |     met1(H)    |              1.00 |              2.00 |   728.63    33.12   745.20    49.68 |
+[hotspot] |     met2(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |     met3(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |     met4(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |     met5(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |      worst     |   (met1)     1.00 |   (met1)     2.00 |                                     |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |   all layers   |              0.00 |              0.00 |                                     |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+Local HotSpot Analysis (blockage included) (3d): normalized congestion max/total hotspot area = 0.00/0.00 (area is in unit of 4 std-cell row bins)
+#Complete Global Routing.
+#There are 78 open nets. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    LTIEHI_NET  (9)
+#    read  (3)
+#    r_addr[7]  (3)
+#    r_addr[8]  (3)
+#    r_addr[1]  (3)
+#    r_addr[0]  (3)
+#    w_addr[0]  (3)
+#    w_addr[1]  (3)
+#    r_addr[4]  (3)
+#    r_addr[6]  (3)
+#    r_addr[2]  (3)
+#    r_addr[3]  (3)
+#    r_addr[5]  (3)
+#    CTS_4  (2)
+#    r_data_B[30]  (2)
+#    r_data_B[31]  (2)
+#    r_data_B[29]  (2)
+#    r_data_B[28]  (2)
+#    r_data_B[25]  (2)
+#    r_data_B[27]  (2)
+#    r_data_B[26]  (2)
+#    r_data_B[24]  (2)
+#    r_data_B[23]  (2)
+#    r_data_B[22]  (2)
+#    r_data_B[21]  (2)
+#    r_data_B[20]  (2)
+#    r_data_B[17]  (2)
+#    r_data_B[19]  (2)
+#    r_data_B[18]  (2)
+#    r_data_B[16]  (2)
+#    w_data[62]  (2)
+#    r_data_B[15]  (2)
+#    w_data[57]  (2)
+#    w_data[60]  (2)
+#    r_data_B[13]  (2)
+#    r_data_B[14]  (2)
+#    w_data[56]  (2)
+#    w_data[54]  (2)
+#    w_data[61]  (2)
+#    w_data[63]  (2)
+#    w_data[58]  (2)
+#    w_data[59]  (2)
+#    w_data[55]  (2)
+#    r_data_B[12]  (2)
+#    w_data[53]  (2)
+#    r_data_B[11]  (2)
+#    r_data_B[10]  (2)
+#    w_data[51]  (2)
+#    r_data_B[9]  (2)
+#    w_data[52]  (2)
+#    r_data_B[7]  (2)
+#    r_data_B[8]  (2)
+#    w_data[49]  (2)
+#    r_data_B[6]  (2)
+#    w_data[46]  (2)
+#    r_data_B[5]  (2)
+#    w_data[50]  (2)
+#    w_data[47]  (2)
+#    w_data[44]  (2)
+#    r_data_B[4]  (2)
+#    r_data_B[3]  (2)
+#    w_data[43]  (2)
+#    w_data[48]  (2)
+#    w_data[45]  (2)
+#    w_data[40]  (2)
+#    r_data_B[2]  (2)
+#    w_data[41]  (2)
+#    w_data[39]  (2)
+#    w_data[42]  (2)
+#    r_data_B[1]  (2)
+#    w_data[36]  (2)
+#    w_data[38]  (2)
+#    w_data[32]  (2)
+#    r_data_B[0]  (2)
+#    w_data[33]  (2)
+#    w_data[35]  (2)
+#    w_data[37]  (2)
+#    w_data[34]  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 16
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      31227| 2984|
+#  met2 ( 2V) |      44307| 1569|
+#  met3 ( 3H) |      41895|  372|
+#  met4 ( 4V) |       6263|   51|
+#  met5 ( 5H) |       1799|    0|
+#-------------+-----------+-----+
+#  Total      |     125490| 4976|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 119047 um.
+#Max overcon = 0 track.
+#Total overcon = 0.00%.
+#Worst layer Gcell overcon rate = 0.00%.
+#
+#Global routing statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 3.30 (MB)
+#Total memory = 3156.29 (MB)
+#Peak memory = 3213.11 (MB)
+#
+#Finished global routing on Sat Oct 11 13:49:13 2025
+#
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3155.02 (MB), peak = 3213.11 (MB)
+#Start Track Assignment.
+#Done with 6 horizontal wires in 5 hboxes and 9 vertical wires in 4 hboxes.
+#Done with 0 horizontal wires in 5 hboxes and 0 vertical wires in 4 hboxes.
+#Done with 5 horizontal wires in 5 hboxes and 4 vertical wires in 4 hboxes.
+#
+#Track assignment summary:
+# layer   (wire length)   (overlap)     (long ovlp)	(with obs/pg/clk)  
+#------------------------------------------------------------------------
+# met1           0.00 	  0.00%  	  0.00% 	  0.00%
+# met2           7.62 	  0.00%  	  0.00% 	  0.00%
+# met3         173.97 	  0.17%  	  0.00% 	  0.00%
+# met4          95.54 	119.56%  	  0.00% 	119.56%
+# met5           0.00 	  0.00%  	  0.00% 	  0.00%
+#------------------------------------------------------------------------
+# All         277.13  	 41.33% 	  0.00% 	  0.00%
+#Complete Track Assignment.
+#There are 78 open nets. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    LTIEHI_NET  (9)
+#    read  (3)
+#    r_addr[7]  (3)
+#    r_addr[8]  (3)
+#    r_addr[1]  (3)
+#    r_addr[0]  (3)
+#    w_addr[0]  (3)
+#    w_addr[1]  (3)
+#    r_addr[4]  (3)
+#    r_addr[6]  (3)
+#    r_addr[2]  (3)
+#    r_addr[3]  (3)
+#    r_addr[5]  (3)
+#    CTS_4  (2)
+#    r_data_B[30]  (2)
+#    r_data_B[31]  (2)
+#    r_data_B[29]  (2)
+#    r_data_B[28]  (2)
+#    r_data_B[25]  (2)
+#    r_data_B[27]  (2)
+#    r_data_B[26]  (2)
+#    r_data_B[24]  (2)
+#    r_data_B[23]  (2)
+#    r_data_B[22]  (2)
+#    r_data_B[21]  (2)
+#    r_data_B[20]  (2)
+#    r_data_B[17]  (2)
+#    r_data_B[19]  (2)
+#    r_data_B[18]  (2)
+#    r_data_B[16]  (2)
+#    w_data[62]  (2)
+#    r_data_B[15]  (2)
+#    w_data[57]  (2)
+#    w_data[60]  (2)
+#    r_data_B[13]  (2)
+#    r_data_B[14]  (2)
+#    w_data[56]  (2)
+#    w_data[54]  (2)
+#    w_data[61]  (2)
+#    w_data[63]  (2)
+#    w_data[58]  (2)
+#    w_data[59]  (2)
+#    w_data[55]  (2)
+#    r_data_B[12]  (2)
+#    w_data[53]  (2)
+#    r_data_B[11]  (2)
+#    r_data_B[10]  (2)
+#    w_data[51]  (2)
+#    r_data_B[9]  (2)
+#    w_data[52]  (2)
+#    r_data_B[7]  (2)
+#    r_data_B[8]  (2)
+#    w_data[49]  (2)
+#    r_data_B[6]  (2)
+#    w_data[46]  (2)
+#    r_data_B[5]  (2)
+#    w_data[50]  (2)
+#    w_data[47]  (2)
+#    w_data[44]  (2)
+#    r_data_B[4]  (2)
+#    r_data_B[3]  (2)
+#    w_data[43]  (2)
+#    w_data[48]  (2)
+#    w_data[45]  (2)
+#    w_data[40]  (2)
+#    r_data_B[2]  (2)
+#    w_data[41]  (2)
+#    w_data[39]  (2)
+#    w_data[42]  (2)
+#    r_data_B[1]  (2)
+#    w_data[36]  (2)
+#    w_data[38]  (2)
+#    w_data[32]  (2)
+#    r_data_B[0]  (2)
+#    w_data[33]  (2)
+#    w_data[35]  (2)
+#    w_data[37]  (2)
+#    w_data[34]  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 16
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      31227| 2984|
+#  met2 ( 2V) |      44307| 1569|
+#  met3 ( 3H) |      41901|  372|
+#  met4 ( 4V) |       6260|   51|
+#  met5 ( 5H) |       1799|    0|
+#-------------+-----------+-----+
+#  Total      |     125493| 4976|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 119047 um.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3155.26 (MB), peak = 3213.11 (MB)
+#
+#number of short segments in preferred routing layers
+#	
+#	
+#
+#Routing data preparation, pin analysis, global routing and track assignment statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 19.82 (MB)
+#Total memory = 3155.26 (MB)
+#Peak memory = 3213.11 (MB)
+#Start reading timing information from file .timing_file_2283268_d65e8a84-b39c-46dd-b64a-db91c473b5d9.tif.gz ...
+#WARNING (NRCM-25) File .timing_file_2283268_d65e8a84-b39c-46dd-b64a-db91c473b5d9.tif.gz does not exist.
+#WARNING (NRDB-187) Cannot open file .timing_file_2283268_d65e8a84-b39c-46dd-b64a-db91c473b5d9.tif.gz.
+#WARNING (NRDB-121) No slack were found on nets, SI driven not effective.
+#
+#Start Detail Routing..
+#start initial detail routing ...
+#   number of violations = 10
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      1|     1|      2|
+#  met4   |      2|     6|      8|
+#  Totals |      3|     7|     10|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3160.84 (MB), peak = 3231.27 (MB)
+#start 1st optimization iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     16|     1|     17|
+#  Totals |     16|     1|     17|
+#---------+-------+------+-------+
+#
+#    number of process antenna violations = 6
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3163.24 (MB), peak = 3231.27 (MB)
+#start 2nd optimization iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     16|     1|     17|
+#  Totals |     16|     1|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3162.75 (MB), peak = 3231.27 (MB)
+#start 3rd optimization iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     16|     1|     17|
+#  Totals |     16|     1|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3162.79 (MB), peak = 3231.27 (MB)
+#start 4th optimization iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     16|     1|     17|
+#  Totals |     16|     1|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3162.56 (MB), peak = 3231.27 (MB)
+#start 5th optimization iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     16|     1|     17|
+#  Totals |     16|     1|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3162.59 (MB), peak = 3231.27 (MB)
+#start 6th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3162.90 (MB), peak = 3248.34 (MB)
+#start 7th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3163.48 (MB), peak = 3254.24 (MB)
+#start 8th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3162.73 (MB), peak = 3254.24 (MB)
+#start 9th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3162.66 (MB), peak = 3254.24 (MB)
+#start 10th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3163.70 (MB), peak = 3254.24 (MB)
+#start 11th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3163.09 (MB), peak = 3254.24 (MB)
+#start 12th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3162.99 (MB), peak = 3254.24 (MB)
+#start 13th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3163.23 (MB), peak = 3255.79 (MB)
+#start 14th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3162.97 (MB), peak = 3255.79 (MB)
+#start 15th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3162.66 (MB), peak = 3255.79 (MB)
+#start 16th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3163.20 (MB), peak = 3255.86 (MB)
+#start 17th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3164.18 (MB), peak = 3262.82 (MB)
+#start 18th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3164.04 (MB), peak = 3262.82 (MB)
+#start 19th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3163.74 (MB), peak = 3262.82 (MB)
+#start 20th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3163.59 (MB), peak = 3262.82 (MB)
+#start 21th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3164.29 (MB), peak = 3262.82 (MB)
+#start 22th optimization iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3164.29 (MB), peak = 3262.82 (MB)
+#Complete Detail Routing.
+#There are 78 open nets. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    LTIEHI_NET  (9)
+#    read  (3)
+#    r_addr[7]  (3)
+#    r_addr[8]  (3)
+#    r_addr[1]  (3)
+#    r_addr[0]  (3)
+#    w_addr[0]  (3)
+#    w_addr[1]  (3)
+#    r_addr[4]  (3)
+#    r_addr[6]  (3)
+#    r_addr[2]  (3)
+#    r_addr[3]  (3)
+#    r_addr[5]  (3)
+#    CTS_4  (2)
+#    r_data_B[30]  (2)
+#    r_data_B[31]  (2)
+#    r_data_B[29]  (2)
+#    r_data_B[28]  (2)
+#    r_data_B[25]  (2)
+#    r_data_B[27]  (2)
+#    r_data_B[26]  (2)
+#    r_data_B[24]  (2)
+#    r_data_B[23]  (2)
+#    r_data_B[22]  (2)
+#    r_data_B[21]  (2)
+#    r_data_B[20]  (2)
+#    r_data_B[17]  (2)
+#    r_data_B[19]  (2)
+#    r_data_B[18]  (2)
+#    r_data_B[16]  (2)
+#    w_data[62]  (2)
+#    r_data_B[15]  (2)
+#    w_data[57]  (2)
+#    w_data[60]  (2)
+#    r_data_B[13]  (2)
+#    r_data_B[14]  (2)
+#    w_data[56]  (2)
+#    w_data[54]  (2)
+#    w_data[61]  (2)
+#    w_data[63]  (2)
+#    w_data[58]  (2)
+#    w_data[59]  (2)
+#    w_data[55]  (2)
+#    r_data_B[12]  (2)
+#    w_data[53]  (2)
+#    r_data_B[11]  (2)
+#    r_data_B[10]  (2)
+#    w_data[51]  (2)
+#    r_data_B[9]  (2)
+#    w_data[52]  (2)
+#    r_data_B[7]  (2)
+#    r_data_B[8]  (2)
+#    w_data[49]  (2)
+#    r_data_B[6]  (2)
+#    w_data[46]  (2)
+#    r_data_B[5]  (2)
+#    w_data[50]  (2)
+#    w_data[47]  (2)
+#    w_data[44]  (2)
+#    r_data_B[4]  (2)
+#    r_data_B[3]  (2)
+#    w_data[43]  (2)
+#    w_data[48]  (2)
+#    w_data[45]  (2)
+#    w_data[40]  (2)
+#    r_data_B[2]  (2)
+#    w_data[41]  (2)
+#    w_data[39]  (2)
+#    w_data[42]  (2)
+#    r_data_B[1]  (2)
+#    w_data[36]  (2)
+#    w_data[38]  (2)
+#    w_data[32]  (2)
+#    r_data_B[0]  (2)
+#    w_data[33]  (2)
+#    w_data[35]  (2)
+#    w_data[37]  (2)
+#    w_data[34]  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 16
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      31227| 2984|
+#  met2 ( 2V) |      44323| 1569|
+#  met3 ( 3H) |      41865|  372|
+#  met4 ( 4V) |       6196|   67|
+#  met5 ( 5H) |       1849|    0|
+#-------------+-----------+-----+
+#  Total      |     125460| 4992|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 119047 um.
+#Total number of DRC violations = 16
+#Cpu time = 00:00:14
+#Elapsed time = 00:00:14
+#Increased memory = 8.21 (MB)
+#Total memory = 3163.47 (MB)
+#Peak memory = 3262.82 (MB)
+#
+#start routing for process antenna violation fix ...
+#- start antenna fix number of process antenna vio = 2.
+#- start antenna fix number of net violated process antenna rule = 2.
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3161.86 (MB), peak = 3262.82 (MB)
+#
+#There are 78 open nets. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    LTIEHI_NET  (9)
+#    read  (3)
+#    r_addr[7]  (3)
+#    r_addr[8]  (3)
+#    r_addr[1]  (3)
+#    r_addr[0]  (3)
+#    w_addr[0]  (3)
+#    w_addr[1]  (3)
+#    r_addr[4]  (3)
+#    r_addr[6]  (3)
+#    r_addr[2]  (3)
+#    r_addr[3]  (3)
+#    r_addr[5]  (3)
+#    CTS_4  (2)
+#    r_data_B[30]  (2)
+#    r_data_B[31]  (2)
+#    r_data_B[29]  (2)
+#    r_data_B[28]  (2)
+#    r_data_B[25]  (2)
+#    r_data_B[27]  (2)
+#    r_data_B[26]  (2)
+#    r_data_B[24]  (2)
+#    r_data_B[23]  (2)
+#    r_data_B[22]  (2)
+#    r_data_B[21]  (2)
+#    r_data_B[20]  (2)
+#    r_data_B[17]  (2)
+#    r_data_B[19]  (2)
+#    r_data_B[18]  (2)
+#    r_data_B[16]  (2)
+#    w_data[62]  (2)
+#    r_data_B[15]  (2)
+#    w_data[57]  (2)
+#    w_data[60]  (2)
+#    r_data_B[13]  (2)
+#    r_data_B[14]  (2)
+#    w_data[56]  (2)
+#    w_data[54]  (2)
+#    w_data[61]  (2)
+#    w_data[63]  (2)
+#    w_data[58]  (2)
+#    w_data[59]  (2)
+#    w_data[55]  (2)
+#    r_data_B[12]  (2)
+#    w_data[53]  (2)
+#    r_data_B[11]  (2)
+#    r_data_B[10]  (2)
+#    w_data[51]  (2)
+#    r_data_B[9]  (2)
+#    w_data[52]  (2)
+#    r_data_B[7]  (2)
+#    r_data_B[8]  (2)
+#    w_data[49]  (2)
+#    r_data_B[6]  (2)
+#    w_data[46]  (2)
+#    r_data_B[5]  (2)
+#    w_data[50]  (2)
+#    w_data[47]  (2)
+#    w_data[44]  (2)
+#    r_data_B[4]  (2)
+#    r_data_B[3]  (2)
+#    w_data[43]  (2)
+#    w_data[48]  (2)
+#    w_data[45]  (2)
+#    w_data[40]  (2)
+#    r_data_B[2]  (2)
+#    w_data[41]  (2)
+#    w_data[39]  (2)
+#    w_data[42]  (2)
+#    r_data_B[1]  (2)
+#    w_data[36]  (2)
+#    w_data[38]  (2)
+#    w_data[32]  (2)
+#    r_data_B[0]  (2)
+#    w_data[33]  (2)
+#    w_data[35]  (2)
+#    w_data[37]  (2)
+#    w_data[34]  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 16
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      31227| 2984|
+#  met2 ( 2V) |      44323| 1569|
+#  met3 ( 3H) |      41846|  378|
+#  met4 ( 4V) |       6201|   69|
+#  met5 ( 5H) |       1867|    0|
+#-------------+-----------+-----+
+#  Total      |     125464| 5000|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 119047 um.
+#Total number of DRC violations = 16
+#Total number of process antenna violations = 1
+#Total number of net violated process antenna rule = 1
+#
+#
+#start delete and reroute for process antenna violation fix ...
+#- start antenna fix number of process antenna vio = 1.
+#- start antenna fix number of net violated process antenna rule = 1.
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3161.07 (MB), peak = 3262.82 (MB)
+#There are 78 open nets. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    LTIEHI_NET  (9)
+#    read  (3)
+#    r_addr[7]  (3)
+#    r_addr[8]  (3)
+#    r_addr[1]  (3)
+#    r_addr[0]  (3)
+#    w_addr[0]  (3)
+#    w_addr[1]  (3)
+#    r_addr[4]  (3)
+#    r_addr[6]  (3)
+#    r_addr[2]  (3)
+#    r_addr[3]  (3)
+#    r_addr[5]  (3)
+#    CTS_4  (2)
+#    r_data_B[30]  (2)
+#    r_data_B[31]  (2)
+#    r_data_B[29]  (2)
+#    r_data_B[28]  (2)
+#    r_data_B[25]  (2)
+#    r_data_B[27]  (2)
+#    r_data_B[26]  (2)
+#    r_data_B[24]  (2)
+#    r_data_B[23]  (2)
+#    r_data_B[22]  (2)
+#    r_data_B[21]  (2)
+#    r_data_B[20]  (2)
+#    r_data_B[17]  (2)
+#    r_data_B[19]  (2)
+#    r_data_B[18]  (2)
+#    r_data_B[16]  (2)
+#    w_data[62]  (2)
+#    r_data_B[15]  (2)
+#    w_data[57]  (2)
+#    w_data[60]  (2)
+#    r_data_B[13]  (2)
+#    r_data_B[14]  (2)
+#    w_data[56]  (2)
+#    w_data[54]  (2)
+#    w_data[61]  (2)
+#    w_data[63]  (2)
+#    w_data[58]  (2)
+#    w_data[59]  (2)
+#    w_data[55]  (2)
+#    r_data_B[12]  (2)
+#    w_data[53]  (2)
+#    r_data_B[11]  (2)
+#    r_data_B[10]  (2)
+#    w_data[51]  (2)
+#    r_data_B[9]  (2)
+#    w_data[52]  (2)
+#    r_data_B[7]  (2)
+#    r_data_B[8]  (2)
+#    w_data[49]  (2)
+#    r_data_B[6]  (2)
+#    w_data[46]  (2)
+#    r_data_B[5]  (2)
+#    w_data[50]  (2)
+#    w_data[47]  (2)
+#    w_data[44]  (2)
+#    r_data_B[4]  (2)
+#    r_data_B[3]  (2)
+#    w_data[43]  (2)
+#    w_data[48]  (2)
+#    w_data[45]  (2)
+#    w_data[40]  (2)
+#    r_data_B[2]  (2)
+#    w_data[41]  (2)
+#    w_data[39]  (2)
+#    w_data[42]  (2)
+#    r_data_B[1]  (2)
+#    w_data[36]  (2)
+#    w_data[38]  (2)
+#    w_data[32]  (2)
+#    r_data_B[0]  (2)
+#    w_data[33]  (2)
+#    w_data[35]  (2)
+#    w_data[37]  (2)
+#    w_data[34]  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 16
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      31227| 2984|
+#  met2 ( 2V) |      44323| 1569|
+#  met3 ( 3H) |      41863|  380|
+#  met4 ( 4V) |       6204|   67|
+#  met5 ( 5H) |       1849|    0|
+#-------------+-----------+-----+
+#  Total      |     125465| 5000|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 119047 um.
+#Total number of DRC violations = 16
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#
+#There are 78 open nets. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    LTIEHI_NET  (9)
+#    read  (3)
+#    r_addr[7]  (3)
+#    r_addr[8]  (3)
+#    r_addr[1]  (3)
+#    r_addr[0]  (3)
+#    w_addr[0]  (3)
+#    w_addr[1]  (3)
+#    r_addr[4]  (3)
+#    r_addr[6]  (3)
+#    r_addr[2]  (3)
+#    r_addr[3]  (3)
+#    r_addr[5]  (3)
+#    CTS_4  (2)
+#    r_data_B[30]  (2)
+#    r_data_B[31]  (2)
+#    r_data_B[29]  (2)
+#    r_data_B[28]  (2)
+#    r_data_B[25]  (2)
+#    r_data_B[27]  (2)
+#    r_data_B[26]  (2)
+#    r_data_B[24]  (2)
+#    r_data_B[23]  (2)
+#    r_data_B[22]  (2)
+#    r_data_B[21]  (2)
+#    r_data_B[20]  (2)
+#    r_data_B[17]  (2)
+#    r_data_B[19]  (2)
+#    r_data_B[18]  (2)
+#    r_data_B[16]  (2)
+#    w_data[62]  (2)
+#    r_data_B[15]  (2)
+#    w_data[57]  (2)
+#    w_data[60]  (2)
+#    r_data_B[13]  (2)
+#    r_data_B[14]  (2)
+#    w_data[56]  (2)
+#    w_data[54]  (2)
+#    w_data[61]  (2)
+#    w_data[63]  (2)
+#    w_data[58]  (2)
+#    w_data[59]  (2)
+#    w_data[55]  (2)
+#    r_data_B[12]  (2)
+#    w_data[53]  (2)
+#    r_data_B[11]  (2)
+#    r_data_B[10]  (2)
+#    w_data[51]  (2)
+#    r_data_B[9]  (2)
+#    w_data[52]  (2)
+#    r_data_B[7]  (2)
+#    r_data_B[8]  (2)
+#    w_data[49]  (2)
+#    r_data_B[6]  (2)
+#    w_data[46]  (2)
+#    r_data_B[5]  (2)
+#    w_data[50]  (2)
+#    w_data[47]  (2)
+#    w_data[44]  (2)
+#    r_data_B[4]  (2)
+#    r_data_B[3]  (2)
+#    w_data[43]  (2)
+#    w_data[48]  (2)
+#    w_data[45]  (2)
+#    w_data[40]  (2)
+#    r_data_B[2]  (2)
+#    w_data[41]  (2)
+#    w_data[39]  (2)
+#    w_data[42]  (2)
+#    r_data_B[1]  (2)
+#    w_data[36]  (2)
+#    w_data[38]  (2)
+#    w_data[32]  (2)
+#    r_data_B[0]  (2)
+#    w_data[33]  (2)
+#    w_data[35]  (2)
+#    w_data[37]  (2)
+#    w_data[34]  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 16
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      31227| 2984|
+#  met2 ( 2V) |      44323| 1569|
+#  met3 ( 3H) |      41863|  380|
+#  met4 ( 4V) |       6204|   67|
+#  met5 ( 5H) |       1849|    0|
+#-------------+-----------+-----+
+#  Total      |     125465| 5000|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 119047 um.
+#Total number of DRC violations = 16
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#
+#Start Post Route via swapping...
+#3.90% of area are rerouted by ECO routing.
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3164.71 (MB), peak = 3262.82 (MB)
+#CELL_VIEW top_lvl,init has 16 DRC violations
+#Total number of DRC violations = 16
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#No via is swapped.
+#Post Route via swapping is done.
+#There are 78 open nets. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    LTIEHI_NET  (9)
+#    read  (3)
+#    r_addr[7]  (3)
+#    r_addr[8]  (3)
+#    r_addr[1]  (3)
+#    r_addr[0]  (3)
+#    w_addr[0]  (3)
+#    w_addr[1]  (3)
+#    r_addr[4]  (3)
+#    r_addr[6]  (3)
+#    r_addr[2]  (3)
+#    r_addr[3]  (3)
+#    r_addr[5]  (3)
+#    CTS_4  (2)
+#    r_data_B[30]  (2)
+#    r_data_B[31]  (2)
+#    r_data_B[29]  (2)
+#    r_data_B[28]  (2)
+#    r_data_B[25]  (2)
+#    r_data_B[27]  (2)
+#    r_data_B[26]  (2)
+#    r_data_B[24]  (2)
+#    r_data_B[23]  (2)
+#    r_data_B[22]  (2)
+#    r_data_B[21]  (2)
+#    r_data_B[20]  (2)
+#    r_data_B[17]  (2)
+#    r_data_B[19]  (2)
+#    r_data_B[18]  (2)
+#    r_data_B[16]  (2)
+#    w_data[62]  (2)
+#    r_data_B[15]  (2)
+#    w_data[57]  (2)
+#    w_data[60]  (2)
+#    r_data_B[13]  (2)
+#    r_data_B[14]  (2)
+#    w_data[56]  (2)
+#    w_data[54]  (2)
+#    w_data[61]  (2)
+#    w_data[63]  (2)
+#    w_data[58]  (2)
+#    w_data[59]  (2)
+#    w_data[55]  (2)
+#    r_data_B[12]  (2)
+#    w_data[53]  (2)
+#    r_data_B[11]  (2)
+#    r_data_B[10]  (2)
+#    w_data[51]  (2)
+#    r_data_B[9]  (2)
+#    w_data[52]  (2)
+#    r_data_B[7]  (2)
+#    r_data_B[8]  (2)
+#    w_data[49]  (2)
+#    r_data_B[6]  (2)
+#    w_data[46]  (2)
+#    r_data_B[5]  (2)
+#    w_data[50]  (2)
+#    w_data[47]  (2)
+#    w_data[44]  (2)
+#    r_data_B[4]  (2)
+#    r_data_B[3]  (2)
+#    w_data[43]  (2)
+#    w_data[48]  (2)
+#    w_data[45]  (2)
+#    w_data[40]  (2)
+#    r_data_B[2]  (2)
+#    w_data[41]  (2)
+#    w_data[39]  (2)
+#    w_data[42]  (2)
+#    r_data_B[1]  (2)
+#    w_data[36]  (2)
+#    w_data[38]  (2)
+#    w_data[32]  (2)
+#    r_data_B[0]  (2)
+#    w_data[33]  (2)
+#    w_data[35]  (2)
+#    w_data[37]  (2)
+#    w_data[34]  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 16
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      31227| 2984|
+#  met2 ( 2V) |      44323| 1569|
+#  met3 ( 3H) |      41863|  380|
+#  met4 ( 4V) |       6204|   67|
+#  met5 ( 5H) |       1849|    0|
+#-------------+-----------+-----+
+#  Total      |     125465| 5000|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 119047 um.
+#route_detail Statistics:
+#Cpu time = 00:00:17
+#Elapsed time = 00:00:17
+#Increased memory = 4.25 (MB)
+#Total memory = 3159.51 (MB)
+#Peak memory = 3262.82 (MB)
+#
+#route_global_detail statistics:
+#Cpu time = 00:00:18
+#Elapsed time = 00:00:18
+#Increased memory = 7.89 (MB)
+#Total memory = 3144.42 (MB)
+#Peak memory = 3262.82 (MB)
+#Number of warnings = 87
+#Total number of warnings = 95
+#Number of fails = 0
+#Total number of fails = 0
+#Complete route_global_detail on Sat Oct 11 13:49:30 2025
+#
+#Default setup view is reset to tt_v1.8_25C_Nominal_25_func.
+#Default setup view is reset to tt_v1.8_25C_Nominal_25_func.
+AAE_INFO: Post Route call back at the end of routeDesign
+#route_design: cpu time = 00:00:20, elapsed time = 00:00:20, memory = 3140.30 (MB), peak = 3262.82 (MB)
+#
+#  Scalability Statistics
+#
+#--------------------------+---------+-------------+------------+
+#  route_design            | cpu time| elapsed time| scalability|
+#--------------------------+---------+-------------+------------+
+#  Pre Callback            | 00:00:00|     00:00:00|         1.0|
+#  Post Callback           | 00:00:00|     00:00:00|         1.0|
+#  Timing Data Generation  | 00:00:00|     00:00:00|         1.0|
+#  DB Import               | 00:00:00|     00:00:00|         1.0|
+#  DB Export               | 00:00:00|     00:00:00|         1.0|
+#  Cell Pin Access         | 00:00:00|     00:00:00|         1.0|
+#  Data Preparation        | 00:00:00|     00:00:00|         1.0|
+#  Global Routing          | 00:00:00|     00:00:01|         1.0|
+#  Track Assignment        | 00:00:00|     00:00:00|         1.0|
+#  Detail Routing          | 00:00:15|     00:00:15|         1.0|
+#  Antenna Fixing          | 00:00:03|     00:00:03|         1.0|
+#  Post Route Via Swapping | 00:00:00|     00:00:00|         1.0|
+#  Entire Command          | 00:00:20|     00:00:20|         1.0|
+#--------------------------+---------+-------------+------------+
+#
+#% End route_design (date=10/11 13:49:30, total cpu=0:00:19.9, real=0:00:20.0, peak res=3262.8M, current mem=3140.3M)
+@innovus 9> check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 3153.2) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 16 Viols.
+
+ Violation Summary By Layer and Type:
+
+	         MetSpc    Short   Totals
+	met4         15        1       16
+	Totals       15        1       16
+
+ *** End Verify DRC (CPU TIME: 0:00:00.5  ELAPSED TIME: 0:00:01.0  MEM: -0.6M) ***
+
+1
+@innovus 10> route_eco -fix_drc
+**INFO: User settings:
+design_bottom_routing_layer                                                         met1
+design_flow_effort                                                                  standard
+design_power_effort                                                                 none
+design_process_node                                                                 130
+design_top_routing_layer                                                            met5
+extract_design_signature                                                            90348985
+extract_rc_model_file                                                               /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_3/libs/misc/rc_model.bin
+route_detail_antenna_factor                                                         1.0
+route_detail_post_route_spread_wire                                                 auto
+route_detail_use_lef_pin_taper_rule                                                 true
+route_detail_use_min_spacing_for_blockage                                           auto
+route_exp_design_mode_bottom_routing_layer                                          1
+route_exp_design_mode_top_routing_layer                                             5
+route_exp_import_backside_layer_on_frontside                                        true
+route_extract_third_party_compatible                                                false
+route_global_exp_timing_driven_std_delay                                            37.6
+route_global_exp_timing_driven_use_tif_timing_engine_for_import_design              true
+route_re_insert_filler_cell_list                                                    {FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64}
+route_re_insert_filler_cell_list_from_file                                          false
+route_route_side                                                                    none
+route_strict_honor_route_rule                                                       false
+route_with_si_post_route_fix                                                        false
+setNanoRouteMode -drouteStartIteration                                              0
+setNanoRouteMode -timingEngine                                                      .timing_file_2052123_292b441f-aeb8-4c86-b02f-5b6f3fe88eb2.tif.gz
+setActiveLogicViewMode -keepHighFanoutCriticalInsts                                 false
+getAnalysisMode -monteCarlo                                                         false
+getDelayCalMode -enable_hier_save_restore_flow                                      false
+getDelayCalMode -engine                                                             aae
+getImportMode -config                                                               true
+getHierMode -disableArt                                                             false
+getHierMode -reportPostRouteArtTiming                                               false
+get_power_analysis_mode -honor_net_activity_for_tcf                                 false
+get_power_analysis_mode -honor_sublevel_activity                                    true
+getNanoRouteMode -drouteStartIteration                                              0
+getNanoRouteMode -timingEngine                                                      .timing_file_2052123_292b441f-aeb8-4c86-b02f-5b6f3fe88eb2.tif.gz
+getAnalysisMode -monteCarlo                                                         false
+
+route_detail -fix_drc
+
+#Start route_detail on Sat Oct 11 13:50:47 2025
+#
+#NanoRoute Version 25.11-s102_1 NR250730-0928/25_11-UB
+#WARNING (NRDB-942) Reset route_exp_with_eco_for_shielding to false because there is no existing shielding wire.
+#Start routing data preparation on Sat Oct 11 13:50:47 2025
+#
+#Initial pin access analysis.
+#Detail pin access analysis.
+#Done pin access analysis.
+# met1         H   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met2         V   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met3         H   Track-Pitch = 0.6100    Line-2-Via Pitch = 0.6100
+# met4         V   Track-Pitch = 0.6150    Line-2-Via Pitch = 0.6150
+# met5         H   Track-Pitch = 3.6600    Line-2-Via Pitch = 3.2000
+#Bottom routing layer index=1(met1), bottom routing layer for shielding=1(met1), bottom shield layer=1(met1) top shield layer=5(met5)
+#shield_bottom_stripe_layer=1(met1), shield_top_stripe_layer=5(met5)
+#pin_access_rlayer=2(met2) num_routing_layer=5 top_routing_layer=5 top_ripin_layer=5
+#shield_top_dpt_rlayer=-1 top_rlayer=5 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#Processed 0/0 dirty instances, 0/0 dirty terms, 0/0 dirty fterms, 0/0 dirty pgterms, 0/0 misc dirty regions(0 insts marked dirty, reset pre-exisiting dirty flag on 0 insts, 0 nets marked need extraction)
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3149.68 (MB), peak = 3262.82 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer met3's pitch = 0.6150.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3160.75 (MB), peak = 3262.82 (MB)
+#
+#Start Detail Routing..
+#start initial detail routing ...
+#   number of violations = 31
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     29|     2|     31|
+#  Totals |     29|     2|     31|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3164.57 (MB), peak = 3262.82 (MB)
+#start 1st fixing drc iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     2|     17|
+#  Totals |     15|     2|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3163.98 (MB), peak = 3262.82 (MB)
+#start 2nd fixing drc iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     2|     17|
+#  Totals |     15|     2|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3164.44 (MB), peak = 3262.82 (MB)
+#start 3rd fixing drc iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     2|     17|
+#  Totals |     15|     2|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3163.99 (MB), peak = 3262.82 (MB)
+#start 4th fixing drc iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     2|     17|
+#  Totals |     15|     2|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3163.92 (MB), peak = 3262.82 (MB)
+#start 5th fixing drc iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     2|     17|
+#  Totals |     15|     2|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3164.28 (MB), peak = 3262.82 (MB)
+#start 6th fixing drc iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     2|     17|
+#  Totals |     15|     2|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3164.27 (MB), peak = 3262.82 (MB)
+#start 7th fixing drc iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     2|     17|
+#  Totals |     15|     2|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3164.39 (MB), peak = 3262.82 (MB)
+#start 8th fixing drc iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     2|     17|
+#  Totals |     15|     2|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3164.27 (MB), peak = 3262.82 (MB)
+#start 9th fixing drc iteration ...
+#   number of violations = 17
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     2|     17|
+#  Totals |     15|     2|     17|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3164.61 (MB), peak = 3262.82 (MB)
+#start 10th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3164.30 (MB), peak = 3262.82 (MB)
+#start 11th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3166.08 (MB), peak = 3262.82 (MB)
+#start 12th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3163.96 (MB), peak = 3262.82 (MB)
+#start 13th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3164.39 (MB), peak = 3262.82 (MB)
+#start 14th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3163.82 (MB), peak = 3262.82 (MB)
+#start 15th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3164.20 (MB), peak = 3262.82 (MB)
+#start 16th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+-------+
+#  -      | MetSpc| Totals|
+#---------+-------+-------+
+#  met1   |      0|      0|
+#  met2   |      0|      0|
+#  met3   |      0|      0|
+#  met4   |     16|     16|
+#  Totals |     16|     16|
+#---------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3166.05 (MB), peak = 3262.82 (MB)
+#start 17th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     14|     2|     16|
+#  Totals |     14|     2|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3164.62 (MB), peak = 3269.82 (MB)
+#start 18th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3165.10 (MB), peak = 3269.82 (MB)
+#start 19th fixing drc iteration ...
+#   number of violations = 16
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+
+#  -      | MetSpc| Short| Totals|
+#---------+-------+------+-------+
+#  met1   |      0|     0|      0|
+#  met2   |      0|     0|      0|
+#  met3   |      0|     0|      0|
+#  met4   |     15|     1|     16|
+#  Totals |     15|     1|     16|
+#---------+-------+------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3166.29 (MB), peak = 3269.82 (MB)
+#Complete Detail Routing.
+#There are 78 open nets. Please refer to Innovus User Guide for details of open net messages and possible root causes. After resolving it re-run globalDetailRoute command. 
+#List of open nets :
+#    LTIEHI_NET  (9)
+#    read  (3)
+#    r_addr[7]  (3)
+#    r_addr[8]  (3)
+#    r_addr[1]  (3)
+#    r_addr[0]  (3)
+#    w_addr[0]  (3)
+#    w_addr[1]  (3)
+#    r_addr[4]  (3)
+#    r_addr[6]  (3)
+#    r_addr[2]  (3)
+#    r_addr[3]  (3)
+#    r_addr[5]  (3)
+#    CTS_4  (2)
+#    r_data_B[30]  (2)
+#    r_data_B[31]  (2)
+#    r_data_B[29]  (2)
+#    r_data_B[28]  (2)
+#    r_data_B[25]  (2)
+#    r_data_B[27]  (2)
+#    r_data_B[26]  (2)
+#    r_data_B[24]  (2)
+#    r_data_B[23]  (2)
+#    r_data_B[22]  (2)
+#    r_data_B[21]  (2)
+#    r_data_B[20]  (2)
+#    r_data_B[17]  (2)
+#    r_data_B[19]  (2)
+#    r_data_B[18]  (2)
+#    r_data_B[16]  (2)
+#    w_data[62]  (2)
+#    r_data_B[15]  (2)
+#    w_data[57]  (2)
+#    w_data[60]  (2)
+#    r_data_B[13]  (2)
+#    r_data_B[14]  (2)
+#    w_data[56]  (2)
+#    w_data[54]  (2)
+#    w_data[61]  (2)
+#    w_data[63]  (2)
+#    w_data[58]  (2)
+#    w_data[59]  (2)
+#    w_data[55]  (2)
+#    r_data_B[12]  (2)
+#    w_data[53]  (2)
+#    r_data_B[11]  (2)
+#    r_data_B[10]  (2)
+#    w_data[51]  (2)
+#    r_data_B[9]  (2)
+#    w_data[52]  (2)
+#    r_data_B[7]  (2)
+#    r_data_B[8]  (2)
+#    w_data[49]  (2)
+#    r_data_B[6]  (2)
+#    w_data[46]  (2)
+#    r_data_B[5]  (2)
+#    w_data[50]  (2)
+#    w_data[47]  (2)
+#    w_data[44]  (2)
+#    r_data_B[4]  (2)
+#    r_data_B[3]  (2)
+#    w_data[43]  (2)
+#    w_data[48]  (2)
+#    w_data[45]  (2)
+#    w_data[40]  (2)
+#    r_data_B[2]  (2)
+#    w_data[41]  (2)
+#    w_data[39]  (2)
+#    w_data[42]  (2)
+#    r_data_B[1]  (2)
+#    w_data[36]  (2)
+#    w_data[38]  (2)
+#    w_data[32]  (2)
+#    r_data_B[0]  (2)
+#    w_data[33]  (2)
+#    w_data[35]  (2)
+#    w_data[37]  (2)
+#    w_data[34]  (2)
+#
+#Total number of nets with non-default rule or having extra spacing = 16
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      31227| 2984|
+#  met2 ( 2V) |      44326| 1569|
+#  met3 ( 3H) |      41855|  378|
+#  met4 ( 4V) |       6193|   67|
+#  met5 ( 5H) |       1867|    0|
+#-------------+-----------+-----+
+#  Total      |     125468| 4998|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 119047 um.
+#Total number of DRC violations = 16
+#Cpu time = 00:00:11
+#Elapsed time = 00:00:11
+#Increased memory = 20.69 (MB)
+#Total memory = 3162.45 (MB)
+#Peak memory = 3269.82 (MB)
+#
+#route_detail statistics:
+#Cpu time = 00:00:11
+#Elapsed time = 00:00:11
+#Increased memory = -6.24 (MB)
+#Total memory = 3147.42 (MB)
+#Peak memory = 3269.82 (MB)
+#Number of warnings = 1
+#Total number of warnings = 97
+#Number of fails = 0
+#Total number of fails = 0
+#Complete route_detail on Sat Oct 11 13:50:58 2025
+#
+#
+#  Scalability Statistics
+#
+#-------------------------+---------+-------------+------------+
+#  ecoRoute               | cpu time| elapsed time| scalability|
+#-------------------------+---------+-------------+------------+
+#  Pre Callback           | 00:00:00|     00:00:00|         1.0|
+#  Post Callback          | 00:00:00|     00:00:00|         1.0|
+#  Timing Data Generation | 00:00:00|     00:00:00|         1.0|
+#  DB Import              | 00:00:00|     00:00:00|         1.0|
+#  DB Export              | 00:00:00|     00:00:00|         1.0|
+#  Cell Pin Access        | 00:00:00|     00:00:00|         1.0|
+#  Data Preparation       | 00:00:00|     00:00:00|         1.0|
+#  Detail Routing         | 00:00:10|     00:00:10|         1.0|
+#  Entire Command         | 00:00:11|     00:00:11|         1.0|
+#-------------------------+---------+-------------+------------+
+#
+@innovus 11> check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 3158.9) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 16 Viols.
+
+ Violation Summary By Layer and Type:
+
+	         MetSpc    Short   Totals
+	met4         15        1       16
+	Totals       15        1       16
+
+ *** End Verify DRC (CPU TIME: 0:00:00.5  ELAPSED TIME: 0:00:03.0  MEM: 0.1M) ***
+
+1
+@innovus 12> gui_select -point {385.75000 445.56500}
+@innovus 13> gui_select -point {385.73700 445.57200}
+@innovus 14> delete_selected_from_floorplan 
+@innovus 15> gui_select -point {185.09700 447.34800}
+@innovus 16> gui_select -point {183.98600 448.02300}
+@innovus 17> gui_select -point {186.63700 446.58600}
+@innovus 18> gui_select -point {183.47700 447.95900}
+@innovus 19> gui_select -point {186.51900 446.63800}
+@innovus 20> gui_select -point {185.13500 447.32000}
+@innovus 21> **INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+Innovus terminated by user interrupt.
+
+*** Memory Usage v#1 (Current mem = 3167.773M, initial mem = 970.164M) ***
+*** Message Summary: 150 warning(s), 4 error(s)
+
+--- Ending "Innovus" (totcpu=0:02:02, real=0:13:53, mem=3167.8M) ---

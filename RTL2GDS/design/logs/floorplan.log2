@@ -1,0 +1,1188 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v25.11-s102_1, built Wed Aug 27 13:03:08 PDT 2025
+Options:	-batch -stylus -log /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/logs/floorplan -disable_user_startup -execute if {[catch {init_flow  {flow_script {} yaml_script /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/scripts/flow.yaml flow_no_check 0 parent_uuid {} previous_uuid 9efb68e0-feda-4a1f-9296-fda12b1e4fd2 top_dir /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design flow_dir . status_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/floorplan_2 metrics_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.metrics.d/floorplan_2 run_tag {} db {cdb /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb top_lvl {}} db_is_ref_run 0 branch {} caller_data {group 0 process_branch 0 trunk_process 1 flowtool_hostname ece-rschsrv.ece.gatech.edu flowtool_pid 2795408} flow {flow flow:flow_current dir . db {cdb dbs/syn_opt.cdb top_lvl {}} branch {} tool innovus caller_data {group 0 process_branch 0} uuid 9efb68e0-feda-4a1f-9296-fda12b1e4fd2 tool_options {} start_step {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:block_start} step flow_step:block_start str implementation.floorplan.block_start} process_branch_trunk 1} flow_name flow:flow_current first_step {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:block_start} step flow_step:block_start features {} str implementation.floorplan.block_start} interactive 0 interactive_run 0 enabled_features {} inject_tcl {} trunk_process 1 aum_upload false tool_options {} overwrite 0 last_step {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:schedule_floorplan_report_floorplan} step flow_step:schedule_floorplan_report_floorplan features {} str implementation.floorplan.schedule_floorplan_report_floorplan} log_prefix /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/logs/floorplan}; run_flow -from {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:block_start} step flow_step:block_start features {} str implementation.floorplan.block_start} -to {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:schedule_floorplan_report_floorplan} step flow_step:schedule_floorplan_report_floorplan features {} str implementation.floorplan.schedule_floorplan_report_floorplan}} msg]} { puts [concat {Tcl error:} $errorInfo]; set fp [open {/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/floorplan_2} a]; puts $fp {}; puts $fp [list [list script run_tcl status error flow {flow:flow_current} branch {} flow_working_directory {.} flow_starting_db {cdb /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb top_lvl {}} {tool_options} {} steps_run [get_db flow_step_canonical_current] msg $msg]]; close $fp; exit 1 }; exit 0 
+Date:		Sat Oct 11 00:38:04 2025
+Host:		ece-rschsrv.ece.gatech.edu (x86_64 w/Linux 4.18.0-553.69.1.el8_10.x86_64) (22cores*88cpus*Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz 56320KB)
+OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+
+License:
+		[00:38:04.185721] Configured Lic search path (25.01-s002): 5280@ece-winlic.ece.gatech.edu
+
+		invs	Innovus Implementation System	25.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+**ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+Type 'man IMPOAX-124' for more detail.
+**ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+Type 'man IMPOAX-332' for more detail.
+INFO: OA features are disabled in this session.
+
+
+Create and set the environment variable TMPDIR to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/innovus_temp_2798312_7b057693-85c5-4bd7-b3b9-dd80c6284b0a_ece-rschsrv.ece.gatech.edu_akumar933_HDRd0O.
+
+Change the soft stacksize limit to 0.2%RAM (515 mbytes). Set global soft_stack_size_limit to change the value.
+[INFO] Loading Pegasus 24.13 fill procedures
+Info: Process UID = 2798312 / 7b057693-85c5-4bd7-b3b9-dd80c6284b0a / AsDaIpLBQw
+
+**INFO:  MMMC transition support version v31-84 
+
+#@ Processing -execute option
+@innovus 1> if {[catch {init_flow  {flow_script {} yaml_script /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/scripts/flow.yaml flow_no_check 0 parent_uuid {} previous_uuid 9efb68e0-feda-4a1f-9296-fda12b1e4fd2 top_dir /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design flow_dir . status_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/floorplan_2 metrics_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.metrics.d/floorplan_2 run_tag {} db {cdb /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb top_lvl {}} db_is_ref_run 0 branch {} caller_data {group 0 process_branch 0 trunk_process 1 flowtool_hostname ece-rschsrv.ece.gatech.edu flowtool_pid 2795408} flow {flow flow:flow_current dir . db {cdb dbs/syn_opt.cdb top_lvl {}} branch {} tool innovus caller_data {group 0 process_branch 0} uuid 9efb68e0-feda-4a1f-9296-fda12b1e4fd2 tool_options {} start_step {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:block_start} step flow_step:block_start str implementation.floorplan.block_start} process_branch_trunk 1} flow_name flow:flow_current first_step {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:block_start} step flow_step:block_start features {} str implementation.floorplan.block_start} interactive 0 interactive_run 0 enabled_features {} inject_tcl {} trunk_process 1 aum_upload false tool_options {} overwrite 0 last_step {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:schedule_floorplan_report_floorplan} step flow_step:schedule_floorplan_report_floorplan features {} str implementation.floorplan.schedule_floorplan_report_floorplan} log_prefix /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/logs/floorplan}; run_flow -from {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:block_start} step flow_step:block_start features {} str implementation.floorplan.block_start} -to {tool innovus flow flow:flow_current canonical_path {.steps flow:implementation .steps flow:floorplan .steps flow_step:schedule_floorplan_report_floorplan} step flow_step:schedule_floorplan_report_floorplan features {} str implementation.floorplan.schedule_floorplan_report_floorplan}} msg]} { puts [concat {Tcl error:} $errorInfo]; set fp [open {/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/floorplan_2} a]; puts $fp {}; puts $fp [list [list script run_tcl status error flow {flow:flow_current} branch {} flow_working_directory {.} flow_starting_db {cdb /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb top_lvl {}} {tool_options} {} steps_run [get_db flow_step_canonical_current] msg $msg]]; close $fp; exit 1 }; exit 0
+init_flow summary:
+  Flow script        : 
+  YAML script        : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/scripts/flow.yaml
+  Flow               : flow:flow_current
+  From               : implementation.floorplan.block_start
+  To                 : implementation.floorplan.schedule_floorplan_report_floorplan
+  Top directory      : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design
+  Working directory  : .
+  Starting database  : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb
+  Run tag            : 
+  Branch name        : 
+  Metrics file       : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.metrics.d/floorplan_2
+  Status file        : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/floorplan_2
+reading previous metrics...
+Sourcing flow scripts...
+Sourcing flow scripts done.
+Begin steps for plugin point Cadence.plugin.flowkit.read_db.pre
+#@ Begin verbose flow_step activate_views
+@flow 2: apply {{} {
+    set db [get_db flow_starting_db]
+    set flow [lindex [get_db flow_hier_path] end]
+    set setup_views [get_feature -obj $flow setup_views]
+    set hold_views [get_feature -obj $flow hold_views]
+    set leakage_view [get_feature -obj $flow leakage_view]
+    set dynamic_view [get_feature -obj $flow dynamic_view]
+  
+    if {($setup_views ne "") || ($hold_views ne "") || ($leakage_view ne "") || ($dynamic_view ne "")} {
+      #- use read_db args for DB types and set_analysis_views for TCL
+      if {([llength [get_db analysis_views]]) > 0 &&  ([lindex $db 0] eq {tcl} || [lindex $db 0] in {enc cdb} && [file isfile [lindex $db 1]])} {
+        set cmd "set_analysis_view"
+        if {$setup_views ne ""} {
+          append cmd " -setup [list $setup_views]"
+        } else {
+          append cmd " -setup [list [get_db [get_db analysis_views -if .is_setup] .name]]"
+        }
+        if {$hold_views ne ""} {
+          append cmd " -hold [list $hold_views]"
+        } else {
+          append cmd " -hold [list [get_db [get_db analysis_views -if .is_hold] .name]]"
+        }
+        if {$leakage_view ne ""} {
+          append cmd " -leakage [list $leakage_view]"
+        } else {
+          if {[llength [get_db analysis_views -if .is_leakage]] > 0} {
+            append cmd " -leakage [list [get_db [get_db analysis_views -if .is_leakage] .name]]"
+          }
+        }
+        if {$dynamic_view ne ""} {
+          append cmd " -dynamic [list $dynamic_view]"
+        } else {
+          if {[llength [get_db analysis_views -if .is_dynamic]] > 0} {
+            append cmd " -dynamic [list [get_db [get_db analysis_views -if .is_dynamic] .name]]"
+          }
+        }
+        eval $cmd
+      } elseif {[llength [get_db analysis_views]] == 0} {
+        set cmd "set_flowkit_read_db_args"
+        if {$setup_views ne ""} {
+          append cmd " -setup_views [list $setup_views]"
+        }
+        if {$hold_views ne ""} {
+          append cmd " -hold_views [list $hold_views]"
+        }
+        if {$leakage_view ne ""} {
+          append cmd " -leakage_view [list $leakage_view]"
+        }
+        if {$dynamic_view ne ""} {
+          append cmd " -dynamic_view [list $dynamic_view]"
+        }
+        eval $cmd
+      } else {
+      }
+    }
+  }}
+#@ End verbose flow_step activate_views
+#@ Begin verbose flow_step init_mcpu
+@flow 2: apply {{} {
+    # Multi host/cpu attributes
+    #-----------------------------------------------------------------------------
+    # The FLOWTOOL_NUM_CPUS is an environment variable which should be exported by
+    # the specified dist script.  This connects the number of CPUs being reserved
+    # for batch jobs with the current flow scripts.  The LSB_MAX_NUM_PROCESSORS is
+    # a typical environment variable exported by distribution platforms and is
+    # useful for ensuring all interactive jobs are using the reserved amount of CPUs.
+    if {[info exists ::env(FLOWTOOL_NUM_CPUS)]} {
+      set max_cpus $::env(FLOWTOOL_NUM_CPUS)
+    } elseif {[info exists ::env(LSB_MAX_NUM_PROCESSORS)]} {
+      set max_cpus $::env(LSB_MAX_NUM_PROCESSORS)
+    } else {
+      set max_cpus 1
+    }
+    switch -glob [get_db program_short_name] {
+      default       {}
+      joules*       -
+      genus*        -
+      innovus*      -
+      tempus*       -
+      voltus*       { set_multi_cpu_usage -verbose -local_cpu $max_cpus }
+    }
+if {[get_feature opt_signoff]} {
+      if {[is_flow -inside flow:opt_signoff]} {
+        set_multi_cpu_usage -verbose -remote_host 1
+        set_multi_cpu_usage -verbose -cpu_per_remote_host 16
+        set_distributed_hosts -local
+      }
+}
+  }}
+set_multi_cpu_usage -local_cpu 1
+#@ End verbose flow_step init_mcpu
+End steps for plugin point Cadence.plugin.flowkit.read_db.pre
+(stylus_db): ::init_mmmc_version set to version 2 from SQL db.
+(stylus_db): Load Metric file ...
+#% Begin Load Metric file (date=10/11 00:38:42, mem=2094.2M)
+#% End Load Metric file (date=10/11 00:38:42, total cpu=0:00:00.1, real=0:00:00.0, peak res=2094.2M, current mem=2092.0M)
+#% Begin Load Common DB (date=10/11 00:38:42, mem=2092.0M)
+(stylus_db): Begin loading Common DB 'syn_opt.cdb' (Created by Genus(TM) Synthesis Solution 25.11-s095_1) ...
+(stylus_db): Initialized SQLite db version 0.2 ..
+(stylus_db): Sourcing .globals file  ...
+(stylus_db): setting init_mmmc_version to 2
+(stylus_db): Setting Library Root attributes ...
+(stylus_db): Set 19 timing library and user attributes of Root 
+(stylus_db): Load Flow-Kit settings ...
+% Begin Load Flow-Kit settings (date=10/11 00:38:42, mem=2092.5M)
+% End Load Flow-Kit settings (date=10/11 00:38:42, total cpu=0:00:00.1, real=0:00:00.0, peak res=2092.8M, current mem=2092.8M)
+% Begin Load MMMC data (date=10/11 00:38:42, mem=2093.0M)
+(stylus_db): Reading MMMC file ...
+Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/cadence_sky130/sky130_scl_9T_0.0.5/lib/sky130_tt_1.8_25_nldm.lib' ...
+Read 109 cells in library 'sky130_tt_1.8_25' 
+Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/sram_sky130/lib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib' ...
+Read 1 cells in library 'sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib' 
+% End Load MMMC data (date=10/11 00:38:43, total cpu=0:00:00.7, real=0:00:01.0, peak res=2160.6M, current mem=2100.9M)
+% Begin Load LEF files (date=10/11 00:38:43, mem=2100.9M)
+(stylus_db): Load LEF files ...
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/cadence_sky130/sky130_scl_9T_0.0.5/lef/sky130_scl_9T.tlef ...
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/cadence_sky130/sky130_scl_9T_0.0.5/lef/sky130_scl_9T.lef ...
+Set DBUPerIGU to M2 pitch 460.
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/sram_sky130/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef ...
+**WARN: (IMPLF-200):	Pin 'din0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPLF-201):	Pin 'dout0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+% End Load LEF files (date=10/11 00:38:43, total cpu=0:00:00.1, real=0:00:00.0, peak res=2109.5M, current mem=2109.5M)
+(stylus_db): Load Verilog Netlist ...
+% Begin Load netlist data ... (date=10/11 00:38:43, mem=2109.5M)
+*** Begin netlist parsing (mem=2109.5M) ***
+Created 110 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb/cmn/top_lvl.v.gz'
+
+*** Memory Usage v#1 (Current mem = 2117.457M, initial mem = 947.168M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:01.0, mem=2117.5M) ***
+% End Load netlist data ... (date=10/11 00:38:44, total cpu=0:00:00.1, real=0:00:01.0, peak res=2117.5M, current mem=2117.5M)
+Top level cell is top_lvl.
+Hooked 110 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell top_lvl ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 119 modules.
+** info: there are 777 stdCell insts.
+** info: there are 777 stdCell insts with at least one signal pin.
+** info: there are 2 macros.
+
+*** Memory Usage v#1 (Current mem = 2149.172M, initial mem = 947.168M) ***
+(stylus_db): Init Design
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+*Info: initialize multi-corner CTS.
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading timing constraints file '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb/cmn/top_lvl.mmmc/modes/func/func.sdc.gz' ...
+Current (total cpu=0:00:37.5, real=0:00:42.0, peak res=2563.7M, current mem=2563.7M)
+top_lvl
+INFO (CTE): Constraints read successfully.
+------------------------------------------------------------------------------------
+CONSTRAINT READING SUMMARY                                                          
+------------------------------------------------------------------------------------
+Constraint                                        | Success        | Fail           
+------------------------------------------------------------------------------------
+set_clock_uncertainty                             | 2              | 0              
+set_max_transition                                | 38             | 0              
+set_clock_transition                              | 1              | 0              
+get_clocks                                        | 3              | 0              
+create_clock                                      | 1              | 0              
+set_clock_gating_check                            | 1              | 0              
+get_ports                                         | 77             | 0              
+current_design                                    | 1              | 0              
+set_load                                          | 38             | 0              
+set_units                                         | 2              | 0              
+------------------------------------------------------------------------------------
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2577.8M, current mem=2577.8M)
+Current (total cpu=0:00:37.6, real=0:00:42.0, peak res=2577.8M, current mem=2577.8M)
+Reading latency file '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb/cmn/top_lvl.mmmc/views/tt_v1.8_25C_Nominal_25_func/latency.sdc.gz' ...
+(stylus_db): Initialized design 'top_lvl'
+(stylus_db): Setting Root attributes ...
+**WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+**WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+(stylus_db): Set 18 attributes of Root 
+(stylus_db): Silicon Drift settings not enabled or skipped...
+% Begin Set DB preserves (date=10/11 00:38:46, mem=2600.6M)
+(stylus_db): Setting preserves on design objects ...
+(stylus_db): Set 4 preserves of design objects
+% End Set DB preserves (date=10/11 00:38:46, total cpu=0:00:00.1, real=0:00:00.0, peak res=2600.6M, current mem=2600.6M)
+% Begin Load Timing views and constraints (date=10/11 00:38:46, mem=2600.6M)
+tt_v1.8_25C_Nominal_25_func
+(stylus_db): Read MMMC timing views ...
+% End Load Timing views and constraints (date=10/11 00:38:46, total cpu=0:00:00.1, real=0:00:00.0, peak res=2600.6M, current mem=2600.6M)
+(stylus_db): Couldn't commit power-intent, (top_lvl.cpf or top_lvl.upf doesn't exists)
+% Begin Set route_types (date=10/11 00:38:46, mem=2600.6M)
+(stylus_db): Setting route_types  ...
+% End Set route_types (date=10/11 00:38:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2600.6M, current mem=2600.6M)
+% Begin Set power_domain attributes (date=10/11 00:38:46, mem=2600.6M)
+(stylus_db): Setting power_domain attributes ...
+% End Set power_domain attributes (date=10/11 00:38:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2600.6M, current mem=2600.6M)
+(stylus_db): Load additional timing constraints ...
+% Begin Load Additional Timing constraints (date=10/11 00:38:46, mem=2600.6M)
+ff_v1.98_0C_Nominal_25 tt_v1.8_25C_Nominal_25 ss_v1.62_125C_Nominal_25
+Loading timing derate file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb/cmn/top_lvl.mmmc/delayCorner/tt_v1.8_25C_Nominal_25/timingderate.sdc.gz ...
+Current (total cpu=0:00:38.2, real=0:00:42.0, peak res=2600.6M, current mem=2600.6M)
+INFO (CTE): Constraints read successfully.
+------------------------------------------------------------------------------------
+CONSTRAINT READING SUMMARY                                                          
+------------------------------------------------------------------------------------
+Constraint                                        | Success        | Fail           
+------------------------------------------------------------------------------------
+set_timing_derate                                 | 2              | 0              
+------------------------------------------------------------------------------------
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2602.5M, current mem=2602.5M)
+Current (total cpu=0:00:38.3, real=0:00:42.0, peak res=2602.5M, current mem=2602.5M)
+Loading path adjust file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb/cmn/top_lvl.mmmc/pathadjust.sdc.gz ...
+Current (total cpu=0:00:38.4, real=0:00:42.0, peak res=2602.5M, current mem=2602.5M)
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2602.8M, current mem=2602.8M)
+Current (total cpu=0:00:38.5, real=0:00:42.0, peak res=2602.9M, current mem=2602.9M)
+Loading disable latch loop file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/syn_opt.cdb/cmn/top_lvl.mmmc/disablelatchloop.sdc.gz ...
+Current (total cpu=0:00:38.5, real=0:00:43.0, peak res=2602.9M, current mem=2602.9M)
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2603.2M, current mem=2603.2M)
+Current (total cpu=0:00:38.6, real=0:00:43.0, peak res=2603.2M, current mem=2603.2M)
+% End Load Additional Timing constraints (date=10/11 00:38:47, total cpu=0:00:00.5, real=0:00:01.0, peak res=2603.2M, current mem=2603.2M)
+% Begin Set message attributes (date=10/11 00:38:47, mem=2603.2M)
+(stylus_db): Setting attributes on Synthesis message objects ...
+% End Set message attributes (date=10/11 00:38:47, total cpu=0:00:00.1, real=0:00:00.0, peak res=2603.2M, current mem=2603.2M)
+% Begin Generate Vias (date=10/11 00:38:47, mem=2603.2M)
+(stylus_db): Generate advanced rule Vias ...
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Via generation completed.
+% End Generate Vias (date=10/11 00:38:47, total cpu=0:00:00.1, real=0:00:00.0, peak res=2610.8M, current mem=2608.1M)
+% Begin Set attributes (date=10/11 00:38:47, mem=2608.1M)
+(stylus_db): Setting attributes on design objects ...
+(stylus_db): Set 1123 attributes of design objects
+% End Set attributes (date=10/11 00:38:47, total cpu=0:00:00.1, real=0:00:00.0, peak res=2608.1M, current mem=2608.1M)
+Extraction setup Started for TopCell top_lvl 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Importing multi-corner technology file(s) for preRoute extraction...
+/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/../SiliconJackets/cadence_sky130/sky130_release_0.0.4/quantus/extraction/typical/qrcTechFile
+Generating auto layer map file.
+Completed (cpu: 0:00:01.3 real: 0:00:03.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: tt_v1.8_25C_Nominal_25_func
+    RC-Corner Name        : Nominal_25C
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/../SiliconJackets/cadence_sky130/sky130_release_0.0.4/quantus/extraction/typical/qrcTechFile'
+Updating RC Grid density data for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+% Begin Load Min Layer Data (date=10/11 00:38:50, mem=2633.0M)
+Read 0 nets
+% End Load Min Layer Data (date=10/11 00:38:50, total cpu=0:00:00.1, real=0:00:00.0, peak res=2633.0M, current mem=2633.0M)
++----------------------------------------------------------------+
+    Summary of 'read_db syn_opt.cdb'                     
++----------------------------------------------------------------+
+    Generated by         :     Innovus 25.11-s102_1
+    Generated on         :     Sat Oct 11 00:38:50 EDT 2025
+    Design               :     top_lvl
+    process_node         :     130  
+    db units             :     1000 
+    tech_mfg_grid        :     0.005
+    bbox                 :     {0.0 0.0 917.305 910.8}
+    core_bbox            :     {0.0 0.0 917.305 910.8}
++----------------------------------------------------------------+
+    Object Type          :     Count
++-----------------------------------+
+    timing_libraries     :     2    
+    library_sets         :     3    
+    lib_cells            :     110  
+    setup_analysis_views :     1    
+    hold_analysis_views  :     1    
+    rc_corners           :     1    
+    delay_corners        :     3    
+    constraint_modes     :     1    
+    clocks               :     1    
++-----------------------------------+
+    base_cells           :     118  
+    modules              :     0    
+    insts                :     779  
+    ports                :     38   
+    nets                 :     1233 
+    hnets                :     1233 
+    pins                 :     2974 
+    pg_nets              :     2    
++-----------------------------------+
+    layers               :     13   
+    via_defs             :     20   
+    via_def_rule         :     20   
+    sites                :     3    
+    core_rows            :     220  
+    track_patterns       :     10   
++-----------------------------------+
+#% End Load Common DB (date=10/11 00:38:50, total cpu=0:00:05.5, real=0:00:08.0, peak res=2635.7M, current mem=2633.6M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200           60  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-201           64  Pin '%s' in macro '%s' has no ANTENNADIF...
+WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+WARNING   IMPDB-6501           2  "set_db design_process_node" will be obs...
+*** Message Summary: 128 warning(s), 0 error(s)
+
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   read_db
+Sourcing flow scripts...
+Sourcing flow scripts done.
+reading previous metrics...
+Begin steps for plugin point Cadence.plugin.flowkit.read_db.post
+#@ Begin verbose flow_step activate_views
+@flow 2: apply {{} {
+    set db [get_db flow_starting_db]
+    set flow [lindex [get_db flow_hier_path] end]
+    set setup_views [get_feature -obj $flow setup_views]
+    set hold_views [get_feature -obj $flow hold_views]
+    set leakage_view [get_feature -obj $flow leakage_view]
+    set dynamic_view [get_feature -obj $flow dynamic_view]
+  
+    if {($setup_views ne "") || ($hold_views ne "") || ($leakage_view ne "") || ($dynamic_view ne "")} {
+      #- use read_db args for DB types and set_analysis_views for TCL
+      if {([llength [get_db analysis_views]]) > 0 &&  ([lindex $db 0] eq {tcl} || [lindex $db 0] in {enc cdb} && [file isfile [lindex $db 1]])} {
+        set cmd "set_analysis_view"
+        if {$setup_views ne ""} {
+          append cmd " -setup [list $setup_views]"
+        } else {
+          append cmd " -setup [list [get_db [get_db analysis_views -if .is_setup] .name]]"
+        }
+        if {$hold_views ne ""} {
+          append cmd " -hold [list $hold_views]"
+        } else {
+          append cmd " -hold [list [get_db [get_db analysis_views -if .is_hold] .name]]"
+        }
+        if {$leakage_view ne ""} {
+          append cmd " -leakage [list $leakage_view]"
+        } else {
+          if {[llength [get_db analysis_views -if .is_leakage]] > 0} {
+            append cmd " -leakage [list [get_db [get_db analysis_views -if .is_leakage] .name]]"
+          }
+        }
+        if {$dynamic_view ne ""} {
+          append cmd " -dynamic [list $dynamic_view]"
+        } else {
+          if {[llength [get_db analysis_views -if .is_dynamic]] > 0} {
+            append cmd " -dynamic [list [get_db [get_db analysis_views -if .is_dynamic] .name]]"
+          }
+        }
+        eval $cmd
+      } elseif {[llength [get_db analysis_views]] == 0} {
+        set cmd "set_flowkit_read_db_args"
+        if {$setup_views ne ""} {
+          append cmd " -setup_views [list $setup_views]"
+        }
+        if {$hold_views ne ""} {
+          append cmd " -hold_views [list $hold_views]"
+        }
+        if {$leakage_view ne ""} {
+          append cmd " -leakage_view [list $leakage_view]"
+        }
+        if {$dynamic_view ne ""} {
+          append cmd " -dynamic_view [list $dynamic_view]"
+        }
+        eval $cmd
+      } else {
+      }
+    }
+  }}
+#@ End verbose flow_step activate_views
+#@ Begin verbose flow_step init_mcpu
+@flow 2: apply {{} {
+    # Multi host/cpu attributes
+    #-----------------------------------------------------------------------------
+    # The FLOWTOOL_NUM_CPUS is an environment variable which should be exported by
+    # the specified dist script.  This connects the number of CPUs being reserved
+    # for batch jobs with the current flow scripts.  The LSB_MAX_NUM_PROCESSORS is
+    # a typical environment variable exported by distribution platforms and is
+    # useful for ensuring all interactive jobs are using the reserved amount of CPUs.
+    if {[info exists ::env(FLOWTOOL_NUM_CPUS)]} {
+      set max_cpus $::env(FLOWTOOL_NUM_CPUS)
+    } elseif {[info exists ::env(LSB_MAX_NUM_PROCESSORS)]} {
+      set max_cpus $::env(LSB_MAX_NUM_PROCESSORS)
+    } else {
+      set max_cpus 1
+    }
+    switch -glob [get_db program_short_name] {
+      default       {}
+      joules*       -
+      genus*        -
+      innovus*      -
+      tempus*       -
+      voltus*       { set_multi_cpu_usage -verbose -local_cpu $max_cpus }
+    }
+if {[get_feature opt_signoff]} {
+      if {[is_flow -inside flow:opt_signoff]} {
+        set_multi_cpu_usage -verbose -remote_host 1
+        set_multi_cpu_usage -verbose -cpu_per_remote_host 16
+        set_distributed_hosts -local
+      }
+}
+  }}
+set_multi_cpu_usage -local_cpu 1
+#@ End verbose flow_step init_mcpu
+End steps for plugin point Cadence.plugin.flowkit.read_db.post
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   init_flow
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   floorplan
+#@ Begin verbose flow_step implementation.floorplan.block_start
+@@flow 2: set_db flow_write_db_common false
+#@ End verbose flow_step implementation.floorplan.block_start
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:          45.01             50                                      block_start
+#@ Begin verbose flow_step implementation.floorplan.init_innovus.init_innovus_yaml
+@flow 2: if {[get_feature report_lec]} {...}
+@flow 8: # Design attributes  [get_db -category design]
+@flow 9: #-------------------------------------------------------------------------------
+@@flow 10: set_db design_process_node 130
+**WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+@@flow 11: set_db design_top_routing_layer met5
+@@flow 12: set_db design_bottom_routing_layer met1
+@@flow 13: set_db design_flow_effort standard
+@@flow 14: set_db design_power_effort none
+@flow 16: # Timing attributes  [get_db -category timing && delaycalc]
+@flow 17: #-------------------------------------------------------------------------------
+@@flow 18: set_db timing_analysis_cppr           both
+@@flow 19: set_db timing_analysis_type           ocv
+@@flow 20: set_db timing_analysis_aocv 0
+@@flow 21: set_db timing_analysis_socv 0
+@flow 22: if {[get_feature report_pba]} {...}
+@flow 26: # Extraction attributes  [get_db -category extract_rc]
+@flow 27: #-------------------------------------------------------------------------------
+@flow 28: if {[is_flow -after route.block_finish]} {...}
+@flow 33: # Tieoff attributes  [get_db -category add_tieoffs]
+@flow 34: #-------------------------------------------------------------------------------
+@@flow 35: set_db add_tieoffs_cells {TIEHI TIELO}
+@flow 37: # Optimization attributes  [get_db -category opt]
+@flow 38: #-------------------------------------------------------------------------------
+@@flow 39: set_db opt_new_inst_prefix            "[get_db flow_report_name]_"
+@@flow 40: set_db opt_leakage_to_dynamic_ratio 0.5
+@flow 42: # Clock attributes  [get_db -category cts]
+@flow 43: #-------------------------------------------------------------------------------
+@@flow 44: set_db cts_target_skew auto
+@@flow 45: set_db cts_target_max_transition_time_top 100
+@@flow 46: set_db cts_target_max_transition_time_trunk 100
+@@flow 47: set_db cts_target_max_transition_time_leaf 100
+@@flow 49: set_db cts_buffer_cells {CLKBUFX2 CLKBUFX4 CLKBUFX8}
+@@flow 50: set_db cts_inverter_cells {CLKINVX1 CLKINVX2 CLKINVX4 CLKINVX8}
+@@flow 51: set_db cts_clock_gating_cells ICGX1
+@@flow 52: set_db cts_logic_cells {CLKAND2X2 CLKXOR2X1 CLKMX2X2 CLKINVX1 CLKINVX2 CLKINVX4 CLKINVX8}
+@flow 54: # Filler attributes  [get_db -category add_fillers]
+@flow 55: #-------------------------------------------------------------------------------
+@@flow 56: set_db add_fillers_cells {FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64}
+@flow 58: # Routing attributes  [get_db -category route]
+@flow 59: #-------------------------------------------------------------------------------
+#@ End verbose flow_step implementation.floorplan.init_innovus.init_innovus_yaml
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:           5.31              5                                      init_innovus_yaml
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   init_innovus
+#@ Begin verbose flow_step implementation.floorplan.init_innovus.init_innovus_user
+@flow 2: # Timing attributes  [get_db -category timing && delaycalc]
+@flow 3: #-----------------------------------------------------------------------------
+@flow 5: # Extraction attributes  [get_db -category extract_rc]
+@flow 6: #-----------------------------------------------------------------------------
+@flow 8: # Floorplan attributes  [get_db -category floorplan]
+@flow 9: #-----------------------------------------------------------------------------
+@@flow 10: set_db finish_floorplan_active_objs   [list macro soft_blockage core]
+@flow 12: # Placement attributes  [get_db -category place]
+@flow 13: #-----------------------------------------------------------------------------
+@flow 15: # Optimization attributes  [get_db -category opt]
+@flow 16: #-----------------------------------------------------------------------------
+@flow 18: # Clock attributes  [get_db -category cts]
+@flow 19: #-----------------------------------------------------------------------------
+@flow 21: # Routing attributes  [get_db -category route]
+@flow 22: #-----------------------------------------------------------------------------
+#@ End verbose flow_step implementation.floorplan.init_innovus.init_innovus_user
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:           4.72              5                                      init_innovus_user
+#@ Begin verbose flow_step implementation.floorplan.init_floorplan
+@flow 2: #- initialize floorplan object using DEF and/or floorplan files
+@flow 3: source ./scripts/floorplan.tcl
+#@ Begin verbose source ./scripts/floorplan.tcl (pre)
+@file 1: # Minimum site dimensions: 0.46 units in X direction, 4.14 units in Y direction
+@file 2: set sitesx 0.46  ;
+@file 2: # Set the site width (X dimension) to 0.46
+@file 3: set sitesy 4.14  ;
+@file 3: # Set the site height (Y dimension) to 4.14
+@file 4:
+@file 5: # Print a message indicating the start of the floorplan script
+@file 6: puts "RUNNING FLOORPLAN.TCL"
+RUNNING FLOORPLAN.TCL
+@file 7:
+@file 8: # Set the snapping of the floorplan to align with block grid instances
+@@file 9: set_db floorplan_snap_block_grid inst
+@file 10:
+@file 11: # Create the core area of the floorplan with dimensions based on site sizes
+@file 12: # Assuming we have approximately a 100x100 um box as the placeholder floorplan 
+@file 13: # The floorplan width is calculated as sitesx * 220 and height as sitesy * 25
+@@file 14: create_floorplan -core_size [expr {$sitesx*2100}] [expr {$sitesy*300}] 30 30 30 30
+**WARN: (IMPFP-4026):	Adjusting core to 'Left' to 29.900000 due to track/row misalignment. To force the value, specify the -no_snap_to_grid option or use floorplan_set_snap_rule command to specify the die/core to different grid.
+**WARN: (IMPFP-4026):	Adjusting core to 'Bottom' to 29.900000 due to track/row misalignment. To force the value, specify the -no_snap_to_grid option or use floorplan_set_snap_rule command to specify the die/core to different grid.
+**WARN: (IMPFP-4026):	Adjusting core to 'Right' to 29.900000 due to track/row misalignment. To force the value, specify the -no_snap_to_grid option or use floorplan_set_snap_rule command to specify the die/core to different grid.
+**WARN: (IMPFP-4026):	Adjusting core to 'Top' to 29.900000 due to track/row misalignment. To force the value, specify the -no_snap_to_grid option or use floorplan_set_snap_rule command to specify the die/core to different grid.
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+**WARN: (IMPFP-325):	Floorplan of the design is resized. All current create_floorplan objects are automatically derived based on specified new create_floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+@file 15:
+@file 16: # Initialize core rows for placement within the floorplan
+@@file 17: init_core_rows
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+@file 18:
+@file 19: # Retrieve and store the design's bounding box dimensions (dx and dy)
+@file 20: set dx [get_db designs .bbox.dx]  ;
+@file 20: # Get the design's X dimension (width)
+@file 21: set dy [get_db designs .bbox.dy]  ;
+@file 21: # Get the design's Y dimension (height)
+@file 22:
+@file 23: # REQUIRED: Macro Placement
+@file 24: # Placing the two SRAM instances stacked vertically on the left side of the core area.
+@file 25: # An offset of 5um from the core boundary is used for the first macro to leave routing space.
+@file 26: # The second macro is placed ~5um above the first one. Coordinates are in microns.
+@file 27:
+@file 28: # Place the first SRAM at coordinate (5, 5) with no rotation and fix it in place.
+@@file 29: place_inst top_lvl/sram_A {5 5} R0 -fixed
+@file 30:
+@file 31: # Place the second SRAM at coordinate (5, 10) with no rotation and fix it in place.
+@@file 32: place_inst top_lvl/sram_B {5 15} R0 -fixed
+@file 33:
+@file 34: # REQUIRED: Macro Protection
+@file 35: # Get a collection of all instances that are macros.
+@file 36: set sram_insts [get_db insts -if {.base_cell.is_macro == true}]
+@file 37:
+@file 38: # Loop through each macro to create blockages around it.
+@@file 39: foreach_in_collection sram $sram_insts {
+    puts "Creating blockages for macro: [get_db $sram .name]"
+    
+    # Create a halo to prevent standard cells from being placed too close.
+    create_place_blockage -bbox [get_db $sram .bbox]
+
+    # Block signal routing on layers met1 through met4 over the macro area.
+    # This leaves met5 open, allowing the power grid to connect to the SRAMs.
+    create_route_blockage -bbox [get_db $sram .bbox] -layers {met1 met2 met3 met4}
+}
+@file 49: ## Add Power Grid
+@file 50: # Source an external script to add a power grid to the design
+@file 51: source ./scripts/add_power.tcl
+#@ Begin verbose source ./scripts/add_power.tcl (pre)
+@@file 1: connect_global_net VDD -type pg_pin -pin_base_name vccd1
+@@file 2: connect_global_net VSS -type pg_pin -pin_base_name vssd1
+@@file 3: connect_global_net VDD -type pg_pin -pin_base_name VDD
+@@file 4: connect_global_net VSS -type pg_pin -pin_base_name VSS
+@file 5:
+@@file 6: connect_global_net VDD -type tie_hi -all
+@@file 7: connect_global_net VSS -type tie_lo -all
+@file 8:
+@file 9: # connect SRAM power to Chip power
+@file 10: set mem_blocks [get_db [get_db insts *sram*] .name]
+@file 11: foreach i $mem_blocks {
+    puts $i
+    connect_global_net VDD -type pgpin -pin vccd1 -sinst $i -override
+    connect_global_net VSS -type pgpin -pin vssd1 -sinst $i -override
+}
+sram_A
+sram_B
+@@file 16: add_rings -nets {VDD VSS} -layer {top met5 bottom met5 left met4 right met4} -width {top 4.8 bottom 4.8 left 4.8 right 4.8} -spacing {top 4.8 bottom 4.8 left 4.8 right 4.8} -offset {top 2 bottom 2 left 2 right 2} -center 0 -threshold 0.4 -jog_distance 0.4 -snap_wire_center_to_grid none
+#% Begin add_rings (date=10/11 00:39:09, mem=2708.2M)
+
+
+viaInitial starts at Sat Oct 11 00:39:09 2025
+viaInitial ends at Sat Oct 11 00:39:09 2025
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2708.9M)
+Ring generation is complete.
+vias are now being generated.
+add_rings created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|  met4  |        4       |       NA       |
+|  via4  |        8       |        0       |
+|  met5  |        4       |       NA       |
++--------+----------------+----------------+
+#% End add_rings (date=10/11 00:39:09, total cpu=0:00:00.1, real=0:00:00.0, peak res=2711.3M, current mem=2711.3M)
+@file 17:
+@@file 18: route_special -connect { core_pin } -block_pin_target { nearest_target } -core_pin_target { first_after_row_end } -core_pin_layer { met1 } -block_pin_layer_range { met3 met4 } -delete_existing_routes -nets { VDD VSS }
+#% Begin route_special (date=10/11 00:39:09, mem=2711.3M)
+**WARN: (IMPSR-4058):	Route_special option: blockPinLayerRange should be used in conjunction with option: -connect blockPin. 
+**WARN: (IMPSR-4058):	Route_special option: blockPinTarget should be used in conjunction with option: -connect blockPin. 
+*** Begin SPECIAL ROUTE on Sat Oct 11 00:39:09 2025 ***
+SPECIAL ROUTE ran on directory: /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design
+SPECIAL ROUTE ran on machine: ece-rschsrv.ece.gatech.edu (Linux 4.18.0-553.69.1.el8_10.x86_64 Xeon 2.80Ghz)
+
+Begin option processing ...
+srouteConnectPowerBump set to false
+routeSelectNet set to "VDD VSS"
+routeSpecial set to true
+srouteConnectBlockPin set to false
+srouteConnectConverterPin set to false
+srouteConnectPadPin set to false
+srouteConnectStripe set to false
+srouteCorePinLayer set to "1"
+srouteFollowCorePinEnd set to 3
+srouteFollowPadPin set to false
+srouteJogControl set to "preferWithChanges differentLayer"
+srouteMaxBlockPinLayer set to 4
+srouteMinBlockPinLayer set to 3
+sroutePadPinAllPorts set to true
+srouteRoutePowerBarPortOnBothDir set to true
+srouteStopBlockPin set to "nearestTarget"
+End option processing: cpu: 0:00:00, real: 0:00:00, peak: 1143.00 megs.
+
+Reading DB technology information...
+Finished reading DB technology information.
+Reading floorplan and netlist information...
+Finished reading floorplan and netlist information.
+**WARN: (IMPSR-4302):	Cap-table/qrcTechFile is found in the design, so the same information from the technology file will be ignored.
+Read in 11 layers, 5 routing layers, 1 overlap layer
+Read in 118 macros, 38 used
+Read in 38 components
+  36 core components: 36 unplaced, 0 placed, 0 fixed
+  2 block/ring components: 0 unplaced, 0 placed, 2 fixed
+Read in 38 logical pins
+Read in 1 blockages
+Read in 38 nets
+Read in 2 special nets, 2 routed
+Read in 76 terminals
+2 nets selected.
+
+Begin power routing ...
+CPU time for VDD FollowPin 0 seconds
+CPU time for VSS FollowPin 0 seconds
+  Number of Core ports routed: 505  open: 97
+  Number of Followpin connections: 301
+End power routing: cpu: 0:01:11, real: 0:01:12, peak: 1369.00 megs.
+
+
+
+ Begin updating DB with routing results ...
+ Updating DB with 4 via definition ...Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+
+
+route_special post-processing starts at Sat Oct 11 00:40:21 2025
+The viaGen is rebuilding shadow vias for net VDD.
+route_special post-processing ends at Sat Oct 11 00:40:21 2025
+route_special created 818 wires.
+ViaGen created 1518 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|  met1  |       812      |       NA       |
+|   via  |       510      |        0       |
+|  met2  |        6       |       NA       |
+|  via2  |       504      |        0       |
+|  via3  |       504      |        0       |
++--------+----------------+----------------+
+#% End route_special (date=10/11 00:40:21, total cpu=0:01:12, real=0:01:12, peak res=2955.8M, current mem=2732.8M)
+@file 19:
+@@file 20: add_stripes -nets {VDD VSS} -layer met5 -direction horizontal -width 3 -spacing 20 -set_to_set_distance 50 -start_from bottom -start_offset 5 -switch_layer_over_obs false -max_same_layer_jog_length 2 -pad_core_ring_top_layer_limit met5 -pad_core_ring_bottom_layer_limit met1 -block_ring_top_layer_limit met5 -block_ring_bottom_layer_limit met4 -use_wire_group 0 -snap_wire_center_to_grid none
+#% Begin add_stripes (date=10/11 00:40:21, mem=2732.8M)
+
+Initialize fgc environment(mem: 2732.9M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2732.9M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.0M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.0M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.0M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2733.8M)
+Stripe generation is complete.
+vias are now being generated.
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met3 & met5 at (34.66, 34.66) (708.24, 36.40).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met3 & met5 at (34.66, 34.66) (708.24, 36.40).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (713.00, 87.66) (995.50, 87.90).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (992.50, 87.66) (995.90, 88.06).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (995.90, 87.66) (1002.70, 88.06).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (713.00, 137.34) (995.90, 137.74).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (995.90, 137.34) (1002.70, 137.74).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (713.00, 187.02) (995.90, 187.42).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (995.90, 187.02) (1002.70, 187.42).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (713.00, 236.70) (995.90, 237.10).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (995.90, 236.70) (1002.70, 237.10).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (713.00, 286.38) (995.90, 286.78).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (995.90, 286.38) (1002.70, 286.78).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (713.00, 336.06) (995.90, 336.46).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (995.90, 336.06) (1002.70, 336.46).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (713.00, 385.74) (995.90, 386.14).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (995.90, 385.74) (1002.70, 386.14).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (713.00, 435.42) (995.90, 435.82).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (995.90, 435.42) (1002.70, 435.82).
+**WARN: (IMPPP-532):	ViaGen Warning: The top layer and bottom layer have same direction but only orthogonal via is allowed between layer met5 & met1 at (712.97, 435.42) (713.36, 435.82).
+**WARN: (EMS-27):	Message (IMPPP-532) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+add_stripes created 66 wires.
+ViaGen created 172 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   via  |        8       |        0       |
+|  via2  |       10       |        0       |
+|  via3  |       10       |        0       |
+|  met4  |        8       |       NA       |
+|  via4  |       144      |        0       |
+|  met5  |       58       |       NA       |
++--------+----------------+----------------+
+#% End add_stripes (date=10/11 00:40:21, total cpu=0:00:00.1, real=0:00:00.0, peak res=2734.2M, current mem=2734.2M)
+@file 21:
+@@file 22: add_stripes -nets {VDD VSS} -layer met4 -direction vertical -width 3 -spacing 20 -set_to_set_distance 50 -start_from left -start_offset 5 -switch_layer_over_obs false -max_same_layer_jog_length 2 -pad_core_ring_top_layer_limit met5 -pad_core_ring_bottom_layer_limit met1 -block_ring_top_layer_limit met5 -block_ring_bottom_layer_limit met4 -use_wire_group 0 -snap_wire_center_to_grid none
+#% Begin add_stripes (date=10/11 00:40:21, mem=2734.2M)
+
+Initialize fgc environment(mem: 2734.2M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 2734.2M)
+Stripe generation is complete.
+vias are now being generated.
+**WARN: (IMPPP-612):	The intersection area is insufficient to satisfy MINIMUMCUT rule, so no via was created between layer: met3 & met4, size: 3.00 x 0.40 at (36.40, 446.26).
+**WARN: (IMPPP-612):	The intersection area is insufficient to satisfy MINIMUMCUT rule, so no via was created between layer: met3 & met4, size: 3.00 x 0.40 at (86.40, 446.26).
+**WARN: (IMPPP-612):	The intersection area is insufficient to satisfy MINIMUMCUT rule, so no via was created between layer: met3 & met4, size: 3.00 x 0.40 at (136.40, 446.26).
+**WARN: (IMPPP-612):	The intersection area is insufficient to satisfy MINIMUMCUT rule, so no via was created between layer: met3 & met4, size: 3.00 x 0.40 at (586.40, 446.26).
+**WARN: (IMPPP-612):	The intersection area is insufficient to satisfy MINIMUMCUT rule, so no via was created between layer: met3 & met4, size: 3.00 x 0.40 at (636.40, 446.26).
+**WARN: (IMPPP-612):	The intersection area is insufficient to satisfy MINIMUMCUT rule, so no via was created between layer: met3 & met4, size: 3.00 x 0.40 at (686.40, 446.26).
+add_stripes created 59 wires.
+ViaGen created 14235 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|   via  |      4476      |        0       |
+|  via2  |      4476      |        0       |
+|  via3  |      4476      |        0       |
+|  met4  |       59       |       NA       |
+|  via4  |       807      |        0       |
++--------+----------------+----------------+
+#% End add_stripes (date=10/11 00:40:22, total cpu=0:00:00.6, real=0:00:01.0, peak res=2734.2M, current mem=2734.2M)
+@file 23:
+@file 24:
+#@ End verbose source ./scripts/add_power.tcl
+@file 52:
+@file 53: ## Add Pins
+@file 54: # Source an external script to add pins to the design
+@file 55: source ./scripts/add_pins.tcl
+#@ Begin verbose source ./scripts/add_pins.tcl (pre)
+@file 1: # Set the status of all partition pins to "unplaced"
+@file 2: # This ensures that all pins in the partition are marked as not yet placed in the design.
+@@file 3: set_partition_pin_status -pins * -status unplaced
+Status change applied to pin * of top level cell top_lvl.
+Processed 38 pins over 1 partitions.
+@file 4:
+@file 5: # Edit pin placement properties for all pins
+@file 6: # - `-fixed_pin`: Marks the pins as fixed, meaning their position will not change during optimization.
+@file 7: # - `-pin *`: Applies the changes to all pins in the design.
+@file 8: # - `-pattern fill_optimised`: Specifies a placement pattern for the pins, optimized for filling.
+@file 9: # - `-layer {2 3 4 5}`: Assigns the pins to metal layers 2, 3, 4, and 5 for routing purposes.
+@file 10: # - `-start {10 10}` and `-end {10 10}`: Sets both the start and end coordinates of pin placement to (10, 10), to spread pins over all edges of the rectangular floorplan.
+@@file 11: edit_pin -fixed_pin -pin * -pattern fill_optimised -layer {2 3 4 5} -start {10 10} -end {10 10}
+To speed up, if you have to run multiple edit_pin commands then wrap all edit_pin commands within  'set_db assign_pins_edit_in_batch true' (then edit_pin commands) and 'set_db assign_pins_edit_in_batch false'
+Successfully spread [38] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 2750.8M).
+@file 12:
+@file 13: # Disable batch mode for pin assignment edits
+@file 14: # When `assign_pins_edit_in_batch` is set to false, pin edits are applied immediately rather than being queued for batch processing.
+@@file 15: set_db assign_pins_edit_in_batch false
+@file 16:
+#@ End verbose source ./scripts/add_pins.tcl
+@file 56:
+@file 57: # Align all elements in the floorplan to the nearest grid point
+@@file 58: snap_floorplan -all
+@file 59:
+@file 60: # Conditional block for optional macro placement and optimization (currently disabled)
+@file 61: if {0} {...}
+@file 74:
+@file 75: # Print a message indicating the end of the floorplan script
+@file 76: puts "ENDING FLOORPLAN.TCL"
+ENDING FLOORPLAN.TCL
+@file 77:
+#@ End verbose source ./scripts/floorplan.tcl
+#@ End verbose flow_step implementation.floorplan.init_floorplan
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:          77.53             78                                      init_floorplan
+#@ Begin verbose flow_step implementation.floorplan.commit_power_intent
+@flow 2: if {[join [dict values [get_db init_power_intent_files]]] ne {}} {...}
+#@ End verbose flow_step implementation.floorplan.commit_power_intent
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:           4.73              5                                      commit_power_intent
+#@ Begin verbose flow_step implementation.floorplan.add_tracks
+@flow 2: #- generate tracks after creating floorplan
+@flow 3: if {[llength [get_db current_design .track_patterns]] == 0} {...}
+#@ End verbose flow_step implementation.floorplan.add_tracks
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:           4.79              5                                      add_tracks
+#@ Begin verbose flow_step implementation.floorplan.block_finish
+@flow 2: apply {{} {
+    #- Make sure flow_report_name is reset from any reports executed during the flow
+    set_db flow_report_name [get_db [lindex [get_db flow_hier_path] end] .name]
+    #- Set DB for handoff to Innovus
+    if {[is_flow -inside flow:syn_opt]} {
+      set_db flow_write_db_common true
+    }
+  
+    #- Set value for SPEF output file generation
+    if {[get_db flow_branch] ne ""} {
+      set out_dir [file join [get_db flow_db_directory] [get_db flow_branch]_[get_db flow_report_name]]
+    } else {
+      set out_dir [file join [get_db flow_db_directory] [get_db flow_report_name]]
+    }
+    set_db flow_spef_directory $out_dir
+  
+    #- Store non-default root attributes to metrics
+    catch {report_obj -tcl} flow_root_config
+    if {[dict exists $flow_root_config root:/]} {
+      set flow_root_config [dict get $flow_root_config root:/]
+    } elseif {[dict exists $flow_root_config root:]} {
+      set flow_root_config [dict get $flow_root_config root:]
+    } else {
+    }
+    foreach key [dict keys $flow_root_config] {
+      if {[string length [dict get $flow_root_config $key]] > 200} {
+        dict set flow_root_config $key "\[long value truncated\]"
+      }
+    }
+    set_metric -name flow.root_config -value $flow_root_config
+  }}
+#@ End verbose flow_step implementation.floorplan.block_finish
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:           5.13              5                                      block_finish
+#% Begin save design ... (date=10/11 00:40:38, mem=2749.5M)
+ff_v1.98_0C tt_v1.8_25C ss_v1.62_125C
+Nominal_25C
+% Begin Save ccopt configuration ... (date=10/11 00:40:38, mem=2749.5M)
+% End Save ccopt configuration ... (date=10/11 00:40:38, total cpu=0:00:00.0, real=0:00:00.0, peak res=2750.6M, current mem=2750.6M)
+% Begin Save netlist data ... (date=10/11 00:40:38, mem=2750.6M)
+Writing Binary DB to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/floorplan.enc_2/top_lvl.v.bin in single-threaded mode...
+% End Save netlist data ... (date=10/11 00:40:38, total cpu=0:00:00.0, real=0:00:01.0, peak res=2750.6M, current mem=2750.4M)
+Saving symbol-table file ...
+Saving congestion map file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/floorplan.enc_2/top_lvl.route.congmap.gz ...
+% Begin Save AAE data ... (date=10/11 00:40:40, mem=2750.5M)
+Saving AAE Data ...
+% End Save AAE data ... (date=10/11 00:40:40, total cpu=0:00:00.1, real=0:00:00.0, peak res=2751.1M, current mem=2751.1M)
+Saving preference file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/floorplan.enc_2/gui.pref.tcl ...
+Saving mode setting ...
+Saving root attributes to be loaded post write_db ...
+**WARN: (IMPMF-5054):	fill_setting_save command is obsolete and should not be used any more. It still works in this release but will be removed in future release. Recommend to use Pegasus metal fill flow which is the replacement.
+Saving global file ...
+Saving root attributes to be loaded previous write_db ...
+% Begin Save floorplan data ... (date=10/11 00:40:42, mem=2757.1M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=10/11 00:40:43, total cpu=0:00:00.0, real=0:00:01.0, peak res=2757.3M, current mem=2757.3M)
+Saving PG file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/floorplan.enc_2/top_lvl.pg.gz, version#2, (Created by Innovus v25.11-s102_1 on Sat Oct 11 00:40:43 2025)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2757.3M) ***
+*info - save blackBox cells to lef file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/floorplan.enc_2/top_lvl.bbox.lef
+Saving Drc markers ...
+... 97 markers are saved ...
+... 0 geometry drc markers are saved ...
+... 0 antenna drc markers are saved ...
+% Begin Save placement data ... (date=10/11 00:40:44, mem=2757.9M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=10/11 00:40:44, total cpu=0:00:00.1, real=0:00:00.0, peak res=2758.2M, current mem=2758.2M)
+% Begin Save routing data ... (date=10/11 00:40:44, mem=2758.2M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:01.0 mem=2759.2M) ***
+% End Save routing data ... (date=10/11 00:40:45, total cpu=0:00:00.0, real=0:00:01.0, peak res=2758.4M, current mem=2758.4M)
+Saving property file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/floorplan.enc_2/top_lvl.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2762.1M) ***
+Saving preRoute extracted patterns in file '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/floorplan.enc_2/top_lvl.techData.gz' ...
+Saving preRoute extraction data in directory '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/floorplan.enc_2/extraction/' ...
+% Begin Save power constraints data ... (date=10/11 00:40:45, mem=2762.2M)
+% End Save power constraints data ... (date=10/11 00:40:45, total cpu=0:00:00.1, real=0:00:00.0, peak res=2762.2M, current mem=2762.2M)
+Nominal_25C
+Nominal_25C
+Nominal_25C
+**WARN: (GLOBAL-100):	Global 'timing_enable_backward_compatible_mmmc_mode' has become obsolete. It will be removed in the next release.
+**WARN: (GLOBAL-100):	Global 'timing_enable_backward_compatible_mmmc_mode' has become obsolete. It will be removed in the next release.
+Generated self-contained design floorplan.enc_2
+#% End save design ... (date=10/11 00:40:46, total cpu=0:00:03.1, real=0:00:08.0, peak res=2798.1M, current mem=2798.1M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPMF-5054           1  fill_setting_save command is obsolete an...
+WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+*** Message Summary: 3 warning(s), 0 error(s)
+
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   write_db
+#@ Begin verbose flow_step implementation.floorplan.write_output_screenshot
+@flow 2: set inputstring [get_db flow_starting_db]
+@flow 3: set stepname [lindex $inputstring [expr {[llength stepname]}]]
+@flow 4: set filename [file tail $stepname]
+@flow 5: set rootname [file rootname $filename]
+@flow 6: set outfile "./output/screenshots/${rootname}.gif"
+@flow 7: # Define the directory name
+@flow 8: set dirName "output/screenshots"
+@flow 10: # Check if the directory exists
+@flow 11: if {![file exists $dirName]} {...
+@flow 15: } else {
+@flow 16: puts "Directory '$dirName' already exists."
+Directory 'output/screenshots' already exists.
+@flow 17: }
+@@flow 18: write_to_gif $outfile
+#@ End verbose flow_step implementation.floorplan.write_output_screenshot
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:           4.98              5                                      write_output_screenshot
+#@ Begin verbose flow_step implementation.floorplan.schedule_floorplan_report_floorplan
+@@flow 2: schedule_flow -flow report_floorplan -include_in_metrics
+#@ End verbose flow_step implementation.floorplan.schedule_floorplan_report_floorplan
+
+Program version = 25.11-s102_1
+Working directory = /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design
+Databases directory = /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs
+Starting time = Oct 11, 2025 00:38:53
+Ending time = Oct 11, 2025 00:41:00
+
+Run Flow Summary
+---------------------
+
+Steps run:  implementation.floorplan.block_start implementation.floorplan.init_innovus.init_innovus_yaml implementation.floorplan.init_innovus.init_innovus_user implementation.floorplan.init_floorplan implementation.floorplan.commit_power_intent implementation.floorplan.add_tracks implementation.floorplan.block_finish implementation.floorplan.write_output_screenshot implementation.floorplan.schedule_floorplan_report_floorplan
+
+Step status:
+     implementation.floorplan.block_start                                 success
+     implementation.floorplan.init_innovus.init_innovus_yaml              success
+     implementation.floorplan.init_innovus.init_innovus_user              success
+     implementation.floorplan.init_floorplan                              success
+     implementation.floorplan.commit_power_intent                         success
+     implementation.floorplan.add_tracks                                  success
+     implementation.floorplan.block_finish                                success
+     implementation.floorplan.write_output_screenshot                     success
+     implementation.floorplan.schedule_floorplan_report_floorplan         success
+
+ ---------------------------------------------------------------------------------------------------- 
+| Snapshot    | flow.cputime (s) | flow.realtime (s) | timing.setup.tns (ns) | timing.setup.wns (ns) |
+|-------------+------------------+-------------------+-----------------------+-----------------------|
+| syn_generic | 0:02:32          | 0:02:47           |                    -0 |                -0.019 |
+| syn_map     | 0:01:46          | 0:01:53           |                     0 |                 0.041 |
+| syn_opt     | 0:01:36          | 0:01:45           |                     0 |                 0.003 |
+| floorplan   | 0:02:32          | 0:02:38           |                       |                       |
+ ---------------------------------------------------------------------------------------------------- 
+*** Message Summary: 205 warning(s), 2 error(s)
+
+
+*** Memory Usage v#1 (Current mem = 2980.543M, initial mem = 947.168M) ***
+--- Ending "Innovus" (totcpu=0:02:46, real=0:02:57, mem=2980.5M) ---

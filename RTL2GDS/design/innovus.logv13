@@ -1,0 +1,650 @@
+[10/12 00:08:25      0s] 
+[10/12 00:08:25      0s] Cadence Innovus(TM) Implementation System.
+[10/12 00:08:25      0s] Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+[10/12 00:08:25      0s] 
+[10/12 00:08:25      0s] Version:	v25.11-s102_1, built Wed Aug 27 13:03:08 PDT 2025
+[10/12 00:08:25      0s] Options:	-stylus 
+[10/12 00:08:25      0s] Date:		Sun Oct 12 00:08:25 2025
+[10/12 00:08:25      0s] Host:		ece-rschsrv.ece.gatech.edu (x86_64 w/Linux 4.18.0-553.69.1.el8_10.x86_64) (22cores*88cpus*Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz 56320KB)
+[10/12 00:08:25      0s] OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+[10/12 00:08:25      0s] 
+[10/12 00:08:25      0s] License:
+[10/12 00:08:25      0s] 		[00:08:25.185721] Configured Lic search path (25.01-s002): 5280@ece-winlic.ece.gatech.edu
+[10/12 00:08:25      0s] 
+[10/12 00:08:25      0s] 		invs	Innovus Implementation System	25.1	checkout succeeded
+[10/12 00:08:25      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[10/12 00:08:26      0s] **ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+[10/12 00:08:26      0s] Type 'man IMPOAX-124' for more detail.
+[10/12 00:08:26      0s] **ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+[10/12 00:08:26      0s] Type 'man IMPOAX-332' for more detail.
+[10/12 00:08:26      0s] INFO: OA features are disabled in this session.
+[10/12 00:08:45     19s] Memory management switch to non-aggressive memory release mode.
+[10/12 00:08:45     19s] 
+[10/12 00:08:45     19s] OS Mmap count monitoring thread starts. Limit of OS Mmap count is 65530
+[10/12 00:08:45     19s] 
+[10/12 00:08:46     20s] 
+[10/12 00:08:46     20s] 
+[10/12 00:08:50     23s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v25.11-s102_1 (64bit) 08/27/2025 13:03 (Linux 4.18.0-305.el8.x86_64)
+[10/12 00:08:55     28s] @(#)CDS: NanoRoute 25.11-s102_1 NR250730-0928/25_11-UB (database version 18.20.674) {superthreading v2.20}
+[10/12 00:08:55     28s] @(#)CDS: AAE 25.11-s028 (64bit) 08/27/2025 (Linux 4.18.0-305.el8.x86_64)
+[10/12 00:08:55     28s] @(#)CDS: CTE 25.11-s034_1 () Aug 18 2025 08:55:47 ( )
+[10/12 00:08:55     28s] @(#)CDS: SYNTECH 25.11-s013_1 () Jul 30 2025 05:18:51 ( )
+[10/12 00:08:55     28s] @(#)CDS: CPE v25.11-s029
+[10/12 00:08:55     28s] @(#)CDS: IQuantus/TQuantus 24.1.0-s290 (64bit) Sun Jul 20 21:40:56 PDT 2025 (Linux 4.18.0-305.el8.x86_64)
+[10/12 00:08:55     28s] @(#)CDS: OA 22.62-p010 Tue Jun 10 08:32:29 2025
+[10/12 00:08:55     28s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[10/12 00:08:55     28s] @(#)CDS: RCDB 11.15.0
+[10/12 00:08:55     28s] @(#)CDS: STYLUS 25.10-b003_1 (03/20/2025 14:55 PDT)
+[10/12 00:08:55     28s] @(#)CDS: IntegrityPlanner-25.11-186 (25.11) (2025-07-16 18:29:01+0800)
+[10/12 00:08:55     28s] @(#)CDS: SYNTHESIS_ENGINE 25.11-s095
+[10/12 00:08:55     28s] @(#)CDS: TCDB v25.10-b001
+[10/12 00:08:55     28s] Create and set the environment variable TMPDIR to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/innovus_temp_3278733_bfcb0da2-75d1-458c-bdeb-f01126b48529_ece-rschsrv.ece.gatech.edu_akumar933_KHxe79.
+
+[10/12 00:08:55     28s] Create and set the environment variable TMPDIR to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/innovus_temp_3278733_bfcb0da2-75d1-458c-bdeb-f01126b48529_ece-rschsrv.ece.gatech.edu_akumar933_KHxe79.
+[10/12 00:08:55     28s] 
+[10/12 00:08:55     28s] Change the soft stacksize limit to 0.2%RAM (515 mbytes). Set global soft_stack_size_limit to change the value.
+[10/12 00:08:57     30s] [INFO] Loading Pegasus 24.13 fill procedures
+[10/12 00:09:00     32s] Info: Process UID = 3278733 / bfcb0da2-75d1-458c-bdeb-f01126b48529 / y6Y92EwkiD
+[10/12 00:09:04     36s] 
+[10/12 00:09:04     36s] **INFO:  MMMC transition support version v31-84 
+[10/12 00:09:04     36s] 
+[10/12 00:09:11     43s] @innovus 1> pwd /nethome/user/Physical-Design-Onboarding-Project/RTL2GDS/design
+[10/12 00:09:56     45s] wrong # args: should be "pwd"
+wrong # args: should be "pwd"
+[10/12 00:09:56     45s] @innovus 2> read_db dbs/postroute.enc
+[10/12 00:10:08     46s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+#% Begin load design ... (date=10/12 00:10:08, mem=2006.4M)
+[10/12 00:10:10     48s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:10     48s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:10     48s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:10     48s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:10     48s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:10     48s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] AAE_INFO: switching set_db delaycal_enable_si from false to true ...
+[10/12 00:10:11     49s] AAE_INFO: The setting is changed from false to true in set_db delaycal_enable_si
+[10/12 00:10:11     49s] **WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+[10/12 00:10:11     49s] ##  Process: 130           (User Set)               
+[10/12 00:10:11     49s] ##     Node: (not set)                           
+[10/12 00:10:11     49s] 
+[10/12 00:10:11     49s] ##  Check design process and node:  
+[10/12 00:10:11     49s] ##  Design tech node is not set.
+[10/12 00:10:11     49s] 
+[10/12 00:10:11     49s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[10/12 00:10:11     49s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[10/12 00:10:11     49s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[10/12 00:10:11     49s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[10/12 00:10:11     49s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[10/12 00:10:11     49s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/12 00:10:11     49s] Loading design 'top_lvl' saved by 'Innovus' '25.11-s102_1' on 'Fri Oct 10 22:26:55 2025'.
+[10/12 00:10:11     49s] **ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+[10/12 00:10:11     49s] Type 'man IMPOAX-124' for more detail.
+[10/12 00:10:11     49s] **ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+[10/12 00:10:11     49s] Type 'man IMPOAX-332' for more detail.
+[10/12 00:10:11     49s] Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/cadence_sky130/sky130_scl_9T_0.0.5/lib/sky130_tt_1.8_25_nldm.lib' ...
+[10/12 00:10:12     50s] Read 109 cells in library 'sky130_tt_1.8_25' 
+[10/12 00:10:12     50s] Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/sram_sky130/lib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib' ...
+[10/12 00:10:12     50s] Read 1 cells in library 'sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib' 
+[10/12 00:10:12     50s] Ending "PreSetAnalysisView" (total cpu=0:00:00.9, real=0:00:01.0, peak res=2080.2M, current mem=2021.9M)
+[10/12 00:10:12     50s] 
+[10/12 00:10:12     50s] Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/libs/lef/sky130_scl_9T.tlef ...
+[10/12 00:10:12     50s] 
+[10/12 00:10:12     50s] Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/libs/lef/sky130_scl_9T.lef ...
+[10/12 00:10:12     50s] Set DBUPerIGU to M2 pitch 460.
+[10/12 00:10:12     50s] 
+[10/12 00:10:12     50s] Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/libs/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef ...
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-200):	Pin 'din0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-200' for more detail.
+[10/12 00:10:12     50s] **WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+[10/12 00:10:12     50s] To increase the message display limit, refer to the product command reference manual.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (IMPLF-201):	Pin 'dout0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/12 00:10:12     50s] Type 'man IMPLF-201' for more detail.
+[10/12 00:10:12     50s] **WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+[10/12 00:10:12     50s] To increase the message display limit, refer to the product command reference manual.
+[10/12 00:10:12     50s] 
+[10/12 00:10:12     50s] ##  Check design process and node:  
+[10/12 00:10:12     50s] ##  Design tech node is not set.
+[10/12 00:10:12     50s] 
+[10/12 00:10:12     50s] Loading view definition file from /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/viewDefinition.tcl
+[10/12 00:10:12     50s] % Begin Load netlist data ... (date=10/12 00:10:12, mem=2030.5M)
+[10/12 00:10:12     50s] *** Begin netlist parsing (mem=2030.5M) ***
+[10/12 00:10:12     50s] Created 110 new cells from 2 timing libraries.
+[10/12 00:10:12     50s] Reading netlist ...
+[10/12 00:10:12     50s] Backslashed names will retain backslash and a trailing blank character.
+[10/12 00:10:12     50s] Reading verilogBinary netlist '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.v.bin'
+[10/12 00:10:12     50s] 
+[10/12 00:10:12     50s] *** Memory Usage v#1 (Current mem = 2038.090M, initial mem = 919.430M) ***
+[10/12 00:10:12     50s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2038.1M) ***
+[10/12 00:10:13     50s] % End Load netlist data ... (date=10/12 00:10:12, total cpu=0:00:00.1, real=0:00:01.0, peak res=2038.2M, current mem=2038.2M)
+[10/12 00:10:13     50s] Top level cell is top_lvl.
+[10/12 00:10:14     52s] Hooked 110 DB cells to tlib cells.
+[10/12 00:10:14     52s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2045.8M, current mem=2045.8M)
+[10/12 00:10:14     52s] Starting recursive module instantiation check.
+[10/12 00:10:14     52s] No recursion found.
+[10/12 00:10:14     52s] Building hierarchical netlist for Cell top_lvl ...
+[10/12 00:10:14     52s] ***** UseNewTieNetMode *****.
+[10/12 00:10:14     52s] *** Netlist is unique.
+[10/12 00:10:14     52s] Setting Std. cell height to 4140 DBU (smallest netlist inst).
+[10/12 00:10:14     52s] ** info: there are 119 modules.
+[10/12 00:10:14     52s] ** info: there are 1122 stdCell insts.
+[10/12 00:10:14     52s] ** info: there are 1122 stdCell insts with at least one signal pin.
+[10/12 00:10:14     52s] ** info: there are 2 macros.
+[10/12 00:10:14     52s] 
+[10/12 00:10:14     52s] *** Memory Usage v#1 (Current mem = 2077.320M, initial mem = 919.430M) ***
+[10/12 00:10:14     52s] *info: set bottom ioPad orient R0
+[10/12 00:10:14     52s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/12 00:10:14     52s] Type 'man IMPFP-3961' for more detail.
+[10/12 00:10:14     52s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/12 00:10:14     52s] Type 'man IMPFP-3961' for more detail.
+[10/12 00:10:15     52s] Start create_tracks
+[10/12 00:10:15     52s] Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+[10/12 00:10:15     52s] Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+[10/12 00:10:15     52s] Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+[10/12 00:10:15     52s] Loading preference file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/gui.pref.tcl ...
+[10/12 00:10:15     53s] **WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+[10/12 00:10:15     53s] ##  Process: 130           (User Set)               
+[10/12 00:10:15     53s] ##     Node: (not set)                           
+[10/12 00:10:15     53s] 
+[10/12 00:10:15     53s] ##  Check design process and node:  
+[10/12 00:10:15     53s] ##  Design tech node is not set.
+[10/12 00:10:15     53s] 
+[10/12 00:10:15     53s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[10/12 00:10:15     53s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[10/12 00:10:15     53s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[10/12 00:10:15     53s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[10/12 00:10:15     53s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[10/12 00:10:15     53s] Effort level <high> specified for tdgp_reg2reg_default path_group
+[10/12 00:10:15     53s] Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+[10/12 00:10:15     53s] **WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+[10/12 00:10:15     53s] Change floorplan default-technical-site to 'CoreSite'.
+[10/12 00:10:16     53s] Extraction setup Delayed 
+[10/12 00:10:16     53s] *Info: initialize multi-corner CTS.
+[10/12 00:10:16     53s] Ending "SetAnalysisView" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2396.4M, current mem=2132.4M)
+[10/12 00:10:16     54s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[10/12 00:10:16     54s] 
+[10/12 00:10:16     54s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[10/12 00:10:16     54s] Summary for sequential cells identification: 
+[10/12 00:10:16     54s]   Identified SBFF number: 16
+[10/12 00:10:16     54s]   Identified MBFF number: 0
+[10/12 00:10:16     54s]   Identified SB Latch number: 2
+[10/12 00:10:16     54s]   Identified MB Latch number: 0
+[10/12 00:10:16     54s]   Not identified SBFF number: 0
+[10/12 00:10:16     54s]   Not identified MBFF number: 0
+[10/12 00:10:16     54s]   Not identified SB Latch number: 0
+[10/12 00:10:16     54s]   Not identified MB Latch number: 0
+[10/12 00:10:16     54s]   Number of sequential cells which are not FFs: 1
+[10/12 00:10:16     54s] Total number of combinational cells: 87
+[10/12 00:10:16     54s] Total number of sequential cells: 19
+[10/12 00:10:16     54s] Total number of tristate cells: 3
+[10/12 00:10:16     54s] Total number of level shifter cells: 0
+[10/12 00:10:16     54s] Total number of power gating cells: 0
+[10/12 00:10:16     54s] Total number of isolation cells: 0
+[10/12 00:10:16     54s] Total number of power switch cells: 0
+[10/12 00:10:16     54s] Total number of pulse generator cells: 0
+[10/12 00:10:16     54s] Total number of always on buffers: 0
+[10/12 00:10:16     54s] Total number of retention cells: 0
+[10/12 00:10:16     54s] Total number of physical cells: 0
+[10/12 00:10:16     54s] List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8[10/12 00:10:16     54s] 
+[10/12 00:10:16     54s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+ BUFX8 BUFX16
+[10/12 00:10:16     54s] Total number of usable buffers: 7
+[10/12 00:10:16     54s] List of unusable buffers:
+[10/12 00:10:16     54s] Total number of unusable buffers: 0
+[10/12 00:10:16     54s] List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+[10/12 00:10:16     54s] Total number of usable inverters: 9
+[10/12 00:10:16     54s] List of unusable inverters:
+[10/12 00:10:16     54s] Total number of unusable inverters: 0
+[10/12 00:10:16     54s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+[10/12 00:10:16     54s] Total number of identified usable delay cells: 4
+[10/12 00:10:16     54s] List of identified unusable delay cells:
+[10/12 00:10:16     54s] Total number of identified unusable delay cells: 0
+[10/12 00:10:16     54s] 
+[10/12 00:10:16     54s] TimeStamp Deleting Cell Server Begin ...
+[10/12 00:10:16     54s] 
+[10/12 00:10:16     54s] TimeStamp Deleting Cell Server End ...
+[10/12 00:10:16     54s] Ending "Cell type marking" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2409.3M, current mem=2409.3M)
+[10/12 00:10:16     54s] 
+[10/12 00:10:16     54s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[10/12 00:10:16     54s] Summary for sequential cells identification: 
+[10/12 00:10:16     54s]   Identified SBFF number: 16
+[10/12 00:10:16     54s]   Identified MBFF number: 0
+[10/12 00:10:16     54s]   Identified SB Latch number: 2
+[10/12 00:10:16     54s]   Identified MB Latch number: 0
+[10/12 00:10:16     54s]   Not identified SBFF number: 0
+[10/12 00:10:16     54s]   Not identified MBFF number: 0
+[10/12 00:10:16     54s]   Not identified SB Latch number: 0
+[10/12 00:10:16     54s]   Not identified MB Latch number: 0
+[10/12 00:10:16     54s]   Number of sequential cells which are not FFs: 1
+[10/12 00:10:16     54s]  Visiting view : tt_v1.8_25C_Nominal_25_func
+[10/12 00:10:16     54s]    : PowerDomain = none : Weighted F : unweighted  = 35.60 (1.000) with rcCorner = 0
+[10/12 00:10:16     54s]    : PowerDomain = none : Weighted F : unweighted  = 29.80 (1.000) with rcCorner = -1
+[10/12 00:10:16     54s]  Visiting view : tt_v1.8_25C_Nominal_25_func
+[10/12 00:10:16     54s]    : PowerDomain = none : Weighted F : unweighted  = 35.60 (1.000) with rcCorner = 0
+[10/12 00:10:16     54s]    : PowerDomain = none : Weighted F : unweighted  = 29.80 (1.000) with rcCorner = -1
+[10/12 00:10:16     54s] 
+[10/12 00:10:16     54s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[10/12 00:10:16     54s] 
+[10/12 00:10:16     54s] TimeStamp Deleting Cell Server Begin ...
+[10/12 00:10:16     54s] 
+[10/12 00:10:16     54s] TimeStamp Deleting Cell Server End ...
+[10/12 00:10:16     54s] Reading floorplan file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.fp.gz (mem = 2411.1M).
+[10/12 00:10:16     54s] % Begin Load floorplan data ... (date=10/12 00:10:16, mem=2410.5M)
+[10/12 00:10:17     54s] *info: reset 1578 existing net BottomPreferredLayer and AvoidDetour
+[10/12 00:10:17     54s] Deleting old partition specification.
+[10/12 00:10:17     54s] Set FPlanBox to (0 0 1025800 1301800)
+[10/12 00:10:17     54s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/12 00:10:17     54s] Type 'man IMPFP-3961' for more detail.
+[10/12 00:10:17     54s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/12 00:10:17     54s] Type 'man IMPFP-3961' for more detail.
+[10/12 00:10:17     54s]  ... processed partition successfully.
+[10/12 00:10:17     54s] Reading binary special route file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.fp.spr.gz (Created by Innovus v25.11-s102_1 on Fri Oct 10 22:26:53 2025, version: 1)
+[10/12 00:10:17     54s] Ending "Read special route file" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2412.2M, current mem=2412.2M)
+[10/12 00:10:17     54s] There are 6 nets with weight being set
+[10/12 00:10:17     54s] There are 6 nets with bottomPreferredRoutingLayer being set
+[10/12 00:10:17     54s] There are 22 nets with avoidDetour being set
+[10/12 00:10:17     54s] Extracting standard cell pins and blockage ...... 
+[10/12 00:10:17     54s] Pin and blockage extraction finished
+[10/12 00:10:17     54s] Delete all existing relative floorplan constraints.
+[10/12 00:10:17     54s] % End Load floorplan data ... (date=10/12 00:10:17, total cpu=0:00:00.1, real=0:00:01.0, peak res=2412.9M, current mem=2412.9M)
+[10/12 00:10:17     54s] Reading congestion map file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.route.congmap.gz ...
+[10/12 00:10:17     54s] % Begin Load SymbolTable ... (date=10/12 00:10:17, mem=2412.9M)
+[10/12 00:10:17     54s] Suppress "**WARN ..." messages.
+[10/12 00:10:17     54s] routingBox: (0 0) (1025800 1301800)
+[10/12 00:10:17     54s] coreBox:    (29900 29900) (995900 1271900)
+[10/12 00:10:17     54s] Un-suppress "**WARN ..." messages.
+[10/12 00:10:17     54s] % End Load SymbolTable ... (date=10/12 00:10:17, total cpu=0:00:00.1, real=0:00:00.0, peak res=2415.3M, current mem=2415.3M)
+[10/12 00:10:17     54s] Loading place ...
+[10/12 00:10:17     54s] % Begin Load placement data ... (date=10/12 00:10:17, mem=2415.3M)
+[10/12 00:10:17     54s] Reading placement file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.place.gz.
+[10/12 00:10:17     54s] ** Reading stdCellPlacement_binary (Created by Innovus v25.11-s102_1 on Fri Oct 10 22:26:54 2025, version# 2) ...
+[10/12 00:10:17     54s] Read Views for adaptive view pruning ...
+[10/12 00:10:17     54s] Read 0 views from Binary DB for adaptive view pruning
+[10/12 00:10:17     54s] *** applyConnectGlobalNets disabled.
+[10/12 00:10:17     54s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2416.7M) ***
+[10/12 00:10:17     54s] Total net length = 1.744e+05 (9.558e+04 7.885e+04) (ext = 2.269e+04)
+[10/12 00:10:17     54s] % End Load placement data ... (date=10/12 00:10:17, total cpu=0:00:00.1, real=0:00:00.0, peak res=2417.0M, current mem=2416.7M)
+[10/12 00:10:18     54s] Reading PG file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.pg.gz, version#2, (Created by Innovus v25.11-s102_1 on       Fri Oct 10 22:26:53 2025)
+[10/12 00:10:18     54s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:01.0 mem=2417.0M) ***
+[10/12 00:10:18     54s] % Begin Load routing data ... (date=10/12 00:10:18, mem=2417.0M)
+[10/12 00:10:18     54s] Reading routing file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.route.gz.
+[10/12 00:10:18     54s] Reading Innovus routing data (Created by Innovus v25.11-s102_1 on Fri Oct 10 22:26:54 2025 Format: 23.1) ...
+[10/12 00:10:18     54s] *** Total 1560 nets are successfully restored.
+[10/12 00:10:18     54s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2418.3M) ***
+[10/12 00:10:18     55s] % End Load routing data ... (date=10/12 00:10:18, total cpu=0:00:00.1, real=0:00:00.0, peak res=2418.3M, current mem=2417.3M)
+[10/12 00:10:18     55s] Loading Drc markers ...
+[10/12 00:10:18     55s] ... 7770 markers are loaded ...
+[10/12 00:10:18     55s] ... 7770 geometry drc markers are loaded ...
+[10/12 00:10:18     55s] ... 0 antenna drc markers are loaded ...
+[10/12 00:10:18     55s] TAT_INFO: ::restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[10/12 00:10:18     55s] Reading property file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.prop
+[10/12 00:10:18     55s] *** Completed restoreProperty (cpu=0:00:00.1 real=0:00:00.0 mem=2420.9M) ***
+[10/12 00:10:18     55s] Reading dirtyarea snapshot file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.db.da.gz (Create by Innovus v25.11-s102_1 on Fri Oct 10 22:26:54 2025, version: 8).
+[10/12 00:10:18     55s] Change floorplan default-technical-site to 'CoreSite'.
+[10/12 00:10:19     55s] eee: Design meta data file: /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/extraction/extractionMetaData.gz doesn't exist
+[10/12 00:10:19     55s] Extraction setup Started for TopCell top_lvl 
+[10/12 00:10:19     55s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[10/12 00:10:19     55s] Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+[10/12 00:10:19     55s] eee: __QRC_SADV_USE_LE__ is set 0
+[10/12 00:10:19     56s] Generating auto layer map file.
+[10/12 00:10:19     56s] eee: cut Layer Id 33 mapped to tech Id 6 of Layer mcon 
+[10/12 00:10:19     56s] eee:  LayerId	    Name	QrcTechId	QrcTechName	Type
+[10/12 00:10:19     56s] eee:       33	    mcon	        6	       mcon	Via            
+[10/12 00:10:19     56s] eee:        1	    met1	        7	     metal1	Metal          
+[10/12 00:10:19     56s] eee:       34	     via	        8	       via1	Via            
+[10/12 00:10:19     56s] eee:        2	    met2	        9	     metal2	Metal          
+[10/12 00:10:19     56s] eee:       35	    via2	       10	       via2	Via            
+[10/12 00:10:19     56s] eee:        3	    met3	       11	     metal3	Metal          
+[10/12 00:10:19     56s] eee:       36	    via3	       12	       via3	Via            
+[10/12 00:10:19     56s] eee:        4	    met4	       13	     metal4	Metal          
+[10/12 00:10:19     56s] eee:       37	    via4	       14	       via4	Via            
+[10/12 00:10:19     56s] eee:        5	    met5	       15	     metal5	Metal          
+[10/12 00:10:19     56s] eee: TechFile: /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/libs/mmmc/Nominal_25C/qrcTechFile
+[10/12 00:10:19     56s] eee: HoWee  : 0 0 0 0 0 
+[10/12 00:10:19     56s] eee: Erosn  : 0 0 0 0 0 
+[10/12 00:10:19     56s] eee: nrColor: 0 0 0 0 0 
+[10/12 00:10:20     56s] eee: Save / Restore of RC patterns enabled 
+[10/12 00:10:20     56s] eee: Pattern meta data check started
+[10/12 00:10:20     56s] eee: Pattern meta data check completed
+[10/12 00:10:20     56s] eee: Pattern data restore started
+[10/12 00:10:20     56s] Loading preRoute extracted patterns from file '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.techData.gz' ...
+[10/12 00:10:20     56s] eee: Pattern data restore completed
+[10/12 00:10:20     56s] Completed (cpu: 0:00:00.3 real: 0:00:01.0)
+[10/12 00:10:20     56s] eee: escapedRCCornerName (Nominal_25C)
+[10/12 00:10:20     56s] Set Shrink Factor to 1.00000
+[10/12 00:10:20     56s] Summary of Active RC-Corners : 
+[10/12 00:10:20     56s]  
+[10/12 00:10:20     56s]  Analysis View: tt_v1.8_25C_Nominal_25_func
+[10/12 00:10:20     56s]     RC-Corner Name        : Nominal_25C
+[10/12 00:10:20     56s]     RC-Corner Index       : 0
+[10/12 00:10:20     56s]     RC-Corner Temperature : 25 Celsius
+[10/12 00:10:20     56s]     RC-Corner Cap Table   : ''
+[10/12 00:10:20     56s]     RC-Corner PreRoute Res Factor         : 1
+[10/12 00:10:20     56s]     RC-Corner PreRoute Cap Factor         : 1
+[10/12 00:10:20     56s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[10/12 00:10:20     56s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[10/12 00:10:20     56s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[10/12 00:10:20     56s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[10/12 00:10:20     56s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[10/12 00:10:20     56s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+[10/12 00:10:20     56s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+[10/12 00:10:20     56s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[10/12 00:10:20     56s]     RC-Corner Technology file: '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/libs/mmmc/Nominal_25C/qrcTechFile'
+[10/12 00:10:20     56s] eee: RC Grid memory allocated = 51480 (26 X 33 X 5 X 12b)
+[10/12 00:10:20     56s] eee: pegSigSF=1.070000
+[10/12 00:10:20     56s] Initializing multi-corner resistance tables ...
+[10/12 00:10:20     56s] eee: Grid unit RC data computation started
+[10/12 00:10:20     56s] eee: Grid unit RC data computation completed
+[10/12 00:10:20     56s] eee: l=1 avDens=0.196605 usedTrk=7866.309595 availTrk=40010.820528 sigTrk=7866.309595
+[10/12 00:10:20     56s] eee: l=2 avDens=0.070987 usedTrk=1628.011615 availTrk=22933.950997 sigTrk=1628.011615
+[10/12 00:10:20     56s] eee: l=3 avDens=0.055013 usedTrk=791.009177 availTrk=14378.533271 sigTrk=791.009177
+[10/12 00:10:20     56s] eee: l=4 avDens=0.067702 usedTrk=2157.579253 availTrk=31868.806245 sigTrk=2157.579253
+[10/12 00:10:20     56s] eee: l=5 avDens=0.274148 usedTrk=2480.813574 availTrk=9049.180328 sigTrk=2480.813574
+[10/12 00:10:20     56s] eee: LAM-FP: thresh=1 ; dimX=2230.000000 ; dimY=2830.000000 ; multX=1.000000 ; multY=1.000000 ; minP=460 ; fpMult=1.000000 ;
+[10/12 00:10:20     56s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.431909 uaWl=1.000000 uaWlH=0.367700 aWlH=0.000000 lMod=0 pMax=0.898000 pMod=79 pModAss=50 wcR=0.332500 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.000000 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[10/12 00:10:20     56s] eee: dbu = 1000, Design = [ll(0.000000, 0.000000) ur(1025.800000, 1301.800000)], Layers = [f(5) b(0)], Grid size = 41.400000 um, Grid Dim = (25 X 32)
+[10/12 00:10:20     56s] eee: Metal Layers Info:
+[10/12 00:10:20     56s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[10/12 00:10:20     56s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[10/12 00:10:20     56s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[10/12 00:10:20     56s] eee: |     met1 |   1 |   0.140 |   0.140 |   0.460 |  0.181 |   0.89 | H | 0 |  1 |
+[10/12 00:10:20     56s] eee: |     met2 |   2 |   0.140 |   0.140 |   0.460 |  0.182 |   0.89 | V | 0 |  1 |
+[10/12 00:10:20     56s] eee: |     met3 |   3 |   0.300 |   0.300 |   0.610 |  0.335 |   0.16 | H | 0 |  1 |
+[10/12 00:10:20     56s] eee: |     met4 |   4 |   0.300 |   0.300 |   0.615 |  0.311 |   0.16 | V | 0 |  1 |
+[10/12 00:10:20     56s] eee: |     met5 |   5 |   1.600 |   1.600 |   3.660 |  0.260 |   0.02 | H | 0 |  1 |
+[10/12 00:10:20     56s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[10/12 00:10:20     56s] eee: uC/uR for corner Nominal_25C, min-width/min-spacing, 30 perc over/under densities.
+[10/12 00:10:20     56s] eee: +-----------------------NDR Info-----------------------+
+[10/12 00:10:20     56s] eee: NDR Count = 0, Fake NDR = 0
+[10/12 00:10:20     56s] Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+[10/12 00:10:20     56s] Start generating vias ..
+[10/12 00:10:20     56s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 inst_orient=1 via=1069576481 routing_via=1 timing=1 sns=1 ppa_info=1
+[10/12 00:10:20     56s] #Skip building auto via since it is not turned on.
+[10/12 00:10:20     56s] Extracting standard cell pins and blockage ...... 
+[10/12 00:10:20     56s] Pin and blockage extraction finished
+[10/12 00:10:20     56s] Via generation completed.
+[10/12 00:10:20     56s] % Begin Load power constraints ... (date=10/12 00:10:20, mem=2443.1M)
+[10/12 00:10:20     56s] source /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl_power_constraints.tcl
+[10/12 00:10:20     56s] 'set_default_switching_activity' finished successfully.
+[10/12 00:10:20     56s] % End Load power constraints ... (date=10/12 00:10:20, total cpu=0:00:00.1, real=0:00:00.0, peak res=2464.9M, current mem=2464.9M)
+[10/12 00:10:20     56s] % Begin load AAE data ... (date=10/12 00:10:20, mem=2482.0M)
+[10/12 00:10:21     57s] **WARN: (IMPESI-3505):	set_db delaycal_eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+[10/12 00:10:21     57s] AAE DB initialization (MEM=2496.957031 CPU=0:00:00.0 REAL=0:00:00.0) 
+[10/12 00:10:21     57s] % End load AAE data ... (date=10/12 00:10:21, total cpu=0:00:00.7, real=0:00:01.0, peak res=2497.0M, current mem=2497.0M)
+[10/12 00:10:21     57s] Restoring CCOpt config...
+[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[10/12 00:10:21     57s] Summary for sequential cells identification: 
+[10/12 00:10:21     57s]   Identified SBFF number: 16
+[10/12 00:10:21     57s]   Identified MBFF number: 0
+[10/12 00:10:21     57s]   Identified SB Latch number: 2
+[10/12 00:10:21     57s]   Identified MB Latch number: 0
+[10/12 00:10:21     57s]   Not identified SBFF number: 0
+[10/12 00:10:21     57s]   Not identified MBFF number: 0
+[10/12 00:10:21     57s]   Not identified SB Latch number: 0
+[10/12 00:10:21     57s]   Not identified MB Latch number: 0
+[10/12 00:10:21     57s]   Number of sequential cells which are not FFs: 1
+[10/12 00:10:21     57s]  Visiting view : tt_v1.8_25C_Nominal_25_func
+[10/12 00:10:21     57s]    : PowerDomain = none : Weighted F : unweighted  = 37.60 (1.000) with rcCorner = 0
+[10/12 00:10:21     57s]    : PowerDomain = none : Weighted F : unweighted  = 29.80 (1.000) with rcCorner = -1
+[10/12 00:10:21     57s]  Visiting view : tt_v1.8_25C_Nominal_25_func
+[10/12 00:10:21     57s]    : PowerDomain = none : Weighted F : unweighted  = 37.60 (1.000) with rcCorner = 0
+[10/12 00:10:21     57s]    : PowerDomain = none : Weighted F : unweighted  = 29.80 (1.000) with rcCorner = -1
+[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[10/12 00:10:21     57s]   Extracting original clock gating for core_clock...
+[10/12 00:10:21     57s]     clock_tree core_clock contains 90 sinks and 0 clock gates.
+[10/12 00:10:21     57s]   Extracting original clock gating for core_clock done.
+[10/12 00:10:21     57s]   The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+[10/12 00:10:21     57s]   The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+[10/12 00:10:21     57s] Restoring CCOpt config done.
+[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] TimeStamp Deleting Cell Server Begin ...
+[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] TimeStamp Deleting Cell Server End ...
+[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[10/12 00:10:21     57s] Summary for sequential cells identification: 
+[10/12 00:10:21     57s]   Identified SBFF number: 16
+[10/12 00:10:21     57s]   Identified MBFF number: 0
+[10/12 00:10:21     57s]   Identified SB Latch number: 2
+[10/12 00:10:21     57s]   Identified MB Latch number: 0
+[10/12 00:10:21     57s]   Not identified SBFF number: 0
+[10/12 00:10:21     57s]   Not identified MBFF number: 0
+[10/12 00:10:21     57s]   Not identified SB Latch number: 0
+[10/12 00:10:21     57s]   Not identified MB Latch number: 0
+[10/12 00:10:21     57s]   Number of sequential cells which are not FFs: 1
+[10/12 00:10:21     57s] Total number of combinational cells: 87
+[10/12 00:10:21     57s] Total number of sequential cells: 19
+[10/12 00:10:21     57s] Total number of tristate cells: 3
+[10/12 00:10:21     57s] Total number of level shifter cells: 0
+[10/12 00:10:21     57s] Total number of power gating cells: 0
+[10/12 00:10:21     57s] Total number of isolation cells: 0
+[10/12 00:10:21     57s] Total number of power switch cells: 0
+[10/12 00:10:21     57s] Total number of pulse generator cells: 0
+[10/12 00:10:21     57s] Total number of always on buffers: 0
+[10/12 00:10:21     57s] Total number of retention cells: 0
+[10/12 00:10:21     57s] Total number of physical cells: 0
+[10/12 00:10:21     57s] List of usable buffers: CLKBUFX2 BUFX2[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+ CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+[10/12 00:10:21     57s] Total number of usable buffers: 7
+[10/12 00:10:21     57s] List of unusable buffers:
+[10/12 00:10:21     57s] Total number of unusable buffers: 0
+[10/12 00:10:21     57s] List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+[10/12 00:10:21     57s] Total number of usable inverters: 9
+[10/12 00:10:21     57s] List of unusable inverters:
+[10/12 00:10:21     57s] Total number of unusable inverters: 0
+[10/12 00:10:21     57s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+[10/12 00:10:21     57s] Total number of identified usable delay cells: 4
+[10/12 00:10:21     57s] List of identified unusable delay cells:
+[10/12 00:10:21     57s] Total number of identified unusable delay cells: 0
+[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] TimeStamp Deleting Cell Server Begin ...
+[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] TimeStamp Deleting Cell Server End ...
+[10/12 00:10:21     57s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+[10/12 00:10:21     57s] timing_aocv_enable_gba_combine_launch_capture
+[10/12 00:10:21     57s] timing_enable_backward_compatible_latch_thru_mt_mode
+[10/12 00:10:21     57s] timing_enable_separate_device_slew_effect_sensitivities
+[10/12 00:10:21     57s] #% End load design ... (date=10/12 00:10:21, total cpu=0:00:11.3, real=0:00:13.0, peak res=2512.5M, current mem=2501.5M)
+[10/12 00:10:21     57s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] *** Summary of all messages that are not suppressed in this session:
+[10/12 00:10:21     57s] Severity  ID               Count  Summary                                  
+[10/12 00:10:21     57s] WARNING   IMPLF-200           60  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[10/12 00:10:21     57s] WARNING   IMPLF-201           64  Pin '%s' in macro '%s' has no ANTENNADIF...
+[10/12 00:10:21     57s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[10/12 00:10:21     57s] WARNING   IMPDBTCL-321        15  The attribute '%s' still works but will ...
+[10/12 00:10:21     57s] WARNING   IMPDB-6501           2  "set_db design_process_node" will be obs...
+[10/12 00:10:21     57s] WARNING   IMPESI-3505          1  set_db delaycal_eng_%s (default=%s) will...
+[10/12 00:10:21     57s] ERROR     IMPOAX-124           1  OpenAccess (OA) shared library installat...
+[10/12 00:10:21     57s] ERROR     IMPOAX-332           1  Failed to initialize OpenAccess (OA) dat...
+[10/12 00:10:21     57s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[10/12 00:10:21     57s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[10/12 00:10:21     57s] *** Message Summary: 148 warning(s), 2 error(s)
+[10/12 00:10:21     57s] 
+[10/12 00:10:21     57s] 0
+[10/12 00:10:21     57s] @innovus 3> check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+[10/12 00:10:33     58s]  *** Starting Verify DRC (MEM: 2733.7) ***
+[10/12 00:10:33     58s] 
+[10/12 00:10:33     58s] ### import design signature (2): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 inst_orient=1 via=1069576481 routing_via=1 timing=1 sns=1 ppa_info=1
+[10/12 00:10:33     58s]   VERIFY DRC ...... Starting Verification
+[10/12 00:10:33     58s]   VERIFY DRC ...... Initializing
+[10/12 00:10:33     58s]   VERIFY DRC ...... Deleting Existing Violations
+[10/12 00:10:33     58s]   VERIFY DRC ...... Creating Sub-Areas
+[10/12 00:10:33     58s]   VERIFY DRC ...... Using new threading
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area: {0.000 0.000 172.480 188.160} 1 of 42
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area : 1 complete 0 Viols.
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area: {172.480 0.000 344.960 188.160} 2 of 42
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area : 2 complete 0 Viols.
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area: {344.960 0.000 517.440 188.160} 3 of 42
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area : 3 complete 0 Viols.
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area: {517.440 0.000 689.920 188.160} 4 of 42
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area : 4 complete 0 Viols.
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area: {689.920 0.000 862.400 188.160} 5 of 42
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area : 5 complete 0 Viols.
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area: {862.400 0.000 1025.800 188.160} 6 of 42
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area : 6 complete 0 Viols.
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area: {0.000 188.160 172.480 376.320} 7 of 42
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area : 7 complete 31 Viols.
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area: {172.480 188.160 344.960 376.320} 8 of 42
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area : 8 complete 240 Viols.
+[10/12 00:10:34     58s]   VERIFY DRC ...... Sub-Area: {344.960 188.160 517.440 376.320} 9 of 42
+[10/12 00:10:34     59s]   VERIFY DRC ...... Sub-Area : 9 complete 253 Viols.
+[10/12 00:10:34     59s]   VERIFY DRC ...... Sub-Area: {517.440 188.160 689.920 376.320} 10 of 42
+[10/12 00:10:34     59s]   VERIFY DRC ...... Sub-Area : 10 complete 240 Viols.
+[10/12 00:10:34     59s]   VERIFY DRC ...... Sub-Area: {689.920 188.160 862.400 376.320} 11 of 42
+[10/12 00:10:34     59s]   VERIFY DRC ...... Sub-Area : 11 complete 197 Viols.
+[10/12 00:10:34     59s]   VERIFY DRC ...... Sub-Area: {862.400 188.160 1025.800 376.320} 12 of 42
+[10/12 00:10:34     59s]   VERIFY DRC ...... Sub-Area : 12 complete 0 Viols.
+[10/12 00:10:34     59s]   VERIFY DRC ...... Sub-Area: {0.000 376.320 172.480 564.480} 13 of 42
+[10/12 00:10:35     59s] **WARN: (IMPVFG-1103):	VERIFY DRC did not complete: Number of violations hits the Error Limit [1000]. To get full DRC report, please use "verify_drc -limit 0", which will have a runtime impact.
+[10/12 00:10:35     59s] 
+[10/12 00:10:35     59s]   Verification Complete : 1000 Viols.
+[10/12 00:10:35     59s] 
+[10/12 00:10:35     59s]  Violation Summary By Layer and Type:
+[10/12 00:10:35     59s] 
+[10/12 00:10:35     59s] 	          Short   MetSpc   CShort   Totals
+[10/12 00:10:35     59s] 	met1         70        0        0       70
+[10/12 00:10:35     59s] 	met2        418        0        0      418
+[10/12 00:10:35     59s] 	met3        421        1        0      422
+[10/12 00:10:35     59s] 	met4         80        8        0       88
+[10/12 00:10:35     59s] 	via4          0        0        1        1
+[10/12 00:10:35     59s] 	met5          1        0        0        1
+[10/12 00:10:35     59s] 	Totals      990        9        1     1000
+[10/12 00:10:35     59s] 
+[10/12 00:10:35     59s]  *** End Verify DRC (CPU TIME: 0:00:00.4  ELAPSED TIME: 0:00:02.0  MEM: 3.8M) ***
+[10/12 00:10:35     59s] 
+[10/12 00:10:35     59s] 1
+[10/12 00:10:35     59s] @innovus 4> read_db dbs/postroute.enc_1
+[10/12 00:11:06     60s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+#% Begin load design ... (date=10/12 00:11:06, mem=2738.3M)
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s] ERROR: **ERROR: (IMPIMEX-7031):	read_db more than once in the same Innovus session is dangerous and not recommended. Some internal state of applications or global settings cannot be reset, so it's not reliable enough in real flow. If you are just experimenting and/or debugging and accept the risks, you can set the root attribute read_db_stop_at_design_in_memory to false and try again.
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s] **ERROR: (IMPIMEX-7031):	read_db more than once in the same Innovus session is dangerous and not recommended. Some internal state of applications or global settings cannot be reset, so it's not reliable enough in real flow. If you are just experimenting and/or debugging and accept the risks, you can set the root attribute read_db_stop_at_design_in_memory to false and try again.
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s]     while executing
+[10/12 00:11:06     60s] "error $catchMsg"
+[10/12 00:11:06     60s]     (procedure "restoreDesign" line 36)
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s] **ERROR: (IMPIMEX-7031):	read_db more than once in the same Innovus session is dangerous and not recommended. Some internal state of applications or global settings cannot be reset, so it's not reliable enough in real flow. If you are just experimenting and/or debugging and accept the risks, you can set the root attribute read_db_stop_at_design_in_memory to false and try again.
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s] *** Summary of all messages that are not suppressed in this session:
+[10/12 00:11:06     60s] Severity  ID               Count  Summary                                  
+[10/12 00:11:06     60s] ERROR     IMPIMEX-7031         1  %s more than once in the same Innovus se...
+[10/12 00:11:06     60s] *** Message Summary: 0 warning(s), 1 error(s)
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s] **ERROR: (IMPIMEX-7031):	#CUI#restoreDesign#read_db# more than once in the same Innovus session is dangerous and not recommended. Some internal state of applications or global settings cannot be reset, so it's not reliable enough in real flow. If you are just experimenting and/or debugging and accept the risks, you can set the root attribute read_db_stop_at_design_in_memory to false and try again.
+
+[10/12 00:11:06     60s] **ERROR: (IMPIMEX-7031):	#CUI#restoreDesign#read_db# more than once in the same Innovus session is dangerous and not recommended. Some internal state of applications or global settings cannot be reset, so it's not reliable enough in real flow. If you are just experimenting and/or debugging and accept the risks, you can set the root attribute read_db_stop_at_design_in_memory to false and try again.
+[10/12 00:11:06     60s] 
+[10/12 00:11:06     60s] @innovus 5> **INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+[10/12 00:12:31     64s] Innovus terminated by user interrupt.
+[10/12 00:12:31     64s] 
+[10/12 00:12:31     64s] *** Memory Usage v#1 (Current mem = 2737.699M, initial mem = 919.430M) ***
+[10/12 00:12:31     64s] 
+[10/12 00:12:31     64s] *** Summary of all messages that are not suppressed in this session:
+[10/12 00:12:31     64s] Severity  ID               Count  Summary                                  
+[10/12 00:12:31     64s] WARNING   IMPLF-200           60  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[10/12 00:12:31     64s] WARNING   IMPLF-201           64  Pin '%s' in macro '%s' has no ANTENNADIF...
+[10/12 00:12:31     64s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[10/12 00:12:31     64s] WARNING   IMPDBTCL-321        15  The attribute '%s' still works but will ...
+[10/12 00:12:31     64s] WARNING   IMPDB-6501           2  "set_db design_process_node" will be obs...
+[10/12 00:12:31     64s] WARNING   IMPESI-3505          1  set_db delaycal_eng_%s (default=%s) will...
+[10/12 00:12:31     64s] WARNING   IMPVFG-1103          1  VERIFY DRC did not complete:             
+[10/12 00:12:31     64s] ERROR     IMPOAX-124           2  OpenAccess (OA) shared library installat...
+[10/12 00:12:31     64s] ERROR     IMPOAX-332           2  Failed to initialize OpenAccess (OA) dat...
+[10/12 00:12:31     64s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[10/12 00:12:31     64s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[10/12 00:12:31     64s] ERROR     IMPIMEX-7031         1  %s more than once in the same Innovus se...
+[10/12 00:12:31     64s] *** Message Summary: 149 warning(s), 5 error(s)
+[10/12 00:12:31     64s] 
+[10/12 00:12:31     64s] --- Ending "Innovus" (totcpu=0:01:06, real=0:04:06, mem=2737.7M) ---

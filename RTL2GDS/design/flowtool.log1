@@ -1,0 +1,14 @@
+Flowtool
+Copyright 2025 Cadence Design Systems Inc.  All rights reserved worldwide
+
+Command:   -reset -from floorplan
+ERROR: Cannot use -reset and -from together. Use only one argument
+    while executing
+"error "Cannot use -reset and -from together. Use only one argument""
+    (procedure "parse_argv" line 308)
+    invoked from within
+"parse_argv $argv"
+    (procedure "main" line 28)
+    invoked from within
+"main {*}$args"
+Flow failed

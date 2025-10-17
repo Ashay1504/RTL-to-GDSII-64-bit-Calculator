@@ -1,0 +1,86 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 25.11-s102_1 (64bit) 08/27/2025 13:03 (Linux 4.18.0-305.el8.x86_64)
+*	
+*
+* 	Date & Time:	2025-Oct-12 04:34:35 (2025-Oct-12 08:34:35 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: top_lvl
+*
+*	Liberty Libraries used: 
+*	        /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/sram_sky130/lib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib
+*	        /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/cadence_sky130/sky130_scl_9T_0.0.5/lib/sky130_tt_1.8_25_nldm.lib
+*
+*	Power Domain used: 
+*              Rail:        VDD      Voltage:        1.8 
+*
+*       Dynamic View: tt_v1.8_25C_Nominal_25_func
+*
+*       Leakage View: tt_v1.8_25C_Nominal_25_func
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile reports/prects/power.all.rpt -no_wrap
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:       70.27537081 	   92.8790%
+Total Switching Power:       5.35171714 	    7.0731%
+Total Leakage Power:         0.03623328 	    0.0479%
+Total Power:                75.66332123 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                         3.202      0.7715   0.0004029       3.974       5.253 
+Macro                              65.17      0.1162     0.03545       65.32       86.34 
+IO                                     0           0           0           0           0 
+Combinational                      1.901       4.464   0.0003784       6.365       8.412 
+Clock (Combinational)                  0           0           0           0           0 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                              70.28       5.352     0.03623       75.66         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                       1.8      70.28       5.352     0.03623       75.66         100 
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power:                    sram_A (sky130_sram_2kbyte_1rw1r_32x512_8):            32.69 
+*                Highest Leakage Power:                    sram_A (sky130_sram_2kbyte_1rw1r_32x512_8):          0.01773 
+*          Total Cap:      2.46293e-11 F
+*          Total instances in design:   928
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

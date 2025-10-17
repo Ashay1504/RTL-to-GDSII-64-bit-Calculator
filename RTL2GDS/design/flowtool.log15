@@ -1,0 +1,549 @@
+Flowtool
+Copyright 2025 Cadence Design Systems Inc.  All rights reserved worldwide
+
+Command:   -from floorplan
+Directory: /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design
+Script:    scripts/flow.yaml
+Version:   25.10-b003_1, built 03/20/2025 14:55 PDT
+Date:      Sun Oct 12 04:19:49 2025
+
+Starting scheduled flows at 10-12 04:22:27...
+* flow_current @ innovus: implementation.floorplan.block_start -> implementation.floorplan.schedule_floorplan_report_floorplan
+Waiting for flows to return... (1 running)
+*  flow_current.implementation.floorplan  step:block_start  started:10-12 04:23:25  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:block_start  ended:10-12 04:23:27  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan.init_innovus  step:init_innovus_yaml  started:10-12 04:23:36  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan.init_innovus  step:init_innovus_yaml  ended:10-12 04:23:38  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan.init_innovus  step:init_innovus_user  started:10-12 04:23:48  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan.init_innovus  step:init_innovus_user  ended:10-12 04:23:50  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:init_floorplan  started:10-12 04:24:00  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:init_floorplan  ended:10-12 04:24:03  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:commit_power_intent  started:10-12 04:24:13  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:commit_power_intent  ended:10-12 04:24:14  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:add_tracks  started:10-12 04:24:24  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:add_tracks  ended:10-12 04:24:26  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:block_finish  started:10-12 04:24:36  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:block_finish  ended:10-12 04:24:49  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:write_output_screenshot  started:10-12 04:25:00  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:write_output_screenshot  ended:10-12 04:25:02  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:schedule_floorplan_report_floorplan  started:10-12 04:25:13  log:logs/floorplan.log14
+*  flow_current.implementation.floorplan  step:schedule_floorplan_report_floorplan  ended:10-12 04:25:15  log:logs/floorplan.log14
+  flow_current @ innovus: implementation.floorplan.block_start -> implementation.floorplan.schedule_floorplan_report_floorplan returned successfully
+
+Starting scheduled flows at 10-12 04:26:14...
+* flow_current @ innovus: implementation.prects.block_start -> implementation.prects.schedule_prects_report_prects
+  report_floorplan @ innovus: report_start -> report_finish
+Waiting for flows to return... (2 running)
+*  flow_current.implementation.prects  step:block_start  started:10-12 04:27:13  log:logs/prects.log14
+*  flow_current.implementation.prects  step:block_start  ended:10-12 04:27:15  log:logs/prects.log14
+   report_floorplan  step:report_start  started:10-12 04:27:14  log:logs/floorplan.report_floorplan.log14
+   report_floorplan  step:report_start  ended:10-12 04:27:15  log:logs/floorplan.report_floorplan.log14
+*  flow_current.implementation.prects.init_innovus  step:init_innovus_yaml  started:10-12 04:27:24  log:logs/prects.log14
+*  flow_current.implementation.prects.init_innovus  step:init_innovus_yaml  ended:10-12 04:27:27  log:logs/prects.log14
+   report_floorplan.init_innovus  step:init_innovus_yaml  started:10-12 04:27:25  log:logs/floorplan.report_floorplan.log14
+   report_floorplan.init_innovus  step:init_innovus_yaml  ended:10-12 04:27:27  log:logs/floorplan.report_floorplan.log14
+*  flow_current.implementation.prects.init_innovus  step:init_innovus_user  started:10-12 04:27:36  log:logs/prects.log14
+*  flow_current.implementation.prects.init_innovus  step:init_innovus_user  ended:10-12 04:27:38  log:logs/prects.log14
+   report_floorplan.init_innovus  step:init_innovus_user  started:10-12 04:27:37  log:logs/floorplan.report_floorplan.log14
+   report_floorplan.init_innovus  step:init_innovus_user  ended:10-12 04:27:39  log:logs/floorplan.report_floorplan.log14
+*  flow_current.implementation.prects  step:add_clock_spec  started:10-12 04:27:48  log:logs/prects.log14
+   report_floorplan  step:report_check_design  started:10-12 04:27:49  log:logs/floorplan.report_floorplan.log14
+*  flow_current.implementation.prects  step:add_clock_spec  ended:10-12 04:27:51  log:logs/prects.log14
+   report_floorplan  step:report_check_design  ended:10-12 04:27:54  log:logs/floorplan.report_floorplan.log14
+*  flow_current.implementation.prects  step:add_clock_route_types  started:10-12 04:28:01  log:logs/prects.log14
+*  flow_current.implementation.prects  step:add_clock_route_types  ended:10-12 04:28:02  log:logs/prects.log14
+   report_floorplan  step:report_area_innovus  started:10-12 04:28:04  log:logs/floorplan.report_floorplan.log14
+   report_floorplan  step:report_area_innovus  ended:10-12 04:28:06  log:logs/floorplan.report_floorplan.log14
+*  flow_current.implementation.prects  step:commit_route_types  started:10-12 04:28:13  log:logs/prects.log14
+*  flow_current.implementation.prects  step:commit_route_types  ended:10-12 04:28:14  log:logs/prects.log14
+   report_floorplan  step:report_route_drc  started:10-12 04:28:16  log:logs/floorplan.report_floorplan.log14
+   report_floorplan  step:report_route_drc  ended:10-12 04:28:20  log:logs/floorplan.report_floorplan.log14
+*  flow_current.implementation.prects  step:run_place_opt  started:10-12 04:28:25  log:logs/prects.log14
+   report_floorplan  step:report_finish  started:10-12 04:28:30  log:logs/floorplan.report_floorplan.log14
+   report_floorplan  step:report_finish  ended:10-12 04:28:32  log:logs/floorplan.report_floorplan.log14
+  report_floorplan @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/floorplan.report_floorplan.log14
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+
+Waiting for flows to return... (1 running)
+*  flow_current.implementation.prects  step:run_place_opt  ended:10-12 04:30:02  log:logs/prects.log14
+*  flow_current.implementation.prects  step:block_finish  started:10-12 04:30:13  log:logs/prects.log14
+*  flow_current.implementation.prects  step:block_finish  ended:10-12 04:30:27  log:logs/prects.log14
+*  flow_current.implementation.prects  step:write_output_screenshot  started:10-12 04:30:38  log:logs/prects.log14
+*  flow_current.implementation.prects  step:write_output_screenshot  ended:10-12 04:30:40  log:logs/prects.log14
+*  flow_current.implementation.prects  step:schedule_prects_report_prects  started:10-12 04:30:51  log:logs/prects.log14
+*  flow_current.implementation.prects  step:schedule_prects_report_prects  ended:10-12 04:30:53  log:logs/prects.log14
+  flow_current @ innovus: implementation.prects.block_start -> implementation.prects.schedule_prects_report_prects returned successfully but encountered errors
+    log file:
+      logs/prects.log14
+    error summary:
+      Severity  ID          Count  Step                                 Where             Summary
+      ERROR     IMPSP-9099  2      implementation.prects.run_place_opt  .body_tcl line 3  Scan chains exist in this design but are not defined for %.2f%% flops. Placement and timing QoR can be severely impacted in this case!
+
+Starting scheduled flows at 10-12 04:31:54...
+* flow_current @ innovus: implementation.cts.block_start -> implementation.cts.schedule_cts_report_postcts
+  report_prects @ innovus: report_start -> report_finish
+Waiting for flows to return... (2 running)
+*  flow_current.implementation.cts  step:block_start  started:10-12 04:32:55  log:logs/cts.log14
+*  flow_current.implementation.cts  step:block_start  ended:10-12 04:32:57  log:logs/cts.log14
+   report_prects  step:report_start  started:10-12 04:32:56  log:logs/prects.report_prects.log14
+   report_prects  step:report_start  ended:10-12 04:32:58  log:logs/prects.report_prects.log14
+*  flow_current.implementation.cts.init_innovus  step:init_innovus_yaml  started:10-12 04:33:07  log:logs/cts.log14
+   report_prects.init_innovus  step:init_innovus_yaml  started:10-12 04:33:08  log:logs/prects.report_prects.log14
+*  flow_current.implementation.cts.init_innovus  step:init_innovus_yaml  ended:10-12 04:33:09  log:logs/cts.log14
+*  flow_current.implementation.cts.init_innovus  step:init_innovus_user  started:10-12 04:33:19  log:logs/cts.log14
+   report_prects.init_innovus  step:init_innovus_yaml  ended:10-12 04:33:11  log:logs/prects.report_prects.log14
+*  flow_current.implementation.cts.init_innovus  step:init_innovus_user  ended:10-12 04:33:21  log:logs/cts.log14
+   report_prects.init_innovus  step:init_innovus_user  started:10-12 04:33:21  log:logs/prects.report_prects.log14
+   report_prects.init_innovus  step:init_innovus_user  ended:10-12 04:33:23  log:logs/prects.report_prects.log14
+*  flow_current.implementation.cts  step:add_clock_tree  started:10-12 04:33:32  log:logs/cts.log14
+   report_prects  step:report_check_design  started:10-12 04:33:33  log:logs/prects.report_prects.log14
+   report_prects  step:report_check_design  ended:10-12 04:33:38  log:logs/prects.report_prects.log14
+   report_prects  step:report_area_innovus  started:10-12 04:33:48  log:logs/prects.report_prects.log14
+   report_prects  step:report_area_innovus  ended:10-12 04:33:50  log:logs/prects.report_prects.log14
+   report_prects  step:report_late_summary_innovus  started:10-12 04:34:01  log:logs/prects.report_prects.log14
+   report_prects  step:report_late_summary_innovus  ended:10-12 04:34:11  log:logs/prects.report_prects.log14
+   report_prects  step:report_late_paths  started:10-12 04:34:22  log:logs/prects.report_prects.log14
+   report_prects  step:report_late_paths  ended:10-12 04:34:24  log:logs/prects.report_prects.log14
+   report_prects  step:report_power_innovus  started:10-12 04:34:35  log:logs/prects.report_prects.log14
+   report_prects  step:report_power_innovus  ended:10-12 04:34:38  log:logs/prects.report_prects.log14
+   report_prects  step:report_finish  started:10-12 04:34:49  log:logs/prects.report_prects.log14
+   report_prects  step:report_finish  ended:10-12 04:34:51  log:logs/prects.report_prects.log14
+  report_prects @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/prects.report_prects.log14
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+
+Waiting for flows to return... (1 running)
+*  flow_current.implementation.cts  step:add_clock_tree  ended:10-12 04:35:19  log:logs/cts.log14
+*  flow_current.implementation.cts  step:add_tieoffs  started:10-12 04:35:34  log:logs/cts.log14
+*  flow_current.implementation.cts  step:add_tieoffs  ended:10-12 04:35:37  log:logs/cts.log14
+*  flow_current.implementation.cts  step:block_finish  started:10-12 04:35:49  log:logs/cts.log14
+*  flow_current.implementation.cts  step:block_finish  ended:10-12 04:36:04  log:logs/cts.log14
+*  flow_current.implementation.cts  step:write_output_screenshot  started:10-12 04:36:15  log:logs/cts.log14
+*  flow_current.implementation.cts  step:write_output_screenshot  ended:10-12 04:36:17  log:logs/cts.log14
+*  flow_current.implementation.cts  step:schedule_cts_report_postcts  started:10-12 04:36:28  log:logs/cts.log14
+*  flow_current.implementation.cts  step:schedule_cts_report_postcts  ended:10-12 04:36:30  log:logs/cts.log14
+  flow_current @ innovus: implementation.cts.block_start -> implementation.cts.schedule_cts_report_postcts returned successfully
+
+Starting scheduled flows at 10-12 04:37:31...
+* flow_current @ innovus: implementation.postcts.block_start -> implementation.postcts.schedule_postcts_report_postcts
+  report_postcts @ innovus: report_start -> report_finish
+Waiting for flows to return... (2 running)
+*  flow_current.implementation.postcts  step:block_start  started:10-12 04:38:34  log:logs/postcts.log14
+*  flow_current.implementation.postcts  step:block_start  ended:10-12 04:38:36  log:logs/postcts.log14
+   report_postcts  step:report_start  started:10-12 04:38:33  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_start  ended:10-12 04:38:36  log:logs/cts.report_postcts.log14
+*  flow_current.implementation.postcts.init_innovus  step:init_innovus_yaml  started:10-12 04:38:47  log:logs/postcts.log14
+   report_postcts.init_innovus  step:init_innovus_yaml  started:10-12 04:38:46  log:logs/cts.report_postcts.log14
+*  flow_current.implementation.postcts.init_innovus  step:init_innovus_yaml  ended:10-12 04:38:50  log:logs/postcts.log14
+   report_postcts.init_innovus  step:init_innovus_yaml  ended:10-12 04:38:49  log:logs/cts.report_postcts.log14
+*  flow_current.implementation.postcts.init_innovus  step:init_innovus_user  started:10-12 04:39:01  log:logs/postcts.log14
+*  flow_current.implementation.postcts.init_innovus  step:init_innovus_user  ended:10-12 04:39:03  log:logs/postcts.log14
+   report_postcts.init_innovus  step:init_innovus_user  started:10-12 04:38:59  log:logs/cts.report_postcts.log14
+   report_postcts.init_innovus  step:init_innovus_user  ended:10-12 04:39:01  log:logs/cts.report_postcts.log14
+*  flow_current.implementation.postcts  step:run_opt_postcts_hold  started:10-12 04:39:14  log:logs/postcts.log14
+   report_postcts  step:report_check_design  started:10-12 04:39:12  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_check_design  ended:10-12 04:39:19  log:logs/cts.report_postcts.log14
+*  flow_current.implementation.postcts  step:run_opt_postcts_hold  ended:10-12 04:39:37  log:logs/postcts.log14
+   report_postcts  step:report_area_innovus  started:10-12 04:39:30  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_area_innovus  ended:10-12 04:39:32  log:logs/cts.report_postcts.log14
+*  flow_current.implementation.postcts  step:block_finish  started:10-12 04:39:48  log:logs/postcts.log14
+   report_postcts  step:report_early_summary_innovus  started:10-12 04:39:43  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_early_summary_innovus  ended:10-12 04:39:49  log:logs/cts.report_postcts.log14
+*  flow_current.implementation.postcts  step:block_finish  ended:10-12 04:40:03  log:logs/postcts.log14
+   report_postcts  step:report_early_paths  started:10-12 04:40:01  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_early_paths  ended:10-12 04:40:03  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_late_summary_innovus  started:10-12 04:40:15  log:logs/cts.report_postcts.log14
+*  flow_current.implementation.postcts  step:write_output_screenshot  started:10-12 04:40:14  log:logs/postcts.log14
+*  flow_current.implementation.postcts  step:write_output_screenshot  ended:10-12 04:40:17  log:logs/postcts.log14
+*  flow_current.implementation.postcts  step:schedule_postcts_report_postcts  started:10-12 04:40:28  log:logs/postcts.log14
+*  flow_current.implementation.postcts  step:schedule_postcts_report_postcts  ended:10-12 04:40:29  log:logs/postcts.log14
+   report_postcts  step:report_late_summary_innovus  ended:10-12 04:40:26  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_late_paths  started:10-12 04:40:38  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_late_paths  ended:10-12 04:40:41  log:logs/cts.report_postcts.log14
+  flow_current @ innovus: implementation.postcts.block_start -> implementation.postcts.schedule_postcts_report_postcts returned successfully
+
+Starting scheduled flows at 10-12 04:41:02...
+* flow_current @ innovus: implementation.route.block_start -> implementation.route.schedule_route_report_postroute
+  report_postcts @ innovus: report_start -> report_finish
+Waiting for flows to return... (3 running)
+   report_postcts  step:report_clock_timing  started:10-12 04:40:52  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_clock_timing  ended:10-12 04:40:55  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_power_innovus  started:10-12 04:41:06  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_power_innovus  ended:10-12 04:41:09  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_finish  started:10-12 04:41:21  log:logs/cts.report_postcts.log14
+   report_postcts  step:report_finish  ended:10-12 04:41:24  log:logs/cts.report_postcts.log14
+*  flow_current.implementation.route  step:block_start  started:10-12 04:42:03  log:logs/route.log13
+*  flow_current.implementation.route  step:block_start  ended:10-12 04:42:05  log:logs/route.log13
+   report_postcts  step:report_start  started:10-12 04:42:04  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_start  ended:10-12 04:42:06  log:logs/postcts.report_postcts.log13
+  report_postcts @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/cts.report_postcts.log14
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+      ERROR     CHKCTS-24    1      report_check_design  .body_tcl line 2  Insufficient number of clock gating cells for clock_tree %s and power_domain %s. Have cells: %s.
+
+Waiting for flows to return... (2 running)
+*  flow_current.implementation.route.init_innovus  step:init_innovus_yaml  started:10-12 04:42:15  log:logs/route.log13
+*  flow_current.implementation.route.init_innovus  step:init_innovus_yaml  ended:10-12 04:42:18  log:logs/route.log13
+*  flow_current.implementation.route.init_innovus  step:init_innovus_user  started:10-12 04:42:29  log:logs/route.log13
+*  flow_current.implementation.route.init_innovus  step:init_innovus_user  ended:10-12 04:42:31  log:logs/route.log13
+   report_postcts.init_innovus  step:init_innovus_yaml  started:10-12 04:42:16  log:logs/postcts.report_postcts.log13
+   report_postcts.init_innovus  step:init_innovus_yaml  ended:10-12 04:42:19  log:logs/postcts.report_postcts.log13
+   report_postcts.init_innovus  step:init_innovus_user  started:10-12 04:42:29  log:logs/postcts.report_postcts.log13
+   report_postcts.init_innovus  step:init_innovus_user  ended:10-12 04:42:32  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_check_design  started:10-12 04:42:42  log:logs/postcts.report_postcts.log13
+*  flow_current.implementation.route  step:add_fillers  started:10-12 04:42:42  log:logs/route.log13
+*  flow_current.implementation.route  step:add_fillers  ended:10-12 04:42:45  log:logs/route.log13
+*  flow_current.implementation.route  step:run_route  started:10-12 04:42:56  log:logs/route.log13
+   report_postcts  step:report_check_design  ended:10-12 04:42:49  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_area_innovus  started:10-12 04:43:00  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_area_innovus  ended:10-12 04:43:02  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_early_summary_innovus  started:10-12 04:43:13  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_early_summary_innovus  ended:10-12 04:43:18  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_early_paths  started:10-12 04:43:30  log:logs/postcts.report_postcts.log13
+*  flow_current.implementation.route  step:run_route  ended:10-12 04:43:41  log:logs/route.log13
+   report_postcts  step:report_early_paths  ended:10-12 04:43:32  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_late_summary_innovus  started:10-12 04:43:43  log:logs/postcts.report_postcts.log13
+*  flow_current.implementation.route  step:block_finish  started:10-12 04:43:52  log:logs/route.log13
+   report_postcts  step:report_late_summary_innovus  ended:10-12 04:43:55  log:logs/postcts.report_postcts.log13
+*  flow_current.implementation.route  step:block_finish  ended:10-12 04:44:06  log:logs/route.log13
+   report_postcts  step:report_late_paths  started:10-12 04:44:06  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_late_paths  ended:10-12 04:44:09  log:logs/postcts.report_postcts.log13
+*  flow_current.implementation.route  step:write_output_screenshot  started:10-12 04:44:16  log:logs/route.log13
+*  flow_current.implementation.route  step:write_output_screenshot  ended:10-12 04:44:19  log:logs/route.log13
+   report_postcts  step:report_clock_timing  started:10-12 04:44:20  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_clock_timing  ended:10-12 04:44:23  log:logs/postcts.report_postcts.log13
+*  flow_current.implementation.route  step:schedule_route_report_postroute  started:10-12 04:44:30  log:logs/route.log13
+*  flow_current.implementation.route  step:schedule_route_report_postroute  ended:10-12 04:44:32  log:logs/route.log13
+   report_postcts  step:report_power_innovus  started:10-12 04:44:34  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_power_innovus  ended:10-12 04:44:37  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_finish  started:10-12 04:44:49  log:logs/postcts.report_postcts.log13
+   report_postcts  step:report_finish  ended:10-12 04:44:51  log:logs/postcts.report_postcts.log13
+  flow_current @ innovus: implementation.route.block_start -> implementation.route.schedule_route_report_postroute returned successfully
+
+Starting scheduled flows at 10-12 04:45:32...
+* flow_current @ innovus: implementation.postroute.block_start -> implementation.postroute.innovus_to_quantus
+  report_postroute @ innovus: report_start -> report_finish
+Waiting for flows to return... (3 running)
+  report_postcts @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/postcts.report_postcts.log13
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+      ERROR     CHKCTS-24    1      report_check_design  .body_tcl line 2  Insufficient number of clock gating cells for clock_tree %s and power_domain %s. Have cells: %s.
+
+Waiting for flows to return... (2 running)
+*  flow_current.implementation.postroute  step:block_start  started:10-12 04:46:34  log:logs/postroute.log12
+   report_postroute  step:report_start  started:10-12 04:46:33  log:logs/route.report_postroute.log12
+   report_postroute  step:report_start  ended:10-12 04:46:35  log:logs/route.report_postroute.log12
+   report_postroute.init_innovus  step:init_innovus_yaml  started:10-12 04:46:45  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:block_start  ended:10-12 04:46:37  log:logs/postroute.log12
+*  flow_current.implementation.postroute.init_innovus  step:init_innovus_yaml  started:10-12 04:46:47  log:logs/postroute.log12
+*  flow_current.implementation.postroute.init_innovus  step:init_innovus_yaml  ended:10-12 04:46:50  log:logs/postroute.log12
+   report_postroute.init_innovus  step:init_innovus_yaml  ended:10-12 04:46:48  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute.init_innovus  step:init_innovus_user  started:10-12 04:47:01  log:logs/postroute.log12
+*  flow_current.implementation.postroute.init_innovus  step:init_innovus_user  ended:10-12 04:47:04  log:logs/postroute.log12
+   report_postroute.init_innovus  step:init_innovus_user  started:10-12 04:46:59  log:logs/route.report_postroute.log12
+   report_postroute.init_innovus  step:init_innovus_user  ended:10-12 04:47:01  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:run_opt_postroute  started:10-12 04:47:14  log:logs/postroute.log12
+   report_postroute  step:report_check_design  started:10-12 04:47:12  log:logs/route.report_postroute.log12
+   report_postroute  step:report_check_design  ended:10-12 04:47:27  log:logs/route.report_postroute.log12
+   report_postroute  step:report_area_innovus  started:10-12 04:47:38  log:logs/route.report_postroute.log12
+   report_postroute  step:report_area_innovus  ended:10-12 04:47:41  log:logs/route.report_postroute.log12
+   report_postroute  step:report_early_summary_innovus  started:10-12 04:47:52  log:logs/route.report_postroute.log12
+   report_postroute  step:report_early_summary_innovus  ended:10-12 04:48:00  log:logs/route.report_postroute.log12
+   report_postroute  step:report_early_paths  started:10-12 04:48:11  log:logs/route.report_postroute.log12
+   report_postroute  step:report_early_paths  ended:10-12 04:48:13  log:logs/route.report_postroute.log12
+   report_postroute  step:report_late_summary_innovus  started:10-12 04:48:25  log:logs/route.report_postroute.log12
+   report_postroute  step:report_late_summary_innovus  ended:10-12 04:48:37  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:run_opt_postroute  ended:10-12 04:48:52  log:logs/postroute.log12
+   report_postroute  step:report_late_paths  started:10-12 04:48:48  log:logs/route.report_postroute.log12
+   report_postroute  step:report_late_paths  ended:10-12 04:48:51  log:logs/route.report_postroute.log12
+   report_postroute  step:report_clock_timing  started:10-12 04:49:02  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:remove_blockages_halos  started:10-12 04:49:04  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:remove_blockages_halos  ended:10-12 04:49:06  log:logs/postroute.log12
+   report_postroute  step:report_clock_timing  ended:10-12 04:49:05  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:fix_antenna  started:10-12 04:49:18  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:fix_antenna  ended:10-12 04:49:21  log:logs/postroute.log12
+   report_postroute  step:report_power_innovus  started:10-12 04:49:16  log:logs/route.report_postroute.log12
+   report_postroute  step:report_power_innovus  ended:10-12 04:49:19  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:fix_drc  started:10-12 04:49:32  log:logs/postroute.log12
+   report_postroute  step:report_route_drc  started:10-12 04:49:31  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:fix_drc  ended:10-12 04:49:37  log:logs/postroute.log12
+   report_postroute  step:report_route_drc  ended:10-12 04:49:36  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:block_finish  started:10-12 04:49:48  log:logs/postroute.log12
+   report_postroute  step:report_route_density  started:10-12 04:49:48  log:logs/route.report_postroute.log12
+   report_postroute  step:report_route_density  ended:10-12 04:49:51  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:block_finish  ended:10-12 04:50:02  log:logs/postroute.log12
+   report_postroute  step:report_finish  started:10-12 04:50:03  log:logs/route.report_postroute.log12
+   report_postroute  step:report_finish  ended:10-12 04:50:06  log:logs/route.report_postroute.log12
+*  flow_current.implementation.postroute  step:write_output_files  started:10-12 04:50:14  log:logs/postroute.log12
+  report_postroute @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/route.report_postroute.log12
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-41    1      report_check_design  .body_tcl line 2  Design has util %.1f% > 100%, placer cannot proceed. The problem may be caused by density screens (softBlockages and partial blockages) or user-specified cell padding. Please correct this problem first.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+      ERROR     CHKCTS-24    1      report_check_design  .body_tcl line 2  Insufficient number of clock gating cells for clock_tree %s and power_domain %s. Have cells: %s.
+
+Waiting for flows to return... (1 running)
+*  flow_current.implementation.postroute  step:write_output_files  ended:10-12 04:50:27  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:write_output_screenshot  started:10-12 04:50:39  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:write_output_screenshot  ended:10-12 04:50:41  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:schedule_postroute_report_postroute  started:10-12 04:50:53  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:schedule_postroute_report_postroute  ended:10-12 04:50:55  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:innovus_to_tempus  started:10-12 04:51:06  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:innovus_to_tempus  ended:10-12 04:51:11  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:innovus_to_quantus  started:10-12 04:51:22  log:logs/postroute.log12
+*  flow_current.implementation.postroute  step:innovus_to_quantus  ended:10-12 04:51:27  log:logs/postroute.log12
+  flow_current @ innovus: implementation.postroute.block_start -> implementation.postroute.innovus_to_quantus returned successfully
+
+Starting scheduled flows at 10-12 04:52:29...
+* report_postroute @ innovus: report_start -> report_finish
+Waiting for flows to return... (1 running)
+*  report_postroute  step:report_start  started:10-12 04:53:33  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_start  ended:10-12 04:53:35  log:logs/postroute.report_postroute.log10
+*  report_postroute.init_innovus  step:init_innovus_yaml  started:10-12 04:53:47  log:logs/postroute.report_postroute.log10
+*  report_postroute.init_innovus  step:init_innovus_yaml  ended:10-12 04:53:51  log:logs/postroute.report_postroute.log10
+*  report_postroute.init_innovus  step:init_innovus_user  started:10-12 04:54:03  log:logs/postroute.report_postroute.log10
+*  report_postroute.init_innovus  step:init_innovus_user  ended:10-12 04:54:06  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_check_design  started:10-12 04:54:17  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_check_design  ended:10-12 04:54:33  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_area_innovus  started:10-12 04:54:45  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_area_innovus  ended:10-12 04:54:49  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_early_summary_innovus  started:10-12 04:55:01  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_early_summary_innovus  ended:10-12 04:55:09  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_early_paths  started:10-12 04:55:23  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_early_paths  ended:10-12 04:55:26  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_late_summary_innovus  started:10-12 04:55:39  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_late_summary_innovus  ended:10-12 04:55:52  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_late_paths  started:10-12 04:56:05  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_late_paths  ended:10-12 04:56:08  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_clock_timing  started:10-12 04:56:21  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_clock_timing  ended:10-12 04:56:24  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_power_innovus  started:10-12 04:56:36  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_power_innovus  ended:10-12 04:56:40  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_route_drc  started:10-12 04:56:52  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_route_drc  ended:10-12 04:56:58  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_route_density  started:10-12 04:57:10  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_route_density  ended:10-12 04:57:14  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_finish  started:10-12 04:57:27  log:logs/postroute.report_postroute.log10
+*  report_postroute  step:report_finish  ended:10-12 04:57:30  log:logs/postroute.report_postroute.log10
+  report_postroute @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/postroute.report_postroute.log10
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-41    1      report_check_design  .body_tcl line 2  Design has util %.1f% > 100%, placer cannot proceed. The problem may be caused by density screens (softBlockages and partial blockages) or user-specified cell padding. Please correct this problem first.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+      ERROR     CHKCTS-24    1      report_check_design  .body_tcl line 2  Insufficient number of clock gating cells for clock_tree %s and power_domain %s. Have cells: %s.
+
+ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 
+| Snapshot                | WNS (ns) | TNS (ns) | FEPS | WNS(R) (ns) | TNS(R) (ns) | FEPS(R) | DRV(T) (ns) | DRV(C) (pF) | Power(L) (mW) | Density (%) | Insts | Area (um^2) | DRC | Wall (s) |
+|-------------------------+----------+----------+------+-------------+-------------+---------+-------------+-------------+---------------+-------------+-------+-------------+-----+----------|
+| syn_generic             |   -0.019 |       -0 |    1 |      -0.019 |          -0 |       1 |             | ff          |          0.04 |        0.00 |   885 |      583820 |     | 0:02:47  |
+| syn_map                 |    0.041 |        0 |    0 |       0.041 |           0 |       0 |          -5 | ff          |          0.04 |        0.00 |   742 |      582440 |     | 0:01:53  |
+| syn_opt                 |    0.003 |        0 |    0 |       0.003 |           0 |       0 |             | ff          |          0.04 |        0.00 |   779 |      582650 |     | 0:01:45  |
+| InitialState            |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:02  |
+| before merging          |          |          |      |             |             |         |             |             |               |             |       |             |     |          |
+| before clustering       |          |          |      |             |             |         |             |             |               |             |       |             |     |          |
+| after bottom-up phase   |          |          |      |             |             |         |             |             |               |             |       |             |     |          |
+| incrNP_iter_start       |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| init_tns_pass_0         |   -0.067 |       -0 |      |      -0.067 |          -0 |         |             |             |               |        2.60 |       |             |     | 0:00:01  |
+| tns_pass_0              |    0.008 |        0 |      |       0.008 |           0 |         |             |             |               |        2.60 |       |             |     | 0:00:01  |
+| legalization_0          |    0.008 |        0 |      |             |             |         |             |             |               |        2.60 |       |             |     | 0:00:00  |
+| end_setup_fixing        |    0.008 |        0 |      |       0.008 |           0 |         |             |             |               |        2.60 |       |             |     | 0:00:00  |
+| initial_summary         |   -0.049 |       -0 |    3 |      -0.049 |          -0 |       3 |          -0 | 0           |               |        2.59 |       |             |     | 0:00:01  |
+| route_type_refinement   |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| simplify_netlist        |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:01  |
+| excluded_clk_net_fixing |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| drv_fixing              |   -0.049 |       -0 |      |             |             |         |             |             |               |        2.79 |       |             |     | 0:00:02  |
+| global_opt              |    0.001 |        0 |      |             |             |         |             |             |               |        2.79 |       |             |     | 0:00:01  |
+| area_reclaiming         |    0.001 |        0 |      |             |             |         |             |             |               |        2.54 |       |             |     | 0:00:04  |
+| drv_fixing_2            |    0.001 |        0 |    0 |       0.001 |           0 |       0 |          -0 | 0           |               |        2.65 |       |             |     | 0:00:02  |
+| area_reclaiming_2       |    0.001 |        0 |      |             |             |         |             |             |               |        2.53 |       |             |     | 0:00:03  |
+| area_reclaiming_3       |    0.001 |        0 |      |             |             |         |             |             |               |        2.46 |       |             |     | 0:00:03  |
+| local_wire_reclaim      |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:02  |
+| global_route            |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:01  |
+| route_type_refinement_2 |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| drv_eco_fixing          |    0.023 |        0 |      |             |             |         |             |             |               |        2.68 |       |             |     | 0:00:02  |
+| legalization            |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| final_summary           |    0.023 |        0 |    0 |       0.023 |           0 |       0 |          -0 | 0           |               |        2.68 |   963 |      585899 |     | 0:00:08  |
+| final                   |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| ccopt_pro               |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:01  |
+| initial_summary_2       |    0.075 |        0 |    0 |       0.075 |           0 |       0 |          -0 | 0           |               |        2.69 |       |             |     | 0:00:04  |
+| hold_fixing             |    0.075 |        0 |      |       0.075 |           0 |         |             |             |               |        2.70 |       |             |     | 0:00:01  |
+| route_type_fixing       |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| pre_route_summary       |    0.075 |        0 |    0 |       0.075 |           0 |       0 |          -0 | 0           |               |        2.70 |       |             |     | 0:00:00  |
+| eco_route               |          |          |      |             |             |         |             |             |               |             |       |             |   8 | 0:00:48  |
+| post_route_summary      |    0.068 |        0 |    0 |       0.068 |           0 |       0 |          -0 | 0           |               |        2.70 |       |             |     | 0:00:03  |
+| initial_summary_3       |    0.068 |        0 |    0 |       0.068 |           0 |       0 |             |             |               |             |       |             |     | 0:00:04  |
+| global_place            |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:06  |
+| cts                     |    0.009 |        0 |    0 |       0.009 |           0 |       0 |           2 | 0           |          0.04 |        2.64 |   949 |      585699 |   0 | 0:00:20  |
+| opt_design_postcts      |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:01:08  |
+| incremental_replacement |   -0.101 |       -0 |    2 |      -0.101 |          -0 |       2 |             |             |               |             |       |             |     | 0:00:09  |
+| drv_fixing_3            |   -0.067 |       -0 |    1 |      -0.067 |          -0 |       1 |          -0 | 0           |               |        2.59 |       |             |     | 0:00:02  |
+| tns_fixing              |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| place_design            |          |          |      |             |             |         |             |             |               |        2.08 |   729 |      582158 |     | 0:00:08  |
+| opt_design_prects       |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:01:13  |
+| clock_opt_design        |          |          |      |             |             |         |             |             |               |        2.68 |   963 |      585899 |     | 0:01:39  |
+| read_db                 |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:12  |
+| opt_design_postcts_hold |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:19  |
+| opt_design_postroute    |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:02:12  |
+| place_opt_design        |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:01:28  |
+| floorplan               |          |          |      |             |             |         |             |             |               |        2.16 |   779 |      582650 |     | 0:03:52  |
+| prects                  |    0.004 |        0 |    0 |       0.004 |           0 |       0 |           2 | 0           |          0.04 |        2.58 |   928 |      585310 |     | 0:05:49  |
+| postcts                 |   -0.000 |       -0 |    1 |      -0.000 |          -0 |       1 |           2 | 0           |          0.04 |        2.66 |   956 |      585792 |     | 0:04:05  |
+| route                   |    0.045 |        0 |    0 |       0.045 |           0 |       0 |           2 | 0           |          0.04 |        2.66 |   956 |      585792 |   0 | 0:04:36  |
+| postroute               |    0.045 |        0 |    0 |       0.045 |           0 |       0 |           2 | 0           |          0.04 |        2.66 |   959 |      585826 |   0 | 0:07:21  |
+ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 
+
+Error summary:
+  report_floorplan @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/floorplan.report_floorplan.log14
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+  flow_current @ innovus: implementation.prects.block_start -> implementation.prects.schedule_prects_report_prects returned successfully but encountered errors
+    log file:
+      logs/prects.log14
+    error summary:
+      Severity  ID          Count  Step                                 Where             Summary
+      ERROR     IMPSP-9099  2      implementation.prects.run_place_opt  .body_tcl line 3  Scan chains exist in this design but are not defined for %.2f%% flops. Placement and timing QoR can be severely impacted in this case!
+  report_prects @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/prects.report_prects.log14
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+  report_postcts @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/cts.report_postcts.log14
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+      ERROR     CHKCTS-24    1      report_check_design  .body_tcl line 2  Insufficient number of clock gating cells for clock_tree %s and power_domain %s. Have cells: %s.
+  report_postcts @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/postcts.report_postcts.log13
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+      ERROR     CHKCTS-24    1      report_check_design  .body_tcl line 2  Insufficient number of clock gating cells for clock_tree %s and power_domain %s. Have cells: %s.
+  report_postroute @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/route.report_postroute.log12
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-41    1      report_check_design  .body_tcl line 2  Design has util %.1f% > 100%, placer cannot proceed. The problem may be caused by density screens (softBlockages and partial blockages) or user-specified cell padding. Please correct this problem first.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+      ERROR     CHKCTS-24    1      report_check_design  .body_tcl line 2  Insufficient number of clock gating cells for clock_tree %s and power_domain %s. Have cells: %s.
+  report_postroute @ innovus: report_start -> report_finish returned successfully but encountered errors
+    log file:
+      logs/postroute.report_postroute.log10
+    error summary:
+      Severity  ID           Count  Step                 Where             Summary
+      ERROR     IMPFP-7006   1      report_check_design  .body_tcl line 2  Follow pin (Pin Box:%s) routed over hard macro (%s) should be cut at macro boundary.
+      ERROR     IMPFP-10119  2      report_check_design  .body_tcl line 2  %s has been chosen to fit to %s but it's %s NOT fit to grid.
+      ERROR     CHKPLC-41    1      report_check_design  .body_tcl line 2  Design has util %.1f% > 100%, placer cannot proceed. The problem may be caused by density screens (softBlockages and partial blockages) or user-specified cell padding. Please correct this problem first.
+      ERROR     CHKPLC-11    1      report_check_design  .body_tcl line 2  Macro cell <%s> should have a fully covered obstruction.
+      ERROR     CHKCTS-24    1      report_check_design  .body_tcl line 2  Insufficient number of clock gating cells for clock_tree %s and power_domain %s. Have cells: %s.
+
+
+Summary of flow:
+ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 
+| Snapshot                | WNS (ns) | TNS (ns) | FEPS | WNS(R) (ns) | TNS(R) (ns) | FEPS(R) | DRV(T) (ns) | DRV(C) (pF) | Power(L) (mW) | Density (%) | Insts | Area (um^2) | DRC | Wall (s) |
+|-------------------------+----------+----------+------+-------------+-------------+---------+-------------+-------------+---------------+-------------+-------+-------------+-----+----------|
+| syn_generic             |   -0.019 |       -0 |    1 |      -0.019 |          -0 |       1 |             | ff          |          0.04 |        0.00 |   885 |      583820 |     | 0:02:47  |
+| syn_map                 |    0.041 |        0 |    0 |       0.041 |           0 |       0 |          -5 | ff          |          0.04 |        0.00 |   742 |      582440 |     | 0:01:53  |
+| syn_opt                 |    0.003 |        0 |    0 |       0.003 |           0 |       0 |             | ff          |          0.04 |        0.00 |   779 |      582650 |     | 0:01:45  |
+| InitialState            |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:02  |
+| before merging          |          |          |      |             |             |         |             |             |               |             |       |             |     |          |
+| before clustering       |          |          |      |             |             |         |             |             |               |             |       |             |     |          |
+| after bottom-up phase   |          |          |      |             |             |         |             |             |               |             |       |             |     |          |
+| incrNP_iter_start       |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| init_tns_pass_0         |   -0.067 |       -0 |      |      -0.067 |          -0 |         |             |             |               |        2.60 |       |             |     | 0:00:01  |
+| tns_pass_0              |    0.008 |        0 |      |       0.008 |           0 |         |             |             |               |        2.60 |       |             |     | 0:00:01  |
+| legalization_0          |    0.008 |        0 |      |             |             |         |             |             |               |        2.60 |       |             |     | 0:00:00  |
+| end_setup_fixing        |    0.008 |        0 |      |       0.008 |           0 |         |             |             |               |        2.60 |       |             |     | 0:00:00  |
+| initial_summary         |   -0.049 |       -0 |    3 |      -0.049 |          -0 |       3 |          -0 | 0           |               |        2.59 |       |             |     | 0:00:01  |
+| route_type_refinement   |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| simplify_netlist        |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:01  |
+| excluded_clk_net_fixing |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| drv_fixing              |   -0.049 |       -0 |      |             |             |         |             |             |               |        2.79 |       |             |     | 0:00:02  |
+| global_opt              |    0.001 |        0 |      |             |             |         |             |             |               |        2.79 |       |             |     | 0:00:01  |
+| area_reclaiming         |    0.001 |        0 |      |             |             |         |             |             |               |        2.54 |       |             |     | 0:00:04  |
+| drv_fixing_2            |    0.001 |        0 |    0 |       0.001 |           0 |       0 |          -0 | 0           |               |        2.65 |       |             |     | 0:00:02  |
+| area_reclaiming_2       |    0.001 |        0 |      |             |             |         |             |             |               |        2.53 |       |             |     | 0:00:03  |
+| area_reclaiming_3       |    0.001 |        0 |      |             |             |         |             |             |               |        2.46 |       |             |     | 0:00:03  |
+| local_wire_reclaim      |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:02  |
+| global_route            |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:01  |
+| route_type_refinement_2 |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| drv_eco_fixing          |    0.023 |        0 |      |             |             |         |             |             |               |        2.68 |       |             |     | 0:00:02  |
+| legalization            |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| final_summary           |    0.023 |        0 |    0 |       0.023 |           0 |       0 |          -0 | 0           |               |        2.68 |   963 |      585899 |     | 0:00:08  |
+| final                   |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| ccopt_pro               |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:01  |
+| initial_summary_2       |    0.075 |        0 |    0 |       0.075 |           0 |       0 |          -0 | 0           |               |        2.69 |       |             |     | 0:00:04  |
+| hold_fixing             |    0.075 |        0 |      |       0.075 |           0 |         |             |             |               |        2.70 |       |             |     | 0:00:01  |
+| route_type_fixing       |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| pre_route_summary       |    0.075 |        0 |    0 |       0.075 |           0 |       0 |          -0 | 0           |               |        2.70 |       |             |     | 0:00:00  |
+| eco_route               |          |          |      |             |             |         |             |             |               |             |       |             |   8 | 0:00:48  |
+| post_route_summary      |    0.068 |        0 |    0 |       0.068 |           0 |       0 |          -0 | 0           |               |        2.70 |       |             |     | 0:00:03  |
+| initial_summary_3       |    0.068 |        0 |    0 |       0.068 |           0 |       0 |             |             |               |             |       |             |     | 0:00:04  |
+| global_place            |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:06  |
+| cts                     |    0.009 |        0 |    0 |       0.009 |           0 |       0 |           2 | 0           |          0.04 |        2.64 |   949 |      585699 |   0 | 0:00:20  |
+| opt_design_postcts      |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:01:08  |
+| incremental_replacement |   -0.101 |       -0 |    2 |      -0.101 |          -0 |       2 |             |             |               |             |       |             |     | 0:00:09  |
+| drv_fixing_3            |   -0.067 |       -0 |    1 |      -0.067 |          -0 |       1 |          -0 | 0           |               |        2.59 |       |             |     | 0:00:02  |
+| tns_fixing              |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:00  |
+| place_design            |          |          |      |             |             |         |             |             |               |        2.08 |   729 |      582158 |     | 0:00:08  |
+| opt_design_prects       |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:01:13  |
+| clock_opt_design        |          |          |      |             |             |         |             |             |               |        2.68 |   963 |      585899 |     | 0:01:39  |
+| read_db                 |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:12  |
+| opt_design_postcts_hold |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:00:19  |
+| opt_design_postroute    |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:02:12  |
+| place_opt_design        |          |          |      |             |             |         |             |             |               |             |       |             |     | 0:01:28  |
+| floorplan               |          |          |      |             |             |         |             |             |               |        2.16 |   779 |      582650 |     | 0:03:52  |
+| prects                  |    0.004 |        0 |    0 |       0.004 |           0 |       0 |           2 | 0           |          0.04 |        2.58 |   928 |      585310 |     | 0:05:49  |
+| postcts                 |   -0.000 |       -0 |    1 |      -0.000 |          -0 |       1 |           2 | 0           |          0.04 |        2.66 |   956 |      585792 |     | 0:04:05  |
+| route                   |    0.045 |        0 |    0 |       0.045 |           0 |       0 |           2 | 0           |          0.04 |        2.66 |   956 |      585792 |   0 | 0:04:36  |
+| postroute               |    0.045 |        0 |    0 |       0.045 |           0 |       0 |           2 | 0           |          0.04 |        2.66 |   959 |      585826 |   0 | 0:07:21  |
+ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 
+
+
+Flow ran to completion

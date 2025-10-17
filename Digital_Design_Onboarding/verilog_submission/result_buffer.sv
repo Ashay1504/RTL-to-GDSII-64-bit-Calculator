@@ -1,0 +1,39 @@
+/*
+* Module describing a 64-bit result buffer and the mux for controlling where
+* in the buffer an adder's result is placed.
+* 
+* synchronous active high reset on posedge clk
+*/
+module result_buffer import calculator_pkg::*; (
+    input logic clk_i,                              //clock signal
+    input logic rst_i,                              //reset signal
+    input logic [DATA_W-1 : 0] result_in,       //result from ALU
+    input logic loc_sel,                            //mux control signal
+    output logic [MEM_WORD_SIZE-1 : 0] buffer_out   //64-bit output of buffer
+);
+
+    //declare 64-bit buffer
+    logic [MEM_WORD_SIZE-1 : 0] internal_buffer;
+
+    //TODO: Write a sequential block to write the next values into the buffer.
+    always_ff @(posedge clk_i) begin
+        if (rst_i) begin
+            internal_buffer <= '0; //reset the whole thing
+        end else begin
+            //Place result_in into buffer based on loc_sel
+                if (loc_sel) begin
+                    internal_buffer[MEM_WORD_SIZE - 1:DATA_W] <= result_in;
+                end else begin
+                    internal_buffer[DATA_W-1:0] <=result_in;
+                end
+        end
+    end
+
+    assign buffer_out = internal_buffer;
+
+endmodule
+
+
+// SRAM A and B are switched
+// writing to SRAM B twice
+// Sim output for Line 385 in SRAM B is same as expected output for line 385 in SRAM A

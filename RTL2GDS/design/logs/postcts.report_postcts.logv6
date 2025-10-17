@@ -1,0 +1,1969 @@
+[10/11 20:38:03      0s] 
+[10/11 20:38:03      0s] Cadence Innovus(TM) Implementation System.
+[10/11 20:38:03      0s] Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+[10/11 20:38:03      0s] 
+[10/11 20:38:03      0s] Version:	v25.11-s102_1, built Wed Aug 27 13:03:08 PDT 2025
+[10/11 20:38:03      0s] Options:	-batch -stylus -log /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/logs/postcts.report_postcts -disable_user_startup -execute if {[catch {init_flow  {flow_script {} yaml_script /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/scripts/flow.yaml flow_no_check 0 parent_uuid 6a928746-32db-4a38-8476-3af3e01bfdde previous_uuid {} top_dir /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design flow_dir ./. status_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/postcts.report_postcts_6 metrics_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.metrics.d/postcts.report_postcts_6 run_tag {} db {enc /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6 top_lvl {}} db_is_ref_run 0 branch {} caller_data {group 0 process_branch 4 trunk_process 0 flowtool_hostname ece-rschsrv.ece.gatech.edu flowtool_pid 1834717} flow {flow flow:report_postcts tool innovus tool_options -disable_user_startup no_sync 0 sync 0 db {enc dbs/postcts.enc_6 top_lvl {}} dir ./. branch {} caller_data {group 0 process_branch 4} include_in_metrics 1 parent_uuid 6a928746-32db-4a38-8476-3af3e01bfdde after {} defer 0 child_of {flow:flow_current flow:implementation flow:postcts}} flow_name flow:report_postcts first_step {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_start} step flow_step:report_start features {} str report_start child_of {flow:flow_current flow:implementation flow:postcts}} interactive 0 interactive_run 0 enabled_features {} inject_tcl {} trunk_process 0 aum_upload false tool_options -disable_user_startup overwrite 0 last_step {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_finish} step flow_step:report_finish features {} str report_finish child_of {flow:flow_current flow:implementation flow:postcts}} child_of {flow:flow_current flow:implementation flow:postcts} log_prefix /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/logs/postcts.report_postcts}; run_flow -from {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_start} step flow_step:report_start features {} str report_start child_of {flow:flow_current flow:implementation flow:postcts}} -to {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_finish} step flow_step:report_finish features {} str report_finish child_of {flow:flow_current flow:implementation flow:postcts}}} msg]} { puts [concat {Tcl error:} $errorInfo]; set fp [open {/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/postcts.report_postcts_6} a]; puts $fp {}; puts $fp [list [list script run_tcl status error flow {flow:report_postcts} branch {} flow_working_directory {./.} flow_starting_db {enc /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6 top_lvl {}} {tool_options} {-disable_user_startup} steps_run [get_db flow_step_canonical_current] msg $msg]]; close $fp; exit 1 }; exit 0 
+[10/11 20:38:03      0s] Date:		Sat Oct 11 20:38:03 2025
+[10/11 20:38:03      0s] Host:		ece-rschsrv.ece.gatech.edu (x86_64 w/Linux 4.18.0-553.69.1.el8_10.x86_64) (22cores*88cpus*Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz 56320KB)
+[10/11 20:38:03      0s] OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+[10/11 20:38:03      0s] 
+[10/11 20:38:03      0s] License:
+[10/11 20:38:03      0s] 		[20:38:03.185729] Configured Lic search path (25.01-s002): 5280@ece-winlic.ece.gatech.edu
+[10/11 20:38:03      0s] 
+[10/11 20:38:04      0s] 		invs	Innovus Implementation System	25.1	checkout succeeded
+[10/11 20:38:04      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[10/11 20:38:05      1s] **ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+[10/11 20:38:05      1s] Type 'man IMPOAX-124' for more detail.
+[10/11 20:38:05      1s] **ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+[10/11 20:38:05      1s] Type 'man IMPOAX-332' for more detail.
+[10/11 20:38:05      1s] INFO: OA features are disabled in this session.
+[10/11 20:38:21     17s] Memory management switch to non-aggressive memory release mode.
+[10/11 20:38:21     17s] 
+[10/11 20:38:21     17s] OS Mmap count monitoring thread starts. Limit of OS Mmap count is 65530
+[10/11 20:38:21     17s] 
+[10/11 20:38:22     17s] 
+[10/11 20:38:22     17s] 
+[10/11 20:38:26     21s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v25.11-s102_1 (64bit) 08/27/2025 13:03 (Linux 4.18.0-305.el8.x86_64)
+[10/11 20:38:32     27s] @(#)CDS: NanoRoute 25.11-s102_1 NR250730-0928/25_11-UB (database version 18.20.674) {superthreading v2.20}
+[10/11 20:38:32     27s] @(#)CDS: AAE 25.11-s028 (64bit) 08/27/2025 (Linux 4.18.0-305.el8.x86_64)
+[10/11 20:38:32     27s] @(#)CDS: CTE 25.11-s034_1 () Aug 18 2025 08:55:47 ( )
+[10/11 20:38:32     27s] @(#)CDS: SYNTECH 25.11-s013_1 () Jul 30 2025 05:18:51 ( )
+[10/11 20:38:32     27s] @(#)CDS: CPE v25.11-s029
+[10/11 20:38:32     27s] @(#)CDS: IQuantus/TQuantus 24.1.0-s290 (64bit) Sun Jul 20 21:40:56 PDT 2025 (Linux 4.18.0-305.el8.x86_64)
+[10/11 20:38:32     27s] @(#)CDS: OA 22.62-p010 Tue Jun 10 08:32:29 2025
+[10/11 20:38:32     27s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[10/11 20:38:32     27s] @(#)CDS: RCDB 11.15.0
+[10/11 20:38:32     27s] @(#)CDS: STYLUS 25.10-b003_1 (03/20/2025 14:55 PDT)
+[10/11 20:38:32     27s] @(#)CDS: IntegrityPlanner-25.11-186 (25.11) (2025-07-16 18:29:01+0800)
+[10/11 20:38:32     27s] @(#)CDS: SYNTHESIS_ENGINE 25.11-s095
+[10/11 20:38:32     27s] @(#)CDS: TCDB v25.10-b001
+[10/11 20:38:32     27s] Create and set the environment variable TMPDIR to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/innovus_temp_4162594_2e9cce76-b073-4230-a562-9a15b09b3c13_ece-rschsrv.ece.gatech.edu_akumar933_KQNlJt.
+
+[10/11 20:38:32     27s] Create and set the environment variable TMPDIR to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/innovus_temp_4162594_2e9cce76-b073-4230-a562-9a15b09b3c13_ece-rschsrv.ece.gatech.edu_akumar933_KQNlJt.
+[10/11 20:38:32     27s] 
+[10/11 20:38:32     27s] Change the soft stacksize limit to 0.2%RAM (515 mbytes). Set global soft_stack_size_limit to change the value.
+[10/11 20:38:34     28s] [INFO] Loading Pegasus 24.13 fill procedures
+[10/11 20:38:36     30s] Info: Process UID = 4162594 / 2e9cce76-b073-4230-a562-9a15b09b3c13 / Sja5zy1wTv
+[10/11 20:38:41     35s] 
+[10/11 20:38:41     35s] **INFO:  MMMC transition support version v31-84 
+[10/11 20:38:41     35s] 
+[10/11 20:38:41     35s] #@ Processing -execute option
+[10/11 20:38:41     35s] @innovus 1> if {[catch {init_flow  {flow_script {} yaml_script /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/scripts/flow.yaml flow_no_check 0 parent_uuid 6a928746-32db-4a38-8476-3af3e01bfdde previous_uuid {} top_dir /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design flow_dir ./. status_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/postcts.report_postcts_6 metrics_file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.metrics.d/postcts.report_postcts_6 run_tag {} db {enc /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6 top_lvl {}} db_is_ref_run 0 branch {} caller_data {group 0 process_branch 4 trunk_process 0 flowtool_hostname ece-rschsrv.ece.gatech.edu flowtool_pid 1834717} flow {flow flow:report_postcts tool innovus tool_options -disable_user_startup no_sync 0 sync 0 db {enc dbs/postcts.enc_6 top_lvl {}} dir ./. branch {} caller_data {group 0 process_branch 4} include_in_metrics 1 parent_uuid 6a928746-32db-4a38-8476-3af3e01bfdde after {} defer 0 child_of {flow:flow_current flow:implementation flow:postcts}} flow_name flow:report_postcts first_step {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_start} step flow_step:report_start features {} str report_start child_of {flow:flow_current flow:implementation flow:postcts}} interactive 0 interactive_run 0 enabled_features {} inject_tcl {} trunk_process 0 aum_upload false tool_options -disable_user_startup overwrite 0 last_step {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_finish} step flow_step:report_finish features {} str report_finish child_of {flow:flow_current flow:implementation flow:postcts}} child_of {flow:flow_current flow:implementation flow:postcts} log_prefix /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/logs/postcts.report_postcts}; run_flow -from {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_start} step flow_step:report_start features {} str report_start child_of {flow:flow_current flow:implementation flow:postcts}} -to {tool innovus flow flow:report_postcts canonical_path {.steps flow_step:report_finish} step flow_step:report_finish features {} str report_finish child_of {flow:flow_current flow:implementation flow:postcts}}} msg]} { puts [concat {Tcl error:} $errorInfo]; set fp [open {/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/postcts.report_postcts_6} a]; puts $fp {}; puts $fp [list [list script run_tcl status error flow {flow:report_postcts} branch {} flow_working_directory {./.} flow_starting_db {enc /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6 top_lvl {}} {tool_options} {-disable_user_startup} steps_run [get_db flow_step_canonical_current] msg $msg]]; close $fp; exit 1 }; exit 0
+[10/11 20:38:41     35s] init_flow summary:
+[10/11 20:38:41     35s]   Flow script        : 
+[10/11 20:38:41     35s]   YAML script        : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/scripts/flow.yaml
+[10/11 20:38:41     35s]   Flow               : flow:report_postcts
+[10/11 20:38:41     35s]   From               : report_start
+[10/11 20:38:41     35s]   To                 : report_finish
+[10/11 20:38:41     35s]   Top directory      : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design
+[10/11 20:38:41     35s]   Working directory  : .
+[10/11 20:38:41     35s]   Starting database  : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6
+[10/11 20:38:41     35s]   Run tag            : 
+[10/11 20:38:41     35s]   Branch name        : 
+[10/11 20:38:41     35s]   Metrics file       : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.metrics.d/postcts.report_postcts_6
+[10/11 20:38:41     35s]   Status file        : /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/flow.status.d/postcts.report_postcts_6
+[10/11 20:38:41     35s] reading previous metrics...
+[10/11 20:38:43     37s] Sourcing flow scripts...
+[10/11 20:38:44     38s] Sourcing flow scripts done.
+[10/11 20:38:44     38s] Begin steps for plugin point Cadence.plugin.flowkit.read_db.pre
+[10/11 20:38:44     38s] #@ Begin verbose flow_step activate_views
+[10/11 20:38:44     38s] @flow 2: apply {{} {
+[10/11 20:38:44     38s]     set db [get_db flow_starting_db]
+[10/11 20:38:44     38s]     set flow [lindex [get_db flow_hier_path] end]
+[10/11 20:38:44     38s]     set setup_views [get_feature -obj $flow setup_views]
+[10/11 20:38:44     38s]     set hold_views [get_feature -obj $flow hold_views]
+[10/11 20:38:44     38s]     set leakage_view [get_feature -obj $flow leakage_view]
+[10/11 20:38:44     38s]     set dynamic_view [get_feature -obj $flow dynamic_view]
+[10/11 20:38:44     38s]   
+[10/11 20:38:44     38s]     if {($setup_views ne "") || ($hold_views ne "") || ($leakage_view ne "") || ($dynamic_view ne "")} {
+[10/11 20:38:44     38s]       #- use read_db args for DB types and set_analysis_views for TCL
+[10/11 20:38:44     38s]       if {([llength [get_db analysis_views]]) > 0 &&  ([lindex $db 0] eq {tcl} || [lindex $db 0] in {enc cdb} && [file isfile [lindex $db 1]])} {
+[10/11 20:38:44     38s]         set cmd "set_analysis_view"
+[10/11 20:38:44     38s]         if {$setup_views ne ""} {
+[10/11 20:38:44     38s]           append cmd " -setup [list $setup_views]"
+[10/11 20:38:44     38s]         } else {
+[10/11 20:38:44     38s]           append cmd " -setup [list [get_db [get_db analysis_views -if .is_setup] .name]]"
+[10/11 20:38:44     38s]         }
+[10/11 20:38:44     38s]         if {$hold_views ne ""} {
+[10/11 20:38:44     38s]           append cmd " -hold [list $hold_views]"
+[10/11 20:38:44     38s]         } else {
+[10/11 20:38:44     38s]           append cmd " -hold [list [get_db [get_db analysis_views -if .is_hold] .name]]"
+[10/11 20:38:44     38s]         }
+[10/11 20:38:44     38s]         if {$leakage_view ne ""} {
+[10/11 20:38:44     38s]           append cmd " -leakage [list $leakage_view]"
+[10/11 20:38:44     38s]         } else {
+[10/11 20:38:44     38s]           if {[llength [get_db analysis_views -if .is_leakage]] > 0} {
+[10/11 20:38:44     38s]             append cmd " -leakage [list [get_db [get_db analysis_views -if .is_leakage] .name]]"
+[10/11 20:38:44     38s]           }
+[10/11 20:38:44     38s]         }
+[10/11 20:38:44     38s]         if {$dynamic_view ne ""} {
+[10/11 20:38:44     38s]           append cmd " -dynamic [list $dynamic_view]"
+[10/11 20:38:44     38s]         } else {
+[10/11 20:38:44     38s]           if {[llength [get_db analysis_views -if .is_dynamic]] > 0} {
+[10/11 20:38:44     38s]             append cmd " -dynamic [list [get_db [get_db analysis_views -if .is_dynamic] .name]]"
+[10/11 20:38:44     38s]           }
+[10/11 20:38:44     38s]         }
+[10/11 20:38:44     38s]         eval $cmd
+[10/11 20:38:44     38s]       } elseif {[llength [get_db analysis_views]] == 0} {
+[10/11 20:38:44     38s]         set cmd "set_flowkit_read_db_args"
+[10/11 20:38:44     38s]         if {$setup_views ne ""} {
+[10/11 20:38:44     38s]           append cmd " -setup_views [list $setup_views]"
+[10/11 20:38:44     38s]         }
+[10/11 20:38:44     38s]         if {$hold_views ne ""} {
+[10/11 20:38:44     38s]           append cmd " -hold_views [list $hold_views]"
+[10/11 20:38:44     38s]         }
+[10/11 20:38:44     38s]         if {$leakage_view ne ""} {
+[10/11 20:38:44     38s]           append cmd " -leakage_view [list $leakage_view]"
+[10/11 20:38:44     38s]         }
+[10/11 20:38:44     38s]         if {$dynamic_view ne ""} {
+[10/11 20:38:44     38s]           append cmd " -dynamic_view [list $dynamic_view]"
+[10/11 20:38:44     38s]         }
+[10/11 20:38:44     38s]         eval $cmd
+[10/11 20:38:44     38s]       } else {
+[10/11 20:38:44     38s]       }
+[10/11 20:38:44     38s]     }
+[10/11 20:38:44     38s]   }}
+[10/11 20:38:44     38s] #@ End verbose flow_step activate_views
+[10/11 20:38:44     38s] #@ Begin verbose flow_step init_mcpu
+[10/11 20:38:44     38s] @flow 2: apply {{} {
+[10/11 20:38:44     38s]     # Multi host/cpu attributes
+[10/11 20:38:44     38s]     #-----------------------------------------------------------------------------
+[10/11 20:38:44     38s]     # The FLOWTOOL_NUM_CPUS is an environment variable which should be exported by
+[10/11 20:38:44     38s]     # the specified dist script.  This connects the number of CPUs being reserved
+[10/11 20:38:44     38s]     # for batch jobs with the current flow scripts.  The LSB_MAX_NUM_PROCESSORS is
+[10/11 20:38:44     38s]     # a typical environment variable exported by distribution platforms and is
+[10/11 20:38:44     38s]     # useful for ensuring all interactive jobs are using the reserved amount of CPUs.
+[10/11 20:38:44     38s]     if {[info exists ::env(FLOWTOOL_NUM_CPUS)]} {
+[10/11 20:38:44     38s]       set max_cpus $::env(FLOWTOOL_NUM_CPUS)
+[10/11 20:38:44     38s]     } elseif {[info exists ::env(LSB_MAX_NUM_PROCESSORS)]} {
+[10/11 20:38:44     38s]       set max_cpus $::env(LSB_MAX_NUM_PROCESSORS)
+[10/11 20:38:44     38s]     } else {
+[10/11 20:38:44     38s]       set max_cpus 1
+[10/11 20:38:44     38s]     }
+[10/11 20:38:44     38s]     switch -glob [get_db program_short_name] {
+[10/11 20:38:44     38s]       default       {}
+[10/11 20:38:44     38s]       joules*       -
+[10/11 20:38:44     38s]       genus*        -
+[10/11 20:38:44     38s]       innovus*      -
+[10/11 20:38:44     38s]       tempus*       -
+[10/11 20:38:44     38s]       voltus*       { set_multi_cpu_usage -verbose -local_cpu $max_cpus }
+[10/11 20:38:44     38s]     }
+[10/11 20:38:44     38s] if {[get_feature opt_signoff]} {
+[10/11 20:38:44     38s]       if {[is_flow -inside flow:opt_signoff]} {
+[10/11 20:38:44     38s]         set_multi_cpu_usage -verbose -remote_host 1
+[10/11 20:38:44     38s]         set_multi_cpu_usage -verbose -cpu_per_remote_host 16
+[10/11 20:38:44     38s]         set_distributed_hosts -local
+[10/11 20:38:44     38s]       }
+[10/11 20:38:44     38s] }
+[10/11 20:38:44     38s]   }}
+[10/11 20:38:44     38s] set_multi_cpu_usage -local_cpu 1
+[10/11 20:38:44     38s] #@ End verbose flow_step init_mcpu
+[10/11 20:38:44     38s] End steps for plugin point Cadence.plugin.flowkit.read_db.pre
+[10/11 20:38:44     38s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[10/11 20:38:44     38s] #% Begin load design ... (date=10/11 20:38:44, mem=2160.6M)
+[10/11 20:38:46     40s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:46     40s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:46     40s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:47     40s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:47     40s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:47     40s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:47     41s] **WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+[10/11 20:38:47     41s] ##  Process: 130           (User Set)               
+[10/11 20:38:47     41s] ##     Node: (not set)                           
+[10/11 20:38:47     41s] 
+[10/11 20:38:47     41s] ##  Check design process and node:  
+[10/11 20:38:47     41s] ##  Design tech node is not set.
+[10/11 20:38:47     41s] 
+[10/11 20:38:47     41s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[10/11 20:38:47     41s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[10/11 20:38:47     41s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[10/11 20:38:47     41s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[10/11 20:38:47     41s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[10/11 20:38:48     41s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:48     41s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:48     41s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:48     41s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:48     41s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:48     41s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:48     41s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:48     41s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:48     41s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[10/11 20:38:48     41s] Loading design 'top_lvl' saved by 'Innovus' '25.11-s102_1' on 'Sat Oct 11 20:36:48 2025'.
+[10/11 20:38:48     41s] **ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+[10/11 20:38:48     41s] Type 'man IMPOAX-124' for more detail.
+[10/11 20:38:48     41s] **ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+[10/11 20:38:48     41s] Type 'man IMPOAX-332' for more detail.
+[10/11 20:38:48     41s] Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/cadence_sky130/sky130_scl_9T_0.0.5/lib/sky130_tt_1.8_25_nldm.lib' ...
+[10/11 20:38:48     42s] Read 109 cells in library 'sky130_tt_1.8_25' 
+[10/11 20:38:48     42s] Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/sram_sky130/lib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib' ...
+[10/11 20:38:48     42s] Read 1 cells in library 'sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib' 
+[10/11 20:38:48     42s] Ending "PreSetAnalysisView" (total cpu=0:00:00.7, real=0:00:00.0, peak res=2172.8M, current mem=2172.8M)
+[10/11 20:38:48     42s] 
+[10/11 20:38:48     42s] Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/libs/lef/sky130_scl_9T.tlef ...
+[10/11 20:38:48     42s] 
+[10/11 20:38:48     42s] Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/libs/lef/sky130_scl_9T.lef ...
+[10/11 20:38:48     42s] Set DBUPerIGU to M2 pitch 460.
+[10/11 20:38:48     42s] 
+[10/11 20:38:48     42s] Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/libs/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef ...
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-200):	Pin 'din0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-200' for more detail.
+[10/11 20:38:48     42s] **WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+[10/11 20:38:48     42s] To increase the message display limit, refer to the product command reference manual.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (IMPLF-201):	Pin 'dout0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/11 20:38:48     42s] Type 'man IMPLF-201' for more detail.
+[10/11 20:38:48     42s] **WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+[10/11 20:38:48     42s] To increase the message display limit, refer to the product command reference manual.
+[10/11 20:38:48     42s] 
+[10/11 20:38:48     42s] ##  Check design process and node:  
+[10/11 20:38:48     42s] ##  Design tech node is not set.
+[10/11 20:38:48     42s] 
+[10/11 20:38:48     42s] Loading view definition file from /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/viewDefinition.tcl
+[10/11 20:38:49     42s] % Begin Load netlist data ... (date=10/11 20:38:49, mem=2181.5M)
+[10/11 20:38:49     42s] *** Begin netlist parsing (mem=2181.5M) ***
+[10/11 20:38:49     42s] Created 110 new cells from 2 timing libraries.
+[10/11 20:38:49     42s] Reading netlist ...
+[10/11 20:38:49     42s] Backslashed names will retain backslash and a trailing blank character.
+[10/11 20:38:49     42s] Reading verilogBinary netlist '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.v.bin'
+[10/11 20:38:49     42s] 
+[10/11 20:38:49     42s] *** Memory Usage v#1 (Current mem = 2189.137M, initial mem = 930.488M) ***
+[10/11 20:38:49     42s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2189.1M) ***
+[10/11 20:38:49     42s] % End Load netlist data ... (date=10/11 20:38:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=2189.2M, current mem=2189.2M)
+[10/11 20:38:49     42s] Top level cell is top_lvl.
+[10/11 20:38:49     42s] Hooked 110 DB cells to tlib cells.
+[10/11 20:38:49     42s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2196.8M, current mem=2196.8M)
+[10/11 20:38:49     42s] Starting recursive module instantiation check.
+[10/11 20:38:49     42s] No recursion found.
+[10/11 20:38:49     42s] Building hierarchical netlist for Cell top_lvl ...
+[10/11 20:38:49     42s] ***** UseNewTieNetMode *****.
+[10/11 20:38:49     42s] *** Netlist is unique.
+[10/11 20:38:49     42s] Setting Std. cell height to 4140 DBU (smallest netlist inst).
+[10/11 20:38:49     42s] ** info: there are 119 modules.
+[10/11 20:38:49     42s] ** info: there are 1019 stdCell insts.
+[10/11 20:38:49     42s] ** info: there are 1019 stdCell insts with at least one signal pin.
+[10/11 20:38:49     42s] ** info: there are 2 macros.
+[10/11 20:38:49     42s] 
+[10/11 20:38:49     42s] *** Memory Usage v#1 (Current mem = 2227.555M, initial mem = 930.488M) ***
+[10/11 20:38:49     42s] *info: set bottom ioPad orient R0
+[10/11 20:38:49     42s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/11 20:38:49     42s] Type 'man IMPFP-3961' for more detail.
+[10/11 20:38:49     42s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/11 20:38:49     42s] Type 'man IMPFP-3961' for more detail.
+[10/11 20:38:49     42s] Start create_tracks
+[10/11 20:38:49     42s] Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+[10/11 20:38:49     42s] Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+[10/11 20:38:49     42s] Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+[10/11 20:38:49     42s] Loading preference file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/gui.pref.tcl ...
+[10/11 20:38:50     43s] **WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+[10/11 20:38:50     43s] ##  Process: 130           (User Set)               
+[10/11 20:38:50     43s] ##     Node: (not set)                           
+[10/11 20:38:50     43s] 
+[10/11 20:38:50     43s] ##  Check design process and node:  
+[10/11 20:38:50     43s] ##  Design tech node is not set.
+[10/11 20:38:50     43s] 
+[10/11 20:38:50     43s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[10/11 20:38:50     43s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[10/11 20:38:50     43s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[10/11 20:38:50     43s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[10/11 20:38:50     43s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[10/11 20:38:50     43s] Effort level <high> specified for tdgp_reg2reg_default path_group
+[10/11 20:38:50     43s] Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+[10/11 20:38:50     43s] Change floorplan default-technical-site to 'CoreSite'.
+[10/11 20:38:50     43s] Extraction setup Delayed 
+[10/11 20:38:50     43s] *Info: initialize multi-corner CTS.
+[10/11 20:38:50     43s] Ending "SetAnalysisView" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2526.8M, current mem=2258.2M)
+[10/11 20:38:51     43s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[10/11 20:38:51     43s] 
+[10/11 20:38:51     43s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[10/11 20:38:51     43s] Summary for sequential cells identification: 
+[10/11 20:38:51     43s]   Identified SBFF number: 16
+[10/11 20:38:51     43s]   Identified MBFF number: 0
+[10/11 20:38:51     43s]   Identified SB Latch number: 2
+[10/11 20:38:51     43s]   Identified MB Latch number: 0
+[10/11 20:38:51     43s]   Not identified SBFF number: 0
+[10/11 20:38:51     43s]   Not identified MBFF number: 0
+[10/11 20:38:51     43s]   Not identified SB Latch number: 0
+[10/11 20:38:51     43s]   Not identified MB Latch number: 0
+[10/11 20:38:51     43s]   Number of sequential cells which are not FFs: 1
+[10/11 20:38:51     43s] Total number of combinational cells: 87
+[10/11 20:38:51     43s] Total number of sequential cells: 19
+[10/11 20:38:51     43s] Total number of tristate cells: 3
+[10/11 20:38:51     43s] Total number of level shifter cells: 0
+[10/11 20:38:51     43s] Total number of power gating cells: 0
+[10/11 20:38:51     43s] Total number of isolation cells: 0
+[10/11 20:38:51     43s] Total number of power switch cells: 0
+[10/11 20:38:51     43s] Total number of pulse generator cells: 0
+[10/11 20:38:51     43s] Total number of always on buffers: 0
+[10/11 20:38:51     43s] Total number of retention cells: 0
+[10/11 20:38:51     43s] Total number of physical cells: 0
+[10/11 20:38:51     43s] List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+[10/11 20:38:51     43s] Total number of usable buffers: 7
+[10/11 20:38:51     43s] List of unusable buffers:
+[10/11 20:38:51     43s] Total number of unusable buffers: 0
+[10/11 20:38:51     43s] List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+[10/11 20:38:51     43s] Total number of usable inverters: 9
+[10/11 20:38:51     43s] List of unusable inverters:
+[10/11 20:38:51     43s] Total number of unusable inverters: 0
+[10/11 20:38:51     43s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+[10/11 20:38:51     43s] Total number of identified usable delay cells: 4
+[10/11 20:38:51     43s] List of identified unusable delay cells:[10/11 20:38:51     43s] 
+[10/11 20:38:51     43s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+
+[10/11 20:38:51     43s] Total number of identified unusable delay cells: 0
+[10/11 20:38:51     43s] 
+[10/11 20:38:51     43s] TimeStamp Deleting Cell Server Begin ...
+[10/11 20:38:51     43s] 
+[10/11 20:38:51     43s] TimeStamp Deleting Cell Server End ...
+[10/11 20:38:51     43s] Ending "Cell type marking" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2535.0M, current mem=2535.0M)
+[10/11 20:38:51     43s] 
+[10/11 20:38:51     43s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[10/11 20:38:51     43s] Summary for sequential cells identification: 
+[10/11 20:38:51     43s]   Identified SBFF number: 16
+[10/11 20:38:51     43s]   Identified MBFF number: 0
+[10/11 20:38:51     43s]   Identified SB Latch number: 2
+[10/11 20:38:51     43s]   Identified MB Latch number: 0
+[10/11 20:38:51     43s]   Not identified SBFF number: 0
+[10/11 20:38:51     43s]   Not identified MBFF number: 0
+[10/11 20:38:51     43s]   Not identified SB Latch number: 0
+[10/11 20:38:51     43s]   Not identified MB Latch number: 0
+[10/11 20:38:51     43s]   Number of sequential cells which are not FFs: 1
+[10/11 20:38:51     43s]  Visiting view : tt_v1.8_25C_Nominal_25_func
+[10/11 20:38:51     43s]    : PowerDomain = none : Weighted F : unweighted  = 35.60 (1.000) with rcCorner = 0
+[10/11 20:38:51     43s]    : PowerDomain = none : Weighted F : unweighted  = 29.80 (1.000) with rcCorner = -1
+[10/11 20:38:51     43s]  Visiting view : tt_v1.8_25C_Nominal_25_func
+[10/11 20:38:51     43s]    : PowerDomain = none : Weighted F : unweighted  = 35.60 (1.000) with rcCorner = 0
+[10/11 20:38:51     43s]    : PowerDomain = none : Weighted F : unweighted  = 29.80 (1.000) with rcCorner = -1
+[10/11 20:38:51     43s] 
+[10/11 20:38:51     43s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[10/11 20:38:51     43s] 
+[10/11 20:38:51     43s] TimeStamp Deleting Cell Server Begin ...
+[10/11 20:38:51     43s] 
+[10/11 20:38:51     43s] TimeStamp Deleting Cell Server End ...
+[10/11 20:38:51     43s] Reading floorplan file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.fp.gz (mem = 2537.2M).
+[10/11 20:38:51     43s] % Begin Load floorplan data ... (date=10/11 20:38:51, mem=2537.3M)
+[10/11 20:38:51     43s] *info: reset 1475 existing net BottomPreferredLayer and AvoidDetour
+[10/11 20:38:51     43s] Deleting old partition specification.
+[10/11 20:38:51     43s] Set FPlanBox to (0 0 1025800 1301800)
+[10/11 20:38:51     43s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/11 20:38:51     43s] Type 'man IMPFP-3961' for more detail.
+[10/11 20:38:51     43s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/11 20:38:51     43s] Type 'man IMPFP-3961' for more detail.
+[10/11 20:38:51     43s]  ... processed partition successfully.
+[10/11 20:38:51     43s] Reading binary special route file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.fp.spr.gz (Created by Innovus v25.11-s102_1 on Sat Oct 11 20:36:45 2025, version: 1)
+[10/11 20:38:52     43s] Ending "Read special route file" (total cpu=0:00:00.1, real=0:00:01.0, peak res=2538.5M, current mem=2538.5M)
+[10/11 20:38:52     43s] There are 5 nets with weight being set
+[10/11 20:38:52     43s] There are 5 nets with bottomPreferredRoutingLayer being set
+[10/11 20:38:52     43s] There are 5 nets with avoidDetour being set
+[10/11 20:38:52     43s] Extracting standard cell pins and blockage ...... 
+[10/11 20:38:52     43s] Pin and blockage extraction finished
+[10/11 20:38:52     43s] Delete all existing relative floorplan constraints.
+[10/11 20:38:52     44s] % End Load floorplan data ... (date=10/11 20:38:52, total cpu=0:00:00.2, real=0:00:01.0, peak res=2539.6M, current mem=2539.6M)
+[10/11 20:38:52     44s] Reading congestion map file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.route.congmap.gz ...
+[10/11 20:38:52     44s] % Begin Load SymbolTable ... (date=10/11 20:38:52, mem=2539.6M)
+[10/11 20:38:52     44s] Suppress "**WARN ..." messages.
+[10/11 20:38:52     44s] routingBox: (0 0) (1025800 1301800)
+[10/11 20:38:52     44s] coreBox:    (29900 29900) (995900 1271900)
+[10/11 20:38:52     44s] Un-suppress "**WARN ..." messages.
+[10/11 20:38:52     44s] % End Load SymbolTable ... (date=10/11 20:38:52, total cpu=0:00:00.1, real=0:00:00.0, peak res=2542.5M, current mem=2542.5M)
+[10/11 20:38:52     44s] Loading place ...
+[10/11 20:38:52     44s] % Begin Load placement data ... (date=10/11 20:38:52, mem=2542.5M)
+[10/11 20:38:52     44s] Reading placement file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.place.gz.
+[10/11 20:38:52     44s] ** Reading stdCellPlacement_binary (Created by Innovus v25.11-s102_1 on Sat Oct 11 20:36:46 2025, version# 2) ...
+[10/11 20:38:52     44s] Read Views for adaptive view pruning ...
+[10/11 20:38:52     44s] Read 0 views from Binary DB for adaptive view pruning
+[10/11 20:38:52     44s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2542.8M) ***
+[10/11 20:38:52     44s] Total net length = 1.044e+05 (3.619e+04 6.818e+04) (ext = 2.639e+04)
+[10/11 20:38:52     44s] % End Load placement data ... (date=10/11 20:38:52, total cpu=0:00:00.0, real=0:00:00.0, peak res=2543.1M, current mem=2543.1M)
+[10/11 20:38:52     44s] Reading PG file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.pg.gz, version#2, (Created by Innovus v25.11-s102_1 on       Sat Oct 11 20:36:45 2025)
+[10/11 20:38:52     44s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2543.4M) ***
+[10/11 20:38:52     44s] % Begin Load routing data ... (date=10/11 20:38:52, mem=2543.4M)
+[10/11 20:38:52     44s] Reading routing file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.route.gz.
+[10/11 20:38:53     44s] Reading Innovus routing data (Created by Innovus v25.11-s102_1 on Sat Oct 11 20:36:46 2025 Format: 23.1) ...
+[10/11 20:38:54     44s] *** Total 1457 nets are successfully restored.
+[10/11 20:38:54     44s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:02.0 mem=2544.7M) ***
+[10/11 20:38:54     44s] % End Load routing data ... (date=10/11 20:38:54, total cpu=0:00:00.1, real=0:00:02.0, peak res=2544.7M, current mem=2543.7M)
+[10/11 20:38:54     44s] Loading Drc markers ...
+[10/11 20:38:54     44s] ... 2 markers are loaded ...
+[10/11 20:38:54     44s] ... 2 geometry drc markers are loaded ...
+[10/11 20:38:54     44s] ... 0 antenna drc markers are loaded ...
+[10/11 20:38:54     44s] TAT_INFO: ::restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[10/11 20:38:54     44s] Reading property file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.prop
+[10/11 20:38:54     44s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2547.2M) ***
+[10/11 20:38:55     44s] Reading dirtyarea snapshot file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.db.da.gz (Create by Innovus v25.11-s102_1 on Sat Oct 11 20:36:46 2025, version: 8).
+[10/11 20:38:55     44s] Change floorplan default-technical-site to 'CoreSite'.
+[10/11 20:38:55     45s] eee: Design meta data check started
+[10/11 20:38:55     45s] Loading preRoute extraction data from directory '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/extraction/' ...
+[10/11 20:38:55     45s] eee: Design meta data check completed
+[10/11 20:38:55     45s] Extraction setup Started for TopCell top_lvl 
+[10/11 20:38:55     45s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[10/11 20:38:55     45s] Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+[10/11 20:38:55     45s] eee: __QRC_SADV_USE_LE__ is set 0
+[10/11 20:38:55     45s] Generating auto layer map file.
+[10/11 20:38:55     45s] eee: cut Layer Id 33 mapped to tech Id 6 of Layer mcon 
+[10/11 20:38:55     45s] eee:  LayerId	    Name	QrcTechId	QrcTechName	Type
+[10/11 20:38:55     45s] eee:       33	    mcon	        6	       mcon	Via            
+[10/11 20:38:55     45s] eee:        1	    met1	        7	     metal1	Metal          
+[10/11 20:38:55     45s] eee:       34	     via	        8	       via1	Via            
+[10/11 20:38:55     45s] eee:        2	    met2	        9	     metal2	Metal          
+[10/11 20:38:55     45s] eee:       35	    via2	       10	       via2	Via            
+[10/11 20:38:55     45s] eee:        3	    met3	       11	     metal3	Metal          
+[10/11 20:38:55     45s] eee:       36	    via3	       12	       via3	Via            
+[10/11 20:38:55     45s] eee:        4	    met4	       13	     metal4	Metal          
+[10/11 20:38:55     45s] eee:       37	    via4	       14	       via4	Via            
+[10/11 20:38:55     45s] eee:        5	    met5	       15	     metal5	Metal          
+[10/11 20:38:55     45s] eee: TechFile: /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/libs/mmmc/Nominal_25C/qrcTechFile
+[10/11 20:38:55     45s] eee: HoWee  : 0 0 0 0 0 
+[10/11 20:38:55     45s] eee: Erosn  : 0 0 0 0 0 
+[10/11 20:38:55     45s] eee: nrColor: 0 0 0 0 0 
+[10/11 20:38:56     45s] eee: Save / Restore of RC patterns enabled 
+[10/11 20:38:56     45s] eee: Pattern meta data check started
+[10/11 20:38:56     45s] eee: Pattern meta data check completed
+[10/11 20:38:56     45s] eee: Pattern data restore started
+[10/11 20:38:56     45s] Loading preRoute extracted patterns from file '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl.techData.gz' ...
+[10/11 20:38:56     45s] eee: Pattern data restore completed
+[10/11 20:38:56     45s] Completed (cpu: 0:00:00.3 real: 0:00:01.0)
+[10/11 20:38:56     45s] Set Shrink Factor to 1.00000
+[10/11 20:38:56     45s] Summary of Active RC-Corners : 
+[10/11 20:38:56     45s]  
+[10/11 20:38:56     45s]  Analysis View: tt_v1.8_25C_Nominal_25_func
+[10/11 20:38:56     45s]     RC-Corner Name        : Nominal_25C
+[10/11 20:38:56     45s]     RC-Corner Index       : 0
+[10/11 20:38:56     45s]     RC-Corner Temperature : 25 Celsius
+[10/11 20:38:56     45s]     RC-Corner Cap Table   : ''
+[10/11 20:38:56     45s]     RC-Corner PreRoute Res Factor         : 1
+[10/11 20:38:56     45s]     RC-Corner PreRoute Cap Factor         : 1
+[10/11 20:38:56     45s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[10/11 20:38:56     45s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[10/11 20:38:56     45s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[10/11 20:38:56     45s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[10/11 20:38:56     45s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[10/11 20:38:56     45s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+[10/11 20:38:56     45s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+[10/11 20:38:56     45s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[10/11 20:38:56     45s]     RC-Corner Technology file: '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/libs/mmmc/Nominal_25C/qrcTechFile'
+[10/11 20:38:56     45s] eee: escapedRCCornerName (Nominal_25C)
+[10/11 20:38:56     45s] eee: RC Grid memory allocated = 51480 (26 X 33 X 5 X 12b)
+[10/11 20:38:56     45s] eee: Grid density data restore started
+[10/11 20:38:56     45s] eee: Grid density data restore completed
+[10/11 20:38:56     45s] eee: pegSigSF=1.070000
+[10/11 20:38:56     45s] Restored Grid density data
+[10/11 20:38:56     45s] Initializing multi-corner resistance tables ...
+[10/11 20:38:56     45s] eee: Blockage data restore started... completed.
+[10/11 20:38:56     45s] eee: Grid unit RC data restore started
+[10/11 20:38:56     45s] eee:     Restore started for corner Nominal_25C
+[10/11 20:38:56     45s] eee:         Current session: Nominal_25C Tech: /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/libs/mmmc/Nominal_25C/qrcTechFile 25.000000 1.000000 1.000000 
+[10/11 20:38:56     45s] eee:         Saved   session: Nominal_25C Tech: /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/cts.enc_6/libs/mmmc/Nominal_25C/qrcTechFile 25.000000 1.000000 1.000000 
+[10/11 20:38:56     45s] eee:     Restore completed for corner Nominal_25C
+[10/11 20:38:56     45s] eee: Grid unit RC data restore completed
+[10/11 20:38:56     45s] eee: l=1 avDens=0.105204 usedTrk=5657.469615 availTrk=53776.211945 sigTrk=5657.469615
+[10/11 20:38:56     45s] eee: l=2 avDens=0.047869 usedTrk=1292.211834 availTrk=26994.733708 sigTrk=1292.211834
+[10/11 20:38:56     45s] eee: l=3 avDens=0.102698 usedTrk=1437.169552 availTrk=13994.101002 sigTrk=1437.169552
+[10/11 20:38:56     45s] eee: l=4 avDens=0.036687 usedTrk=1552.103404 availTrk=42306.178115 sigTrk=1552.103404
+[10/11 20:38:56     45s] eee: l=5 avDens=0.192635 usedTrk=1743.184717 availTrk=9049.180328 sigTrk=1832.404154
+[10/11 20:38:56     45s] {RT Nominal_25C 0 2 5  {4 0} 1}
+[10/11 20:38:56     45s] eee: LAM-FP: thresh=1 ; dimX=2230.000000 ; dimY=2830.000000 ; multX=1.000000 ; multY=1.000000 ; minP=460 ; fpMult=1.000000 ;
+[10/11 20:38:56     45s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.508399 uaWl=0.000000 uaWlH=0.232200 aWlH=0.000000 lMod=0 pMax=0.863300 pMod=80 pModAss=50 wcR=0.332500 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.000000 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[10/11 20:38:56     45s] eee: dbu = 1000, Design = [ll(0.000000, 0.000000) ur(1025.800000, 1301.800000)], Layers = [f(5) b(0)], Grid size = 41.400000 um, Grid Dim = (25 X 32)
+[10/11 20:38:56     45s] eee: Metal Layers Info:
+[10/11 20:38:56     45s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[10/11 20:38:56     45s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[10/11 20:38:56     45s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[10/11 20:38:56     45s] eee: |     met1 |   1 |   0.140 |   0.140 |   0.460 |  0.181 |   0.89 | H | 0 |  1 |
+[10/11 20:38:56     45s] eee: |     met2 |   2 |   0.140 |   0.140 |   0.460 |  0.182 |   0.89 | V | 0 |  1 |
+[10/11 20:38:56     45s] eee: |     met3 |   3 |   0.300 |   0.300 |   0.610 |  0.335 |   0.16 | H | 0 |  1 |
+[10/11 20:38:56     45s] eee: |     met4 |   4 |   0.300 |   0.300 |   0.615 |  0.311 |   0.16 | V | 0 |  1 |
+[10/11 20:38:56     45s] eee: |     met5 |   5 |   1.600 |   1.600 |   3.660 |  0.260 |   0.02 | H | 0 |  1 |
+[10/11 20:38:56     45s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[10/11 20:38:56     45s] eee: uC/uR for corner Nominal_25C, min-width/min-spacing, 30 perc over/under densities.
+[10/11 20:38:56     45s] eee: +-----------------------NDR Info-----------------------+
+[10/11 20:38:56     45s] eee: NDR Count = 0, Fake NDR = 0
+[10/11 20:38:56     45s] Restore PreRoute all RC Grid data successful.[10/11 20:38:56     45s] Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+[10/11 20:38:56     45s] Start generating vias ..
+### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 inst_orient=1 via=1069576481 routing_via=1 timing=1 sns=1 ppa_info=1
+[10/11 20:38:56     45s] #Skip building auto via since it is not turned on.
+[10/11 20:38:56     45s] Extracting standard cell pins and blockage ...... 
+[10/11 20:38:56     45s] Pin and blockage extraction finished
+[10/11 20:38:56     45s] Via generation completed.
+[10/11 20:38:56     45s] % Begin Load power constraints ... (date=10/11 20:38:56, mem=2564.4M)
+[10/11 20:38:56     45s] source /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postcts.enc_6/top_lvl_power_constraints.tcl
+[10/11 20:38:56     45s] 'set_default_switching_activity' finished successfully.
+[10/11 20:38:56     45s] % End Load power constraints ... (date=10/11 20:38:56, total cpu=0:00:00.1, real=0:00:00.0, peak res=2586.2M, current mem=2586.2M)
+[10/11 20:38:56     45s] % Begin load AAE data ... (date=10/11 20:38:56, mem=2604.9M)
+[10/11 20:38:56     46s] **WARN: (IMPESI-3505):	set_db delaycal_eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+[10/11 20:38:56     46s] AAE DB initialization (MEM=2619.964844 CPU=0:00:00.0 REAL=0:00:00.0) 
+[10/11 20:38:57     46s] % End load AAE data ... (date=10/11 20:38:56, total cpu=0:00:00.7, real=0:00:01.0, peak res=2620.0M, current mem=2620.0M)
+[10/11 20:38:57     46s] Restoring CCOpt config...
+[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[10/11 20:38:57     46s] Summary for sequential cells identification: 
+[10/11 20:38:57     46s]   Identified SBFF number: 16
+[10/11 20:38:57     46s]   Identified MBFF number: 0
+[10/11 20:38:57     46s]   Identified SB Latch number: 2
+[10/11 20:38:57     46s]   Identified MB Latch number: 0
+[10/11 20:38:57     46s]   Not identified SBFF number: 0
+[10/11 20:38:57     46s]   Not identified MBFF number: 0
+[10/11 20:38:57     46s]   Not identified SB Latch number: 0
+[10/11 20:38:57     46s]   Not identified MB Latch number: 0
+[10/11 20:38:57     46s]   Number of sequential cells which are not FFs: 1
+[10/11 20:38:57     46s]  Visiting view : tt_v1.8_25C_Nominal_25_func
+[10/11 20:38:57     46s]    : PowerDomain = none : Weighted F : unweighted  = 37.60 (1.000) with rcCorner = 0
+[10/11 20:38:57     46s]    : PowerDomain = none : Weighted F : unweighted  = 29.80 (1.000) with rcCorner = -1
+[10/11 20:38:57     46s]  Visiting view : tt_v1.8_25C_Nominal_25_func
+[10/11 20:38:57     46s]    : PowerDomain = none : Weighted F : unweighted  = 37.60 (1.000) with rcCorner = 0
+[10/11 20:38:57     46s]    : PowerDomain = none : Weighted F : unweighted  = 29.80 (1.000) with rcCorner = -1
+[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[10/11 20:38:57     46s]   Extracting original clock gating for core_clock...
+[10/11 20:38:57     46s]     clock_tree core_clock contains 90 sinks and 0 clock gates.
+[10/11 20:38:57     46s]   Extracting original clock gating for core_clock done.
+[10/11 20:38:57     46s]   The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+[10/11 20:38:57     46s]   The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+[10/11 20:38:57     46s] Restoring CCOpt config done.
+[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] TimeStamp Deleting Cell Server Begin ...
+[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] TimeStamp Deleting Cell Server End ...
+[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[10/11 20:38:57     46s] Summary for sequential cells identification: 
+[10/11 20:38:57     46s]   Identified SBFF number: 16
+[10/11 20:38:57     46s]   Identified MBFF number: 0
+[10/11 20:38:57     46s]   Identified SB Latch number: 2
+[10/11 20:38:57     46s]   Identified MB Latch number: 0
+[10/11 20:38:57     46s]   Not identified SBFF number: 0
+[10/11 20:38:57     46s]   Not identified MBFF number: 0
+[10/11 20:38:57     46s]   Not identified SB Latch number: 0
+[10/11 20:38:57     46s]   Not identified MB Latch number: 0
+[10/11 20:38:57     46s]   Number of sequential cells which are not FFs: 1
+[10/11 20:38:57     46s] Total number of combinational cells: 87
+[10/11 20:38:57     46s] Total number of sequential cells: 19
+[10/11 20:38:57     46s] Total number of tristate cells: 3
+[10/11 20:38:57     46s] Total number of level shifter cells: 0
+[10/11 20:38:57     46s] Total number of power gating cells: 0
+[10/11 20:38:57     46s] Total number of isolation cells: 0
+[10/11 20:38:57     46s] Total number of power switch cells: 0
+[10/11 20:38:57     46s] Total number of pulse generator cells: 0
+[10/11 20:38:57     46s] Total number of always on buffers: 0
+[10/11 20:38:57     46s] Total number of retention cells: 0
+[10/11 20:38:57     46s] Total number of physical cells: 0
+[10/11 20:38:57     46s] List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+[10/11 20:38:57     46s] Total number of usable buffers: 7
+[10/11 20:38:57     46s] List of unusable buffers:
+[10/11 20:38:57     46s] Total number of unusable buffers: 0
+[10/11 20:38:57     46s] List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+[10/11 20:38:57     46s] Total number of usable inverters: 9
+[10/11 20:38:57     46s] List of unusable inverters:
+[10/11 20:38:57     46s] Total number of unusable inverters: 0
+[10/11 20:38:57     46s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+[10/11 20:38:57     46s] Total number of identified usable delay cells: 4
+[10/11 20:38:57     46s] List of identified unusable delay cells:[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+
+[10/11 20:38:57     46s] Total number of identified unusable delay cells: 0
+[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] TimeStamp Deleting Cell Server Begin ...
+[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] TimeStamp Deleting Cell Server End ...
+[10/11 20:38:57     46s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+[10/11 20:38:57     46s] timing_aocv_enable_gba_combine_launch_capture
+[10/11 20:38:57     46s] timing_enable_backward_compatible_latch_thru_mt_mode
+[10/11 20:38:57     46s] timing_enable_separate_device_slew_effect_sensitivities
+[10/11 20:38:57     46s] #% End load design ... (date=10/11 20:38:57, total cpu=0:00:08.1, real=0:00:13.0, peak res=2635.4M, current mem=2624.2M)
+[10/11 20:38:57     46s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] *** Summary of all messages that are not suppressed in this session:
+[10/11 20:38:57     46s] Severity  ID               Count  Summary                                  
+[10/11 20:38:57     46s] WARNING   IMPLF-200           60  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[10/11 20:38:57     46s] WARNING   IMPLF-201           64  Pin '%s' in macro '%s' has no ANTENNADIF...
+[10/11 20:38:57     46s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[10/11 20:38:57     46s] WARNING   IMPDBTCL-321        15  The attribute '%s' still works but will ...
+[10/11 20:38:57     46s] WARNING   IMPDB-6501           2  "set_db design_process_node" will be obs...
+[10/11 20:38:57     46s] WARNING   IMPESI-3505          1  set_db delaycal_eng_%s (default=%s) will...
+[10/11 20:38:57     46s] ERROR     IMPOAX-124           1  OpenAccess (OA) shared library installat...
+[10/11 20:38:57     46s] ERROR     IMPOAX-332           1  Failed to initialize OpenAccess (OA) dat...
+[10/11 20:38:57     46s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[10/11 20:38:57     46s] *** Message Summary: 147 warning(s), 2 error(s)
+[10/11 20:38:57     46s] 
+[10/11 20:38:57     46s] UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:38:57     46s] UM:*                                                                   read_db
+[10/11 20:38:57     46s] Sourcing flow scripts...
+[10/11 20:38:58     47s] Sourcing flow scripts done.
+[10/11 20:38:58     47s] reading previous metrics...
+[10/11 20:39:00     49s] Begin steps for plugin point Cadence.plugin.flowkit.read_db.post
+[10/11 20:39:00     49s] #@ Begin verbose flow_step activate_views
+[10/11 20:39:00     49s] @flow 2: apply {{} {
+[10/11 20:39:00     49s]     set db [get_db flow_starting_db]
+[10/11 20:39:00     49s]     set flow [lindex [get_db flow_hier_path] end]
+[10/11 20:39:00     49s]     set setup_views [get_feature -obj $flow setup_views]
+[10/11 20:39:00     49s]     set hold_views [get_feature -obj $flow hold_views]
+[10/11 20:39:00     49s]     set leakage_view [get_feature -obj $flow leakage_view]
+[10/11 20:39:00     49s]     set dynamic_view [get_feature -obj $flow dynamic_view]
+[10/11 20:39:00     49s]   
+[10/11 20:39:00     49s]     if {($setup_views ne "") || ($hold_views ne "") || ($leakage_view ne "") || ($dynamic_view ne "")} {
+[10/11 20:39:00     49s]       #- use read_db args for DB types and set_analysis_views for TCL
+[10/11 20:39:00     49s]       if {([llength [get_db analysis_views]]) > 0 &&  ([lindex $db 0] eq {tcl} || [lindex $db 0] in {enc cdb} && [file isfile [lindex $db 1]])} {
+[10/11 20:39:00     49s]         set cmd "set_analysis_view"
+[10/11 20:39:00     49s]         if {$setup_views ne ""} {
+[10/11 20:39:00     49s]           append cmd " -setup [list $setup_views]"
+[10/11 20:39:00     49s]         } else {
+[10/11 20:39:00     49s]           append cmd " -setup [list [get_db [get_db analysis_views -if .is_setup] .name]]"
+[10/11 20:39:00     49s]         }
+[10/11 20:39:00     49s]         if {$hold_views ne ""} {
+[10/11 20:39:00     49s]           append cmd " -hold [list $hold_views]"
+[10/11 20:39:00     49s]         } else {
+[10/11 20:39:00     49s]           append cmd " -hold [list [get_db [get_db analysis_views -if .is_hold] .name]]"
+[10/11 20:39:00     49s]         }
+[10/11 20:39:00     49s]         if {$leakage_view ne ""} {
+[10/11 20:39:00     49s]           append cmd " -leakage [list $leakage_view]"
+[10/11 20:39:00     49s]         } else {
+[10/11 20:39:00     49s]           if {[llength [get_db analysis_views -if .is_leakage]] > 0} {
+[10/11 20:39:00     49s]             append cmd " -leakage [list [get_db [get_db analysis_views -if .is_leakage] .name]]"
+[10/11 20:39:00     49s]           }
+[10/11 20:39:00     49s]         }
+[10/11 20:39:00     49s]         if {$dynamic_view ne ""} {
+[10/11 20:39:00     49s]           append cmd " -dynamic [list $dynamic_view]"
+[10/11 20:39:00     49s]         } else {
+[10/11 20:39:00     49s]           if {[llength [get_db analysis_views -if .is_dynamic]] > 0} {
+[10/11 20:39:00     49s]             append cmd " -dynamic [list [get_db [get_db analysis_views -if .is_dynamic] .name]]"
+[10/11 20:39:00     49s]           }
+[10/11 20:39:00     49s]         }
+[10/11 20:39:00     49s]         eval $cmd
+[10/11 20:39:00     49s]       } elseif {[llength [get_db analysis_views]] == 0} {
+[10/11 20:39:00     49s]         set cmd "set_flowkit_read_db_args"
+[10/11 20:39:00     49s]         if {$setup_views ne ""} {
+[10/11 20:39:00     49s]           append cmd " -setup_views [list $setup_views]"
+[10/11 20:39:00     49s]         }
+[10/11 20:39:00     49s]         if {$hold_views ne ""} {
+[10/11 20:39:00     49s]           append cmd " -hold_views [list $hold_views]"
+[10/11 20:39:00     49s]         }
+[10/11 20:39:00     49s]         if {$leakage_view ne ""} {
+[10/11 20:39:00     49s]           append cmd " -leakage_view [list $leakage_view]"
+[10/11 20:39:00     49s]         }
+[10/11 20:39:00     49s]         if {$dynamic_view ne ""} {
+[10/11 20:39:00     49s]           append cmd " -dynamic_view [list $dynamic_view]"
+[10/11 20:39:00     49s]         }
+[10/11 20:39:00     49s]         eval $cmd
+[10/11 20:39:00     49s]       } else {
+[10/11 20:39:00     49s]       }
+[10/11 20:39:00     49s]     }
+[10/11 20:39:00     49s]   }}
+[10/11 20:39:00     49s] #@ End verbose flow_step activate_views
+[10/11 20:39:00     49s] #@ Begin verbose flow_step init_mcpu
+[10/11 20:39:00     49s] @flow 2: apply {{} {
+[10/11 20:39:00     49s]     # Multi host/cpu attributes
+[10/11 20:39:00     49s]     #-----------------------------------------------------------------------------
+[10/11 20:39:00     49s]     # The FLOWTOOL_NUM_CPUS is an environment variable which should be exported by
+[10/11 20:39:00     49s]     # the specified dist script.  This connects the number of CPUs being reserved
+[10/11 20:39:00     49s]     # for batch jobs with the current flow scripts.  The LSB_MAX_NUM_PROCESSORS is
+[10/11 20:39:00     49s]     # a typical environment variable exported by distribution platforms and is
+[10/11 20:39:00     49s]     # useful for ensuring all interactive jobs are using the reserved amount of CPUs.
+[10/11 20:39:00     49s]     if {[info exists ::env(FLOWTOOL_NUM_CPUS)]} {
+[10/11 20:39:00     49s]       set max_cpus $::env(FLOWTOOL_NUM_CPUS)
+[10/11 20:39:00     49s]     } elseif {[info exists ::env(LSB_MAX_NUM_PROCESSORS)]} {
+[10/11 20:39:00     49s]       set max_cpus $::env(LSB_MAX_NUM_PROCESSORS)
+[10/11 20:39:00     49s]     } else {
+[10/11 20:39:00     49s]       set max_cpus 1
+[10/11 20:39:00     49s]     }
+[10/11 20:39:00     49s]     switch -glob [get_db program_short_name] {
+[10/11 20:39:00     49s]       default       {}
+[10/11 20:39:00     49s]       joules*       -
+[10/11 20:39:00     49s]       genus*        -
+[10/11 20:39:00     49s]       innovus*      -
+[10/11 20:39:00     49s]       tempus*       -
+[10/11 20:39:00     49s]       voltus*       { set_multi_cpu_usage -verbose -local_cpu $max_cpus }
+[10/11 20:39:00     49s]     }
+[10/11 20:39:00     49s] if {[get_feature opt_signoff]} {
+[10/11 20:39:00     49s]       if {[is_flow -inside flow:opt_signoff]} {
+[10/11 20:39:00     49s]         set_multi_cpu_usage -verbose -remote_host 1
+[10/11 20:39:00     49s]         set_multi_cpu_usage -verbose -cpu_per_remote_host 16
+[10/11 20:39:00     49s]         set_distributed_hosts -local
+[10/11 20:39:00     49s]       }
+[10/11 20:39:00     49s] }
+[10/11 20:39:00     49s]   }}
+[10/11 20:39:00     49s] set_multi_cpu_usage -local_cpu 1
+[10/11 20:39:00     49s] #@ End verbose flow_step init_mcpu
+[10/11 20:39:00     49s] End steps for plugin point Cadence.plugin.flowkit.read_db.post
+[10/11 20:39:01     50s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:39:01     50s] UM:*                                                                   init_flow
+[10/11 20:39:01     50s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:39:01     50s] UM:*                                                                   report_postcts
+[10/11 20:39:03     51s] #@ Begin verbose flow_step report_start
+[10/11 20:39:03     51s] #@ End verbose flow_step report_start
+[10/11 20:39:04     53s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:39:04     53s] UM:          54.02             61                                      report_start
+[10/11 20:39:12     60s] #@ Begin verbose flow_step init_innovus.init_innovus_yaml
+[10/11 20:39:12     60s] @flow 2: if {[get_feature report_lec]} {...}
+[10/11 20:39:12     60s] @flow 8: # Design attributes  [get_db -category design]
+[10/11 20:39:12     60s] @flow 9: #-------------------------------------------------------------------------------
+[10/11 20:39:12     60s] @@flow 10: set_db design_process_node 130
+[10/11 20:39:12     60s] **WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+[10/11 20:39:12     60s] ##  Process: 130           (User Set)               
+[10/11 20:39:12     60s] ##     Node: (not set)                           
+[10/11 20:39:12     60s] 
+[10/11 20:39:12     60s] ##  Check design process and node:  
+[10/11 20:39:12     60s] ##  Design tech node is not set.
+[10/11 20:39:12     60s] 
+[10/11 20:39:12     60s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[10/11 20:39:12     60s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[10/11 20:39:12     60s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[10/11 20:39:12     60s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[10/11 20:39:12     60s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[10/11 20:39:12     60s] @@flow 11: set_db design_top_routing_layer met5
+[10/11 20:39:12     60s] @@flow 12: set_db design_bottom_routing_layer met1
+[10/11 20:39:12     60s] @@flow 13: set_db design_flow_effort standard
+[10/11 20:39:12     60s] @@flow 14: set_db design_power_effort none
+[10/11 20:39:12     60s] @flow 16: # Timing attributes  [get_db -category timing && delaycalc]
+[10/11 20:39:12     61s] @flow 17: #-------------------------------------------------------------------------------
+[10/11 20:39:12     61s] @@flow 18: set_db timing_analysis_cppr           both
+[10/11 20:39:12     61s] @@flow 19: set_db timing_analysis_type           ocv
+[10/11 20:39:12     61s] @@flow 20: set_db timing_analysis_aocv 0
+[10/11 20:39:12     61s] @@flow 21: set_db timing_analysis_socv 0
+[10/11 20:39:12     61s] @flow 22: if {[get_feature report_pba]} {...}
+[10/11 20:39:12     61s] @flow 26: # Extraction attributes  [get_db -category extract_rc]
+[10/11 20:39:12     61s] @flow 27: #-------------------------------------------------------------------------------
+[10/11 20:39:12     61s] @flow 28: if {[is_flow -after route.block_finish]} {...}
+[10/11 20:39:12     61s] @flow 33: # Tieoff attributes  [get_db -category add_tieoffs]
+[10/11 20:39:12     61s] @flow 34: #-------------------------------------------------------------------------------
+[10/11 20:39:12     61s] @@flow 35: set_db add_tieoffs_cells {TIEHI TIELO}
+[10/11 20:39:12     61s] @flow 37: # Optimization attributes  [get_db -category opt]
+[10/11 20:39:12     61s] @flow 38: #-------------------------------------------------------------------------------
+[10/11 20:39:12     61s] @@flow 39: set_db opt_new_inst_prefix            "[get_db flow_report_name]_"
+[10/11 20:39:12     61s] @@flow 40: set_db opt_leakage_to_dynamic_ratio 0.5
+[10/11 20:39:12     61s] @flow 42: # Clock attributes  [get_db -category cts]
+[10/11 20:39:12     61s] @flow 43: #-------------------------------------------------------------------------------
+[10/11 20:39:12     61s] @@flow 44: set_db cts_target_skew auto
+[10/11 20:39:12     61s] @@flow 45: set_db cts_target_max_transition_time_top 100
+[10/11 20:39:12     61s] @@flow 46: set_db cts_target_max_transition_time_trunk 100
+[10/11 20:39:12     61s] @@flow 47: set_db cts_target_max_transition_time_leaf 100
+[10/11 20:39:12     61s] @@flow 49: set_db cts_buffer_cells {CLKBUFX2 CLKBUFX4 CLKBUFX8}
+[10/11 20:39:12     61s] @@flow 50: set_db cts_inverter_cells {CLKINVX1 CLKINVX2 CLKINVX4 CLKINVX8}
+[10/11 20:39:12     61s] @@flow 51: set_db cts_clock_gating_cells ICGX1
+[10/11 20:39:12     61s] @@flow 52: set_db cts_logic_cells {CLKAND2X2 CLKXOR2X1 CLKMX2X2 CLKINVX1 CLKINVX2 CLKINVX4 CLKINVX8}
+[10/11 20:39:12     61s] @flow 54: # Filler attributes  [get_db -category add_fillers]
+[10/11 20:39:12     61s] @flow 55: #-------------------------------------------------------------------------------
+[10/11 20:39:12     61s] @@flow 56: set_db add_fillers_cells {FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64}
+[10/11 20:39:12     61s] @flow 58: # Routing attributes  [get_db -category route]
+[10/11 20:39:12     61s] @flow 59: #-------------------------------------------------------------------------------
+[10/11 20:39:12     61s] #@ End verbose flow_step init_innovus.init_innovus_yaml
+[10/11 20:39:14     63s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:39:14     63s] UM:           9.75             10                                      init_innovus_yaml
+[10/11 20:39:15     63s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:39:15     63s] UM:*                                                                   init_innovus
+[10/11 20:39:22     70s] #@ Begin verbose flow_step init_innovus.init_innovus_user
+[10/11 20:39:22     70s] @flow 2: # Timing attributes  [get_db -category timing && delaycalc]
+[10/11 20:39:22     70s] @flow 3: #-----------------------------------------------------------------------------
+[10/11 20:39:22     70s] @flow 5: # Extraction attributes  [get_db -category extract_rc]
+[10/11 20:39:22     70s] @flow 6: #-----------------------------------------------------------------------------
+[10/11 20:39:22     70s] @flow 8: # Floorplan attributes  [get_db -category floorplan]
+[10/11 20:39:22     70s] @flow 9: #-----------------------------------------------------------------------------
+[10/11 20:39:22     70s] @@flow 10: set_db finish_floorplan_active_objs   [list macro soft_blockage core]
+[10/11 20:39:22     70s] @flow 12: # Placement attributes  [get_db -category place]
+[10/11 20:39:22     70s] @flow 13: #-----------------------------------------------------------------------------
+[10/11 20:39:22     70s] @flow 15: # Optimization attributes  [get_db -category opt]
+[10/11 20:39:22     70s] @flow 16: #-----------------------------------------------------------------------------
+[10/11 20:39:22     71s] @flow 18: # Clock attributes  [get_db -category cts]
+[10/11 20:39:22     71s] @flow 19: #-----------------------------------------------------------------------------
+[10/11 20:39:22     71s] @flow 21: # Routing attributes  [get_db -category route]
+[10/11 20:39:22     71s] @flow 22: #-----------------------------------------------------------------------------
+[10/11 20:39:22     71s] #@ End verbose flow_step init_innovus.init_innovus_user
+[10/11 20:39:24     72s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:39:24     72s] UM:           8.63              8                                      init_innovus_user
+[10/11 20:39:32     80s] #@ Begin verbose flow_step report_check_design
+[10/11 20:39:32     80s] @flow 2: apply {{} {
+[10/11 20:39:32     80s]     set check_list [list timing place opt]
+[10/11 20:39:32     80s]     if {[join [dict values [get_db init_power_intent_files]]] ne {}} {
+[10/11 20:39:32     80s]       lappend check_list power_intent
+[10/11 20:39:32     80s]     }
+[10/11 20:39:32     80s]     if {[is_flow -inside flow:report_postroute]} {
+[10/11 20:39:32     80s]       check_design -out_file [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]check.design.tcl] -type [lappend check_list cts route]
+[10/11 20:39:32     80s]     } elseif {[is_flow -inside flow:report_postcts]} {
+[10/11 20:39:32     80s]       check_design -out_file [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]check.design.tcl] -type [lappend check_list cts]
+[10/11 20:39:32     80s]     } else {
+[10/11 20:39:32     80s]       check_design -out_file [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]check.design.tcl] -type $check_list
+[10/11 20:39:32     80s]     }
+[10/11 20:39:32     80s]   }}
+[10/11 20:39:32     80s] Begin: Design checking
+[10/11 20:39:32     80s]         Checking 'timing' category...
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_buffer_control_reg has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_next_reg[0] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_next_reg[1] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_next_reg[2] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[0] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[1] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[2] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[3] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[4] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[5] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[6] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[7] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[8] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[9] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[10] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[11] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[12] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[13] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[14] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (CHKTIM-4):	 Clock pin G of instance u_ctrl_op_a_reg[15] has no clock constraint for view name tt_v1.8_25C_Nominal_25_func.
+[10/11 20:39:32     80s] **WARN: (EMS-27):	Message (CHKTIM-4) has exceeded the current message display limit of 20.
+[10/11 20:39:32     80s] To increase the message display limit, refer to the product command reference manual.
+[10/11 20:39:32     80s]         Messages issued during checks:
+[10/11 20:39:32     80s] -----------------------------------------------------------------------------------------------------------------------
+[10/11 20:39:32     80s] | ID                | Severity  | Count       | Description                                                           |
+[10/11 20:39:32     80s] -----------------------------------------------------------------------------------------------------------------------
+[10/11 20:39:32     80s] | CHKTIM-4          | warning   | 152         | Clock pin %s of instance %s has no clock constraint for view name %s. |
+[10/11 20:39:32     80s] -----------------------------------------------------------------------------------------------------------------------
+[10/11 20:39:32     80s] 		(Real time: 0:00:00.0, Memory: 2858.3M)
+[10/11 20:39:32     80s] 
+[10/11 20:39:32     80s]         Checking 'place' category...
+[10/11 20:39:33     81s] Ending "check_follow_pin_not_overlap_with_hard_macro" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2881.4M, current mem=2840.0M)
+[10/11 20:39:33     81s] Ending "check_macro_pin_on_track" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2840.0M, current mem=2840.0M)
+[10/11 20:39:33     81s] Checking constraints (fence).....
+[10/11 20:39:33     81s] **ERROR: (IMPFP-10000):	Macro-Macro overlap between Macro sram_A and Macro sram_B.
+[10/11 20:39:33     81s] **ERROR: (IMPFP-10030):	Fixed macro sram_A is overlapping with other macros.
+[10/11 20:39:33     81s] Ending "check_macro_status and check_fence_status" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2840.0M, current mem=2840.0M)
+[10/11 20:39:33     81s] Ending "check_io_pad_status" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2840.0M, current mem=2840.0M)
+[10/11 20:39:33     81s] Ending "check_constraint_blockage_status" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2840.0M, current mem=2840.0M)
+[10/11 20:39:33     81s] **WARN: (IMPFP-10013):	Halo should be created around block sram_A and snapping rules are not checked since it's height is not multiple of default tech site's height.
+[10/11 20:39:33     81s] **ERROR: (IMPFP-10119):	sram_A has been chosen to fit to InstanceGrid but it's height NOT fit to grid.
+[10/11 20:39:33     81s] **WARN: (IMPFP-10013):	Halo should be created around block sram_B and snapping rules are not checked since it's height is not multiple of default tech site's height.
+[10/11 20:39:33     81s] **ERROR: (IMPFP-10119):	sram_B has been chosen to fit to InstanceGrid but it's height NOT fit to grid.
+[10/11 20:39:33     81s] Ending "check_component_status" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2840.0M, current mem=2840.0M)
+[10/11 20:39:33     81s] Checking Row is on grid......
+[10/11 20:39:33     81s] Ending "check_row_on_grid" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2840.0M, current mem=2840.0M)
+[10/11 20:39:33     81s] **ERROR: (CHKPLC-11):	Macro cell <sky130_sram_2kbyte_1rw1r_32x512_8> should have a fully covered obstruction.
+[10/11 20:39:33     81s] **WARN: (IMPSP-362):	Site 'CoreSite' has one std.Cell height, so ignoring its X-symmetry.
+[10/11 20:39:33     81s] Type 'man IMPSP-362' for more detail.
+[10/11 20:39:33     81s] Ending "check_fixed_inst_alignment" (total cpu=0:00:00.1, real=0:00:01.0, peak res=2853.2M, current mem=2853.2M)
+[10/11 20:39:33     81s] Average module density = 0.020.
+[10/11 20:39:33     81s] Density for the design = 0.020.
+[10/11 20:39:33     81s]        = stdcell_area 9417 sites (17934 um^2) / alloc_area 476942 sites (908288 um^2).
+[10/11 20:39:33     81s] Pin Density = 0.005551.
+[10/11 20:39:33     81s]             = total # of pins 3497 / total area 630000.
+[10/11 20:39:33     81s] Ending "check_module_density" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2853.9M, current mem=2853.9M)
+[10/11 20:39:33     81s]         Messages issued during checks:
+[10/11 20:39:33     81s] --------------------------------------------------------------------------------------------------------------
+[10/11 20:39:33     81s] | ID                | Severity  | Count       | Description                                                  |
+[10/11 20:39:33     81s] --------------------------------------------------------------------------------------------------------------
+[10/11 20:39:33     81s] | CHKPLC-11         | error     | 1           | Macro cell <%s> should have a fully covered obstruction.     |
+[10/11 20:39:33     81s] | IMPFP-10000       | error     | 1           | Macro-Macro overlap between %s and %s.                       |
+[10/11 20:39:33     81s] | IMPFP-10030       | error     | 1           | Fixed macro %s is overlapping with other macros.             |
+[10/11 20:39:33     81s] | IMPFP-10119       | error     | 2           | %s has been chosen to fit to %s but it's %s NOT fit to grid. |
+[10/11 20:39:33     81s] --------------------------------------------------------------------------------------------------------------
+[10/11 20:39:33     81s] 		(Real time: 0:00:01.0, Memory: 2854.6M)
+[10/11 20:39:33     81s] 
+[10/11 20:39:33     81s]         Checking 'opt' category...
+[10/11 20:39:35     83s] *** CheckDesignCatOpt #1 [begin] (check_design_opt #1) : totSession cpu/real = 0:01:22.3/0:01:27.4 (0.9), mem = 2855.0M
+[10/11 20:39:35     83s] Extraction called for design 'top_lvl' of instances=1021 and nets=1475 using extraction engine 'pre_route' .
+[10/11 20:39:35     83s] pre_route RC Extraction called for design top_lvl.
+[10/11 20:39:35     83s] RC Extraction called in multi-corner(1) mode.
+[10/11 20:39:35     83s] RCMode: PreRoute
+[10/11 20:39:35     83s]       RC Corner Indexes            0   
+[10/11 20:39:35     83s] Capacitance Scaling Factor   : 1.00000 
+[10/11 20:39:35     83s] Resistance Scaling Factor    : 1.00000 
+[10/11 20:39:35     83s] Clock Cap. Scaling Factor    : 1.00000 
+[10/11 20:39:35     83s] Clock Res. Scaling Factor    : 1.00000 
+[10/11 20:39:35     83s] Shrink Factor                : 1.00000
+[10/11 20:39:35     83s] PreRoute extraction is honoring NDR/Shielding/ExtraSpace for clock nets.
+[10/11 20:39:35     83s] Using Quantus QRC technology file ...
+[10/11 20:39:35     83s] Grid density data update skipped
+[10/11 20:39:35     83s] Initializing multi-corner resistance tables ...
+[10/11 20:39:35     83s] PreRoute RC Extraction DONE (CPU Time: 0:00:00.1  Real Time: 0:00:00.0  MEM: 2855.324M)
+[10/11 20:39:35     83s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[10/11 20:39:35     83s] #################################################################################
+[10/11 20:39:35     83s] # Design Stage: PreRoute
+[10/11 20:39:35     83s] # Design Name: top_lvl
+[10/11 20:39:35     83s] # Design Mode: 130nm
+[10/11 20:39:35     83s] # Analysis Mode: MMMC OCV 
+[10/11 20:39:35     83s] # Parasitics Mode: No SPEF/RCDB 
+[10/11 20:39:35     83s] # Signoff Settings: SI Off 
+[10/11 20:39:35     83s] #################################################################################
+[10/11 20:39:35     83s] Start delay calculation (fullDC) (1 T). (MEM=2866.79)
+[10/11 20:39:35     83s] Total number of fetched objects 1455
+[10/11 20:39:35     83s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+[10/11 20:39:35     83s] End delay calculation. (MEM=2908.47 CPU=0:00:00.3 REAL=0:00:00.0)
+[10/11 20:39:35     83s] End delay calculation (fullDC). (MEM=2900.5 CPU=0:00:00.6 REAL=0:00:01.0)
+[10/11 20:39:35     83s] 
+[10/11 20:39:35     83s] Footprint cell information for calculating maxBufDist
+[10/11 20:39:35     83s] *info: There are 7 candidate Buffer cells
+[10/11 20:39:35     83s] *info: There are 9 candidate Inverter cells
+[10/11 20:39:35     83s] 
+[10/11 20:39:35     83s] 	CornerforLayerOpt timing analysis view tt_v1.8_25C_Nominal_25_func has been selected for calibration 
+[10/11 20:39:35     83s] 	CornerforLayerOpt timing analysis view tt_v1.8_25C_Nominal_25_func has been selected for calibration 
+[10/11 20:39:35     83s] **WARN: (IMPOPT-2908):	Maximum transition 0.040 is too small compared to maximum transition threshold 0.599, this would result in excessive buffering.
+[10/11 20:39:35     83s] GigaOpt running with 1 threads.
+[10/11 20:39:35     83s] *** CheckDesignCatOpt #1 [finish] (check_design_opt #1) : cpu/real = 0:00:01.9/0:00:02.2 (0.9), totSession cpu/real = 0:01:24.2/0:01:29.6 (0.9), mem = 2980.7M
+[10/11 20:39:35     83s] 
+[10/11 20:39:35     83s] =============================================================================================
+[10/11 20:39:35     83s]  Step TAT Report : CheckDesignCatOpt #1 / check_design_opt #1                   25.11-s102_1
+[10/11 20:39:35     83s] =============================================================================================
+[10/11 20:39:35     83s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[10/11 20:39:35     83s] ---------------------------------------------------------------------------------------------
+[10/11 20:39:35     83s] [ CellServerInit         ]      1   0:00:00.0  (   0.2 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ LibAnalyzerInit        ]      1   0:00:00.1  (   6.4 % )     0:00:00.1 /  0:00:00.1    1.0
+[10/11 20:39:35     83s] [ ChannelGraphInit       ]      1   0:00:00.3  (  14.2 % )     0:00:00.3 /  0:00:00.3    1.0
+[10/11 20:39:35     83s] [ CheckInitTiming        ]      1   0:00:00.3  (  13.0 % )     0:00:01.2 /  0:00:01.1    1.0
+[10/11 20:39:35     83s] [ CheckDesignStatus      ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ CheckPhysical          ]      1   0:00:00.0  (   0.3 % )     0:00:00.1 /  0:00:00.1    1.0
+[10/11 20:39:35     83s] [ CheckOptConstraints    ]      1   0:00:00.2  (   8.2 % )     0:00:00.5 /  0:00:00.5    1.0
+[10/11 20:39:35     83s] [ CheckTimingSetup       ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ CheckOptIgnoredInst    ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ CheckOptIgnoredNets    ]      1   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ CheckOptFlowSetup      ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ CheckPowerOptSetup     ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ CheckRouteAwareOpt     ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ CheckStackViaInRule    ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ CheckRCNets            ]      1   0:00:00.3  (  14.1 % )     0:00:00.3 /  0:00:00.1    0.2
+[10/11 20:39:35     83s] [ CheckEEQCells          ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] [ DetailPlaceInit        ]      1   0:00:00.1  (   2.8 % )     0:00:00.1 /  0:00:00.1    1.0
+[10/11 20:39:35     83s] [ ExtractRC              ]      1   0:00:00.1  (   3.1 % )     0:00:00.1 /  0:00:00.1    1.0
+[10/11 20:39:35     83s] [ FullDelayCalc          ]      1   0:00:00.7  (  32.6 % )     0:00:00.7 /  0:00:00.6    0.9
+[10/11 20:39:35     83s] [ TimingUpdate           ]      2   0:00:00.1  (   4.6 % )     0:00:00.1 /  0:00:00.2    1.6
+[10/11 20:39:35     83s] [ MISC                   ]          0:00:00.0  (   0.3 % )     0:00:00.0 /  0:00:00.0    0.0
+[10/11 20:39:35     83s] ---------------------------------------------------------------------------------------------
+[10/11 20:39:35     83s]  CheckDesignCatOpt #1 TOTAL         0:00:02.2  ( 100.0 % )     0:00:02.2 /  0:00:01.9    0.9
+[10/11 20:39:35     83s] ---------------------------------------------------------------------------------------------
+[10/11 20:39:35     83s]         Messages issued during checks:
+[10/11 20:39:35     83s] -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:39:35     83s] | ID                | Severity  | Count       | Description                                                                                                                   |
+[10/11 20:39:35     83s] -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:39:35     83s] | IMPOPT-2908       | warning   | 1           | Maximum transition %.3f is too small compared to maximum transition threshold %.3f, this would result in excessive buffering. |
+[10/11 20:39:35     83s] -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:39:35     83s] 		(Real time: 0:00:02.0, Memory: 2980.7M)
+[10/11 20:39:35     83s] 
+[10/11 20:39:35     83s]         Checking 'cts' category...
+[10/11 20:39:36     84s] Initializing placement interface...
+[10/11 20:39:36     84s]   Use check_library -place or consult logv if problems occur.
+[10/11 20:39:36     84s]   Leaving CCOpt scope - Initializing placement interface...
+[10/11 20:39:36     84s]   Leaving CCOpt scope - Initializing placement interface done. (took cpu=0:00:00.1 real=0:00:00.1)
+[10/11 20:39:36     84s] Initializing placement interface done.
+[10/11 20:39:36     84s] Leaving CCOpt scope - Cleaning up placement interface...
+[10/11 20:39:36     84s] Leaving CCOpt scope - Cleaning up placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+[10/11 20:39:36     84s] **WARN: (CHKCTS-10):	Route type(s) default_route_type_nonleaf used for trunk or top clock nets do not have a non-default rule (NDR) set.
+[10/11 20:39:36     84s] Type 'man CHKCTS-10' for more detail.
+[10/11 20:39:36     84s] **WARN: (CHKCTS-16):	Preferred routing layers for route_type default_route_type_nonleaf do not have similar RC characteristics. Mismatch found on layers: met3(H) R=0.157Ohm/um C=0.297fF/um RC=0.047fs/um^2 and met4(V) R=0.157Ohm/um C=0.264fF/um RC=0.041fs/um^2.
+[10/11 20:39:36     84s] Type 'man CHKCTS-16' for more detail.
+[10/11 20:39:36     84s] **WARN: (CHKCTS-16):	Preferred routing layers for route_type default_route_type_leaf do not have similar RC characteristics. Mismatch found on layers: met3(H) R=0.157Ohm/um C=0.297fF/um RC=0.047fs/um^2 and met4(V) R=0.157Ohm/um C=0.264fF/um RC=0.041fs/um^2.
+[10/11 20:39:36     84s] Type 'man CHKCTS-16' for more detail.
+[10/11 20:39:36     84s] [PSP]    Load db... (mem=2.8M)
+[10/11 20:39:36     84s] [PSP]    Read data from FE... (mem=2.8M)
+[10/11 20:39:36     84s] [PSP]    Done Read data from FE (cpu=0.002s, mem=2.8M)
+[10/11 20:39:36     84s] 
+[10/11 20:39:36     84s] [PSP]    Done Load db (cpu=0.002s, mem=2.8M)
+[10/11 20:39:36     84s] 
+[10/11 20:39:36     84s] [PSP]    Constructing placeable region... (mem=2.8M)
+[10/11 20:39:36     84s] [PSP]    Compute region effective width... (mem=2.8M)
+[10/11 20:39:36     84s] [PSP]    Done Compute region effective width (cpu=0.000s, mem=2.8M)
+[10/11 20:39:36     84s] 
+[10/11 20:39:36     84s] [PSP]    Done Constructing placeable region (cpu=0.001s, mem=2.8M)
+[10/11 20:39:36     84s] 
+[10/11 20:39:36     84s] **ERROR: (CHKCTS-24):	Insufficient number of clock gating cells for clock_tree core_clock and power_domain auto-default. Have cells: {}.
+[10/11 20:39:36     84s] Type 'man CHKCTS-24' for more detail.
+[10/11 20:39:36     84s] **WARN: (CHKCTS-60):	CTS maximum transition target 100.000ns is too high (maximum 0.599ns) for delay_corner tt_v1.8_25C_Nominal_25 and delay_type late for clock_tree core_clock and net_type leaf.
+[10/11 20:39:36     84s] Type 'man CHKCTS-60' for more detail.
+[10/11 20:39:36     84s] **WARN: (CHKCTS-60):	CTS maximum transition target 100.000ns is too high (maximum 0.599ns) for delay_corner tt_v1.8_25C_Nominal_25 and delay_type late for clock_tree core_clock and net_type trunk.
+[10/11 20:39:36     84s] Type 'man CHKCTS-60' for more detail.
+[10/11 20:39:36     84s] **WARN: (CHKCTS-5):	CTS skew target must be set to a numeric value for the primary corner tt_v1.8_25C_Nominal_25 for skew_group core_clock/func.
+[10/11 20:39:36     84s] Type 'man CHKCTS-5' for more detail.
+[10/11 20:39:36     84s] **WARN: (CHKCTS-4):	An auto generated scaled skew target of 0.183ns will be used for delay_corner tt_v1.8_25C_Nominal_25 and delay_type late for skew_group core_clock/func.
+[10/11 20:39:36     84s] Type 'man CHKCTS-4' for more detail.
+[10/11 20:39:36     84s] Leaving CCOpt scope - Cleaning up placement interface...
+[10/11 20:39:36     84s] Leaving CCOpt scope - Cleaning up placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+[10/11 20:39:36     84s]         Messages issued during checks:
+[10/11 20:39:36     84s] ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:39:36     84s] | ID                | Severity  | Count       | Description                                                                                                                        |
+[10/11 20:39:36     84s] ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:39:36     84s] | CHKCTS-24         | error     | 1           | Insufficient number of clock gating cells for clock_tree %s and power_domain %s. Have cells: %s.                                   |
+[10/11 20:39:36     84s] | CHKCTS-10         | warning   | 1           | Route type(s) %s used for trunk or top clock nets do not have a non-default rule (NDR) set.                                        |
+[10/11 20:39:36     84s] | CHKCTS-16         | warning   | 2           | Preferred routing layers for route_type %s do not have similar RC characteristics. Mismatch found on layers: %s.                   |
+[10/11 20:39:36     84s] | CHKCTS-4          | warning   | 1           | An auto generated scaled skew target of %s will be used for delay_corner %s and delay_type %s for skew_group %s.                   |
+[10/11 20:39:36     84s] | CHKCTS-5          | warning   | 1           | CTS skew target must be set to a numeric value for the primary corner %s for skew_group %s.                                        |
+[10/11 20:39:36     84s] | CHKCTS-60         | warning   | 2           | CTS maximum transition target %s is too high (maximum %s) for delay_corner %s and delay_type %s for clock_tree %s and net_type %s. |
+[10/11 20:39:36     84s] ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:39:36     84s] 		(Real time: 0:00:01.0, Memory: 2998.0M)
+[10/11 20:39:36     84s] 
+[10/11 20:39:36     84s] **INFO: Identified 6 error(s) and 160 warning(s) during 'check_design -type {timing place opt cts}'.
+[10/11 20:39:36     84s]         The details of the error(s) and warning(s) can be found in report 'reports/postcts/check.design.tcl'
+[10/11 20:39:36     84s] End: Design checking
+[10/11 20:39:36     84s] #@ End verbose flow_step report_check_design
+[10/11 20:39:38     85s] UM: Running design category ...
+[10/11 20:39:38     85s] Cell top_lvl LLGs are deleted
+[10/11 20:39:38     85s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:38     85s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:38     85s] OPERPROF: Starting SiteArray-Init at level 1, MEM:3008.9M, EPOCH TIME: 1760229578.147959
+[10/11 20:39:38     85s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:38     85s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:38     85s] OPERPROF:   Starting SiteArray-Init-FPlan at level 2, MEM:3008.9M, EPOCH TIME: 1760229578.148223
+[10/11 20:39:38     85s] Max number of tech site patterns supported in site array is 256.
+[10/11 20:39:38     85s] Core basic site is CoreSite
+[10/11 20:39:38     85s] After signature check, allow fast init is false, keep pre-filter is true.
+[10/11 20:39:38     85s] After signature check and other controls, allow fast init is false, keep pre-filter is true.
+[10/11 20:39:38     85s] SiteArray: non-trimmed site array dimensions = 300 x 2100
+[10/11 20:39:38     85s] SiteArray: use 3,457,024 bytes
+[10/11 20:39:38     85s] SiteArray: current memory after site array memory allocation 3008.8M
+[10/11 20:39:38     85s] SiteArray: FP blocked sites are writable
+[10/11 20:39:38     85s] OPERPROF:     Starting Routing-Blockage-From-Wire-Via-StBox at level 3, MEM:3008.8M, EPOCH TIME: 1760229578.160518
+[10/11 20:39:38     85s] Process 15083 (called=404 computed=42) wires and vias for routing blockage analysis
+[10/11 20:39:38     85s] OPERPROF:     Finished Routing-Blockage-From-Wire-Via-StBox at level 3, CPU:0.007, REAL:0.007, MEM:3008.8M, EPOCH TIME: 1760229578.167515
+[10/11 20:39:38     85s] SiteArray: number of non floorplan blocked sites for llg default is 630000
+[10/11 20:39:38     85s] Atter site array init, number of instance map data is 0.
+[10/11 20:39:38     85s] OPERPROF:   Finished SiteArray-Init-FPlan at level 2, CPU:0.021, REAL:0.021, MEM:3008.8M, EPOCH TIME: 1760229578.169411
+[10/11 20:39:38     85s] OPERPROF: Finished SiteArray-Init at level 1, CPU:0.023, REAL:0.023, MEM:3008.8M, EPOCH TIME: 1760229578.171241
+[10/11 20:39:38     85s] Cell top_lvl LLGs are deleted
+[10/11 20:39:38     85s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:206).
+[10/11 20:39:38     85s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:38     85s] # Resetting pin-track-align track data.
+[10/11 20:39:38     85s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:38     85s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:39     86s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:39:39     86s] UM:          13.69             14                                      report_check_design
+[10/11 20:39:46     94s] #@ Begin verbose flow_step report_area_innovus
+[10/11 20:39:46     94s] @@flow 2: report_summary -no_html -out_dir debug -out_file [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]qor.rpt]
+[10/11 20:39:47     94s] Start to collect the design information.
+[10/11 20:39:47     94s] Build netlist information for Cell top_lvl.
+[10/11 20:39:47     94s] Finished collecting the design information.
+[10/11 20:39:47     94s] Generating macro cells used in the design report.
+[10/11 20:39:47     94s] Generating standard cells used in the design report.
+[10/11 20:39:47     94s] Analyze library ... 
+[10/11 20:39:47     94s] Analyze netlist ... 
+[10/11 20:39:47     94s] Generate no-driven nets information report.
+[10/11 20:39:47     94s] Analyze timing ... 
+[10/11 20:39:47     94s] Analyze floorplan/placement ... 
+[10/11 20:39:47     94s] Disable fast DP-INIT: start main density report
+[10/11 20:39:47     94s] Cell top_lvl LLGs are deleted
+[10/11 20:39:47     94s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:47     94s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:47     94s] OPERPROF: Starting SiteArray-Init at level 1, MEM:3120.6M, EPOCH TIME: 1760229587.023539
+[10/11 20:39:47     94s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:47     94s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:47     94s] OPERPROF:   Starting SiteArray-Init-FPlan at level 2, MEM:3120.6M, EPOCH TIME: 1760229587.023770
+[10/11 20:39:47     94s] Max number of tech site patterns supported in site array is 256.
+[10/11 20:39:47     94s] Core basic site is CoreSite
+[10/11 20:39:47     94s] After signature check, allow fast init is false, keep pre-filter is true.
+[10/11 20:39:47     94s] After signature check and other controls, allow fast init is false, keep pre-filter is false.
+[10/11 20:39:47     94s] SiteArray: non-trimmed site array dimensions = 300 x 2100
+[10/11 20:39:47     94s] SiteArray: use 3,457,024 bytes
+[10/11 20:39:47     94s] SiteArray: current memory after site array memory allocation 3123.6M
+[10/11 20:39:47     94s] SiteArray: FP blocked sites are writable
+[10/11 20:39:47     94s] SiteArray: number of non floorplan blocked sites for llg default is 630000
+[10/11 20:39:47     94s] Atter site array init, number of instance map data is 0.
+[10/11 20:39:47     94s] OPERPROF:   Finished SiteArray-Init-FPlan at level 2, CPU:0.012, REAL:0.012, MEM:3123.6M, EPOCH TIME: 1760229587.035673
+[10/11 20:39:47     94s] 
+[10/11 20:39:47     94s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[10/11 20:39:47     94s]  Pre_CCE_Colorizing is not ON! (0:0:117:0)
+[10/11 20:39:47     94s] OPERPROF: Finished SiteArray-Init at level 1, CPU:0.017, REAL:0.018, MEM:3123.9M, EPOCH TIME: 1760229587.041069
+[10/11 20:39:47     94s] Cell top_lvl LLGs are deleted
+[10/11 20:39:47     94s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:206).
+[10/11 20:39:47     94s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:47     94s] Disable fast DP-INIT: end main density report
+[10/11 20:39:47     94s] Analysis Routing ...
+[10/11 20:39:47     94s] Report saved in file reports/postcts/qor.rpt
+[10/11 20:39:47     94s] @@flow 3: report_area -min_count 1000 -out_file [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]area.summary.rpt]
+[10/11 20:39:47     94s] #@ End verbose flow_step report_area_innovus
+[10/11 20:39:48     95s] UM: Running design category ...
+[10/11 20:39:48     95s] Cell top_lvl LLGs are deleted
+[10/11 20:39:48     95s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:48     95s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:48     95s] OPERPROF: Starting SiteArray-Init at level 1, MEM:3120.8M, EPOCH TIME: 1760229588.293357
+[10/11 20:39:48     95s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:48     95s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:48     95s] OPERPROF:   Starting SiteArray-Init-FPlan at level 2, MEM:3120.8M, EPOCH TIME: 1760229588.293641
+[10/11 20:39:48     95s] Max number of tech site patterns supported in site array is 256.
+[10/11 20:39:48     95s] Core basic site is CoreSite
+[10/11 20:39:48     95s] After signature check, allow fast init is false, keep pre-filter is true.
+[10/11 20:39:48     95s] After signature check and other controls, allow fast init is false, keep pre-filter is false.
+[10/11 20:39:48     95s] SiteArray: non-trimmed site array dimensions = 300 x 2100
+[10/11 20:39:48     95s] SiteArray: use 3,457,024 bytes
+[10/11 20:39:48     95s] SiteArray: current memory after site array memory allocation 3123.9M
+[10/11 20:39:48     95s] SiteArray: FP blocked sites are writable
+[10/11 20:39:48     95s] OPERPROF:     Starting Routing-Blockage-From-Wire-Via-StBox at level 3, MEM:3123.9M, EPOCH TIME: 1760229588.305553
+[10/11 20:39:48     95s] Process 15083 (called=404 computed=42) wires and vias for routing blockage analysis
+[10/11 20:39:48     95s] OPERPROF:     Finished Routing-Blockage-From-Wire-Via-StBox at level 3, CPU:0.007, REAL:0.007, MEM:3123.9M, EPOCH TIME: 1760229588.312871
+[10/11 20:39:48     95s] SiteArray: number of non floorplan blocked sites for llg default is 630000
+[10/11 20:39:48     95s] Atter site array init, number of instance map data is 0.
+[10/11 20:39:48     95s] OPERPROF:   Finished SiteArray-Init-FPlan at level 2, CPU:0.021, REAL:0.021, MEM:3123.9M, EPOCH TIME: 1760229588.314655
+[10/11 20:39:48     95s] OPERPROF: Finished SiteArray-Init at level 1, CPU:0.023, REAL:0.023, MEM:3123.9M, EPOCH TIME: 1760229588.316630
+[10/11 20:39:48     95s] Cell top_lvl LLGs are deleted
+[10/11 20:39:48     95s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:206).
+[10/11 20:39:48     95s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:48     95s] # Resetting pin-track-align track data.
+[10/11 20:39:48     95s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:48     95s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:49     96s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:39:49     96s] UM:           9.85              9                                      report_area_innovus
+[10/11 20:39:57    104s] #@ Begin verbose flow_step report_early_summary_innovus
+[10/11 20:39:57    104s] @flow 2: #- Update the timer for hold and write reports
+[10/11 20:39:57    104s] @@flow 3: time_design -expanded_views -hold -report_only -report_dir debug -report_prefix [get_db flow_report_name]
+[10/11 20:39:57    104s] *** time_design #1 [begin] () : totSession cpu/real = 0:01:45.1/0:01:51.3 (0.9), mem = 3125.7M
+[10/11 20:39:57    104s] Info: 1 threads available for lower-level modules during optimization.
+[10/11 20:39:57    104s] Effort level <high> specified for reg2reg path_group
+[10/11 20:39:57    104s] Cell top_lvl LLGs are deleted
+[10/11 20:39:57    104s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:57    104s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:57    104s] OPERPROF: Starting SiteArray-Init at level 1, MEM:3082.9M, EPOCH TIME: 1760229597.172182
+[10/11 20:39:57    104s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:57    104s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:57    104s] OPERPROF:   Starting SiteArray-Init-FPlan at level 2, MEM:3082.9M, EPOCH TIME: 1760229597.172378
+[10/11 20:39:57    104s] Max number of tech site patterns supported in site array is 256.
+[10/11 20:39:57    104s] Core basic site is CoreSite
+[10/11 20:39:57    104s] After signature check, allow fast init is false, keep pre-filter is true.
+[10/11 20:39:57    104s] After signature check and other controls, allow fast init is false, keep pre-filter is true.
+[10/11 20:39:57    104s] SiteArray: non-trimmed site array dimensions = 300 x 2100
+[10/11 20:39:57    104s] SiteArray: use 3,457,024 bytes
+[10/11 20:39:57    104s] SiteArray: current memory after site array memory allocation 3082.9M
+[10/11 20:39:57    104s] SiteArray: FP blocked sites are writable
+[10/11 20:39:57    104s] OPERPROF:     Starting Routing-Blockage-From-Wire-Via-StBox at level 3, MEM:3082.9M, EPOCH TIME: 1760229597.183953
+[10/11 20:39:57    104s] Process 15083 (called=404 computed=42) wires and vias for routing blockage analysis
+[10/11 20:39:57    104s] OPERPROF:     Finished Routing-Blockage-From-Wire-Via-StBox at level 3, CPU:0.007, REAL:0.007, MEM:3082.9M, EPOCH TIME: 1760229597.191445
+[10/11 20:39:57    104s] SiteArray: number of non floorplan blocked sites for llg default is 630000
+[10/11 20:39:57    104s] Atter site array init, number of instance map data is 0.
+[10/11 20:39:57    104s] OPERPROF:   Finished SiteArray-Init-FPlan at level 2, CPU:0.021, REAL:0.021, MEM:3082.9M, EPOCH TIME: 1760229597.193147
+[10/11 20:39:57    104s] 
+[10/11 20:39:57    104s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[10/11 20:39:57    104s]  Pre_CCE_Colorizing is not ON! (0:0:117:0)
+[10/11 20:39:57    104s] OPERPROF: Finished SiteArray-Init at level 1, CPU:0.026, REAL:0.026, MEM:3083.2M, EPOCH TIME: 1760229597.198462
+[10/11 20:39:57    104s] Cell top_lvl LLGs are deleted
+[10/11 20:39:57    104s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:206).
+[10/11 20:39:57    104s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:39:57    104s] Saving timing graph ...
+[10/11 20:39:57    104s] TG backup dir: /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/innovus_temp_4162594_2e9cce76-b073-4230-a562-9a15b09b3c13_ece-rschsrv.ece.gatech.edu_akumar933_KQNlJt/opt_timing_graph_CbkFRr
+[10/11 20:39:57    104s] Disk Usage:
+[10/11 20:39:57    104s] Filesystem                                           1K-blocks       Used Available Use% Mounted on
+[10/11 20:39:57    104s] ecelinfile6:/export/array111/students2024/akumar933 3904342016 3068549120 835792896  79% /nethome/akumar933
+[10/11 20:39:57    104s] Done save timing graph
+[10/11 20:39:57    104s] Disk Usage:
+[10/11 20:39:57    104s] Filesystem                                           1K-blocks       Used Available Use% Mounted on
+[10/11 20:39:57    104s] ecelinfile6:/export/array111/students2024/akumar933 3904342016 3068553216 835788800  79% /nethome/akumar933
+[10/11 20:39:57    104s] 
+[10/11 20:39:57    104s] TimeStamp Deleting Cell Server Begin ...
+[10/11 20:39:57    104s] 
+[10/11 20:39:57    104s] TimeStamp Deleting Cell Server End ...
+[10/11 20:39:57    104s] Starting delay calculation for Hold views
+[10/11 20:39:57    104s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[10/11 20:39:57    104s] #################################################################################
+[10/11 20:39:57    104s] # Design Stage: PreRoute
+[10/11 20:39:57    104s] # Design Name: top_lvl
+[10/11 20:39:57    104s] # Design Mode: 130nm
+[10/11 20:39:57    104s] # Analysis Mode: MMMC OCV 
+[10/11 20:39:57    104s] # Parasitics Mode: No SPEF/RCDB 
+[10/11 20:39:57    104s] # Signoff Settings: SI Off 
+[10/11 20:39:57    104s] #################################################################################
+[10/11 20:39:57    104s] Calculate late delays in OCV mode...
+[10/11 20:39:57    104s] Calculate early delays in OCV mode...
+[10/11 20:39:57    104s] Topological Sorting (REAL = 0:00:00.0, MEM = 3104.7M, InitMEM = 3104.6M)
+[10/11 20:39:57    104s] Start delay calculation (fullDC) (1 T). (MEM=3104.67)
+[10/11 20:39:57    104s] End AAE Lib Interpolated Model. (MEM=3122.441406 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/11 20:39:58    105s] Total number of fetched objects 1455
+[10/11 20:39:58    105s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+[10/11 20:39:58    105s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/11 20:39:58    105s] End delay calculation. (MEM=3127.77 CPU=0:00:00.3 REAL=0:00:01.0)
+[10/11 20:39:58    105s] End delay calculation (fullDC). (MEM=3127.77 CPU=0:00:00.4 REAL=0:00:01.0)
+[10/11 20:39:58    105s] *** CDM Built up (cpu=0:00:00.5  real=0:00:01.0  mem= 3127.8M) ***
+[10/11 20:39:58    105s] *** Done Building Timing Graph (cpu=0:00:00.8 real=0:00:01.0 totSessionCpu=0:01:46 mem=3127.8M)
+[10/11 20:39:58    105s] Restoring timing graph ...
+[10/11 20:39:59    106s] AAE_INFO: Resetting and re-constructing cache for AAE clocks ...
+[10/11 20:39:59    106s] Done restore timing graph
+[10/11 20:39:59    106s] 
+[10/11 20:39:59    106s] OptSummary:
+[10/11 20:39:59    106s] 
+[10/11 20:39:59    106s] ------------------------------------------------------------------
+[10/11 20:39:59    106s]          time_design Summary
+[10/11 20:39:59    106s] ------------------------------------------------------------------
+[10/11 20:39:59    106s] 
+[10/11 20:39:59    106s] Hold views included:
+[10/11 20:39:59    106s]  tt_v1.8_25C_Nominal_25_func
+[10/11 20:39:59    106s] 
+[10/11 20:39:59    106s] +--------------------+---------+---------+---------+
+[10/11 20:39:59    106s] |     Hold mode      |   all   | reg2reg | default |
+[10/11 20:39:59    106s] +--------------------+---------+---------+---------+
+[10/11 20:39:59    106s] |           WNS (ns):|  0.007  |  0.147  |  0.007  |
+[10/11 20:39:59    106s] |           TNS (ns):|  0.000  |  0.000  |  0.000  |
+[10/11 20:39:59    106s] |    Violating Paths:|    0    |    0    |    0    |
+[10/11 20:39:59    106s] |          All Paths:|   122   |   119   |   104   |
+[10/11 20:39:59    106s] +--------------------+---------+---------+---------+
+[10/11 20:39:59    106s] |tt_v1.8_25C_Nominal_25_func
+[10/11 20:39:59    106s] |                    |  0.007  |  0.147  |  0.007  |
+[10/11 20:39:59    106s] |                    |  0.000  |  0.000  |  0.000  |
+[10/11 20:39:59    106s] |                    |    0    |    0    |    0    |
+[10/11 20:39:59    106s] |                    |   122   |   119   |   104   |
+[10/11 20:39:59    106s] +--------------------+---------+---------+---------+
+[10/11 20:39:59    106s] 
+[10/11 20:39:59    106s] 
+[10/11 20:39:59    106s] Density: 1.974%
+[10/11 20:39:59    106s] ------------------------------------------------------------------
+[10/11 20:39:59    106s] Reported timing to dir debug
+[10/11 20:39:59    106s] Total CPU time: 2.37 sec
+[10/11 20:39:59    106s] Total Real time: 2.0 sec
+[10/11 20:39:59    106s] Total Memory Usage: 3105.476562 Mbytes
+[10/11 20:39:59    106s] Info: pop threads available for lower-level modules during optimization.
+[10/11 20:39:59    106s] *** time_design #1 [finish] () : cpu/real = 0:00:02.4/0:00:02.5 (1.0), totSession cpu/real = 0:01:47.5/0:01:53.8 (0.9), mem = 3105.5M
+[10/11 20:39:59    106s] 
+[10/11 20:39:59    106s] =============================================================================================
+[10/11 20:39:59    106s]  Final TAT Report : time_design #1                                              25.11-s102_1
+[10/11 20:39:59    106s] =============================================================================================
+[10/11 20:39:59    106s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[10/11 20:39:59    106s] ---------------------------------------------------------------------------------------------
+[10/11 20:39:59    106s] [ OptSummaryReport       ]      1   0:00:01.1  (  46.5 % )     0:00:02.3 /  0:00:02.2    1.0
+[10/11 20:39:59    106s] [ UpdateTimingGraph      ]      2   0:00:00.3  (  10.8 % )     0:00:00.9 /  0:00:00.9    1.0
+[10/11 20:39:59    106s] [ FullDelayCalc          ]      1   0:00:00.5  (  19.5 % )     0:00:00.5 /  0:00:00.5    1.0
+[10/11 20:39:59    106s] [ TimingUpdate           ]      2   0:00:00.1  (   6.0 % )     0:00:00.1 /  0:00:00.2    1.1
+[10/11 20:39:59    106s] [ TimingReport           ]      1   0:00:00.1  (   2.2 % )     0:00:00.1 /  0:00:00.1    0.9
+[10/11 20:39:59    106s] [ GenerateReports        ]      1   0:00:00.2  (   9.2 % )     0:00:00.2 /  0:00:00.2    0.9
+[10/11 20:39:59    106s] [ MISC                   ]          0:00:00.1  (   5.8 % )     0:00:00.1 /  0:00:00.1    0.8
+[10/11 20:39:59    106s] ---------------------------------------------------------------------------------------------
+[10/11 20:39:59    106s]  time_design #1 TOTAL               0:00:02.5  ( 100.0 % )     0:00:02.5 /  0:00:02.4    1.0
+[10/11 20:39:59    106s] ---------------------------------------------------------------------------------------------
+[10/11 20:39:59    106s] @flow 5: #- Reports that describe timing health
+[10/11 20:39:59    106s] @@flow 6: report_timing_summary -checks {hold drv} > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]hold.analysis_summary.rpt]
+[10/11 20:39:59    106s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[10/11 20:39:59    106s] #################################################################################
+[10/11 20:39:59    106s] # Design Stage: PreRoute
+[10/11 20:39:59    106s] # Design Name: top_lvl
+[10/11 20:39:59    106s] # Design Mode: 130nm
+[10/11 20:39:59    106s] # Analysis Mode: MMMC OCV 
+[10/11 20:39:59    106s] # Parasitics Mode: No SPEF/RCDB 
+[10/11 20:39:59    106s] # Signoff Settings: SI Off 
+[10/11 20:39:59    106s] #################################################################################
+[10/11 20:39:59    106s] Calculate late delays in OCV mode...
+[10/11 20:39:59    106s] Calculate early delays in OCV mode...
+[10/11 20:39:59    106s] Topological Sorting (REAL = 0:00:00.0, MEM = 3076.9M, InitMEM = 3076.8M)
+[10/11 20:39:59    106s] Start delay calculation (fullDC) (1 T). (MEM=3076.88)
+[10/11 20:39:59    106s] End AAE Lib Interpolated Model. (MEM=3094.664062 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/11 20:40:00    107s] Total number of fetched objects 1455
+[10/11 20:40:00    107s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+[10/11 20:40:00    107s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/11 20:40:00    107s] End delay calculation. (MEM=3101.91 CPU=0:00:00.3 REAL=0:00:01.0)
+[10/11 20:40:00    107s] End delay calculation (fullDC). (MEM=3101.91 CPU=0:00:00.4 REAL=0:00:01.0)
+[10/11 20:40:00    107s] *** CDM Built up (cpu=0:00:00.6  real=0:00:01.0  mem= 3101.9M) ***
+[10/11 20:40:00    107s] @@flow 7: report_timing_summary -checks {hold drv} -expand_views > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]hold.view_summary.rpt]
+[10/11 20:40:00    107s] The -expand_views option of report_timing_summary does not provide additional information when running a single-mode/single-corner analysis. You can use this option in multi-mode/multi-corner analysis to generate a view-by-view summary.  This option will be ignored.
+[10/11 20:40:00    107s] @@flow 8: report_timing_summary -checks {hold drv} -expand_views -expand_clocks launch_capture  > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]hold.group_summary.rpt]
+[10/11 20:40:00    107s] The -expand_views option of report_timing_summary does not provide additional information when running a single-mode/single-corner analysis. You can use this option in multi-mode/multi-corner analysis to generate a view-by-view summary.  This option will be ignored.
+[10/11 20:40:00    107s] @@flow 9: report_constraint -early -all_violators -drv_violation_type {min_capacitance min_transition min_fanout} > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]hold.all_violators.rpt]
+[10/11 20:40:00    107s] @@flow 10: set_metric -name timing.hold.type -value gba
+[10/11 20:40:00    107s] #@ End verbose flow_step report_early_summary_innovus
+[10/11 20:40:01    108s] UM: Running hold category ...
+[10/11 20:40:01    108s] **WARN: (TCLCMD-1469):	No timing paths found matching the specified criteria. Empty collection returned.
+[10/11 20:40:02    109s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:40:02    109s] UM:          13.19             13                                      report_early_summary_innovus
+[10/11 20:40:10    117s] #@ Begin verbose flow_step report_early_paths
+[10/11 20:40:10    117s] @flow 2: #- Reports that show detailed early timing with Graph Based Analysis (GBA)
+[10/11 20:40:10    117s] @@flow 3: report_timing -early -max_paths 5   -nworst 1 -path_type endpoint        > [file join [get_db flow_report_directory] [get_db flow_report_name] hold.endpoint.rpt]
+[10/11 20:40:10    117s] @@flow 4: report_timing -early -max_paths 1   -nworst 1 -path_type full_clock -net > [file join [get_db flow_report_directory] [get_db flow_report_name] hold.worst.rpt]
+[10/11 20:40:10    117s] @@flow 5: report_timing -early -max_paths 500 -nworst 1 -path_type full_clock      > [file join [get_db flow_report_directory] [get_db flow_report_name] hold.gba.rpt]
+[10/11 20:40:10    117s] @flow 6: if {![get_feature report_pba]} {
+[10/11 20:40:10    117s] @flow 7:
+[10/11 20:40:10    117s] @flow 8:     #- Reports that show detailed timing with Path Based Analysis (PBA)
+[10/11 20:40:10    117s] @flow 9: if {[is_flow -quiet -inside flow:sta]} {...}
+[10/11 20:40:10    117s] @flow 12: }
+[10/11 20:40:10    117s] #@ End verbose flow_step report_early_paths
+[10/11 20:40:13    119s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:40:13    119s] UM:           10.2             10                                      report_early_paths
+[10/11 20:40:21    127s] #@ Begin verbose flow_step report_late_summary_innovus
+[10/11 20:40:21    127s] @flow 2: #- Update the timer for setup and write reports
+[10/11 20:40:21    127s] @@flow 3: time_design -expanded_views -report_only -report_dir debug -report_prefix [get_db flow_report_name]
+[10/11 20:40:21    127s] *** time_design #2 [begin] () : totSession cpu/real = 0:02:08.8/0:02:15.4 (1.0), mem = 3172.1M
+[10/11 20:40:21    127s] Info: 1 threads available for lower-level modules during optimization.
+[10/11 20:40:21    127s] Effort level <high> specified for reg2reg path_group
+[10/11 20:40:21    127s] Cell top_lvl LLGs are deleted
+[10/11 20:40:21    127s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:40:21    127s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:40:21    127s] OPERPROF: Starting SiteArray-Init at level 1, MEM:3121.1M, EPOCH TIME: 1760229621.173807
+[10/11 20:40:21    127s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:40:21    127s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:40:21    127s] OPERPROF:   Starting SiteArray-Init-FPlan at level 2, MEM:3121.1M, EPOCH TIME: 1760229621.174010
+[10/11 20:40:21    127s] Max number of tech site patterns supported in site array is 256.
+[10/11 20:40:21    127s] Core basic site is CoreSite
+[10/11 20:40:21    127s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/11 20:40:21    127s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/11 20:40:21    127s] Fast DP-INIT is on for default
+[10/11 20:40:21    127s] Atter site array init, number of instance map data is 0.
+[10/11 20:40:21    127s] OPERPROF:   Finished SiteArray-Init-FPlan at level 2, CPU:0.010, REAL:0.010, MEM:3121.1M, EPOCH TIME: 1760229621.184131
+[10/11 20:40:21    127s] 
+[10/11 20:40:21    127s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[10/11 20:40:21    127s]  Pre_CCE_Colorizing is not ON! (0:0:117:0)
+[10/11 20:40:21    127s] OPERPROF: Finished SiteArray-Init at level 1, CPU:0.015, REAL:0.016, MEM:3121.2M, EPOCH TIME: 1760229621.189388
+[10/11 20:40:21    127s] Cell top_lvl LLGs are deleted
+[10/11 20:40:21    127s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:206).
+[10/11 20:40:21    127s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/11 20:40:21    127s] Starting delay calculation for Setup views
+[10/11 20:40:21    128s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[10/11 20:40:21    128s] #################################################################################
+[10/11 20:40:21    128s] # Design Stage: PreRoute
+[10/11 20:40:21    128s] # Design Name: top_lvl
+[10/11 20:40:21    128s] # Design Mode: 130nm
+[10/11 20:40:21    128s] # Analysis Mode: MMMC OCV 
+[10/11 20:40:21    128s] # Parasitics Mode: No SPEF/RCDB 
+[10/11 20:40:21    128s] # Signoff Settings: SI Off 
+[10/11 20:40:21    128s] #################################################################################
+[10/11 20:40:21    128s] Calculate early delays in OCV mode...
+[10/11 20:40:21    128s] Calculate late delays in OCV mode...
+[10/11 20:40:21    128s] Topological Sorting (REAL = 0:00:00.0, MEM = 3104.5M, InitMEM = 3105.3M)
+[10/11 20:40:21    128s] Start delay calculation (fullDC) (1 T). (MEM=3104.55)
+[10/11 20:40:21    128s] End AAE Lib Interpolated Model. (MEM=3122.300781 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/11 20:40:21    128s] Total number of fetched objects 1455
+[10/11 20:40:21    128s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+[10/11 20:40:21    128s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/11 20:40:21    128s] End delay calculation. (MEM=3127.36 CPU=0:00:00.3 REAL=0:00:00.0)
+[10/11 20:40:21    128s] End delay calculation (fullDC). (MEM=3127.36 CPU=0:00:00.4 REAL=0:00:00.0)
+[10/11 20:40:21    128s] *** CDM Built up (cpu=0:00:00.4  real=0:00:00.0  mem= 3127.4M) ***
+[10/11 20:40:22    128s] *** Done Building Timing Graph (cpu=0:00:00.8 real=0:00:01.0 totSessionCpu=0:02:10 mem=3127.8M)
+[10/11 20:40:24    129s] 
+[10/11 20:40:24    129s] OptSummary:
+[10/11 20:40:24    129s] 
+[10/11 20:40:24    129s] ------------------------------------------------------------------
+[10/11 20:40:24    129s]          time_design Summary
+[10/11 20:40:24    129s] ------------------------------------------------------------------
+[10/11 20:40:24    129s] 
+[10/11 20:40:24    129s] Setup views included:
+[10/11 20:40:24    129s]  tt_v1.8_25C_Nominal_25_func 
+[10/11 20:40:24    129s] 
+[10/11 20:40:24    129s] +--------------------+---------+---------+---------+
+[10/11 20:40:24    129s] |     Setup mode     |   all   | reg2reg | default |
+[10/11 20:40:24    129s] +--------------------+---------+---------+---------+
+[10/11 20:40:24    129s] |           WNS (ns):|  0.004  |  0.004  |  0.381  |
+[10/11 20:40:24    129s] |           TNS (ns):|  0.000  |  0.000  |  0.000  |
+[10/11 20:40:24    129s] |    Violating Paths:|    0    |    0    |    0    |
+[10/11 20:40:24    129s] |          All Paths:|   122   |   119   |   104   |
+[10/11 20:40:24    129s] +--------------------+---------+---------+---------+
+[10/11 20:40:24    129s] |tt_v1.8_25C_Nominal_25_func
+[10/11 20:40:24    129s] |                    |  0.004  |  0.004  |  0.381  |
+[10/11 20:40:24    129s] |                    |  0.000  |  0.000  |  0.000  |
+[10/11 20:40:24    129s] |                    |    0    |    0    |    0    |
+[10/11 20:40:24    129s] |                    |   122   |   119   |   104   |
+[10/11 20:40:24    129s] +--------------------+---------+---------+---------+
+[10/11 20:40:24    129s] 
+[10/11 20:40:24    129s] +----------------+-------------------------------+------------------+
+[10/11 20:40:24    129s] |                |              Real             |       Total      |
+[10/11 20:40:24    129s] |    DRVs        +------------------+------------+------------------|
+[10/11 20:40:24    129s] |                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
+[10/11 20:40:24    129s] +----------------+------------------+------------+------------------+
+[10/11 20:40:24    129s] |   max_cap      |     25 (25)      |   -0.005   |     25 (25)      |
+[10/11 20:40:24    129s] 
+[10/11 20:40:24    129s] |   max_tran     |     17 (28)      |   -0.081   |     17 (28)      |
+[10/11 20:40:24    129s] |   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+[10/11 20:40:24    129s] |   max_length   |      0 (0)       |     0      |      0 (0)       |
+[10/11 20:40:24    129s] +----------------+------------------+------------+------------------+
+[10/11 20:40:24    129s] 
+[10/11 20:40:24    129s] Density: 1.974%
+[10/11 20:40:24    129s] ------------------------------------------------------------------
+[10/11 20:40:24    129s] Reported timing to dir debug
+[10/11 20:40:24    129s] Total CPU time: 1.33 sec
+[10/11 20:40:24    129s] Total Real time: 3.0 sec
+[10/11 20:40:24    129s] Total Memory Usage: 3119.964844 Mbytes
+[10/11 20:40:24    129s] Info: pop threads available for lower-level modules during optimization.
+[10/11 20:40:24    129s] *** time_design #2 [finish] () : cpu/real = 0:00:01.3/0:00:03.2 (0.4), totSession cpu/real = 0:02:10.1/0:02:18.6 (0.9), mem = 3120.0M
+[10/11 20:40:24    129s] 
+[10/11 20:40:24    129s] =============================================================================================
+[10/11 20:40:24    129s]  Final TAT Report : time_design #2                                              25.11-s102_1
+[10/11 20:40:24    129s] =============================================================================================
+[10/11 20:40:24    129s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[10/11 20:40:24    129s] ---------------------------------------------------------------------------------------------
+[10/11 20:40:24    129s] [ OptSummaryReport       ]      1   0:00:00.1  (   3.3 % )     0:00:03.1 /  0:00:01.2    0.4
+[10/11 20:40:24    129s] [ DrvReport              ]      1   0:00:01.9  (  60.1 % )     0:00:01.9 /  0:00:00.1    0.0
+[10/11 20:40:24    129s] [ UpdateTimingGraph      ]      1   0:00:00.3  (   8.2 % )     0:00:00.8 /  0:00:00.8    1.0
+[10/11 20:40:24    129s] [ FullDelayCalc          ]      1   0:00:00.5  (  14.1 % )     0:00:00.5 /  0:00:00.4    1.0
+[10/11 20:40:24    129s] [ TimingUpdate           ]      1   0:00:00.1  (   3.0 % )     0:00:00.1 /  0:00:00.1    0.9
+[10/11 20:40:24    129s] [ TimingReport           ]      1   0:00:00.1  (   1.8 % )     0:00:00.1 /  0:00:00.1    1.1
+[10/11 20:40:24    129s] [ GenerateReports        ]      1   0:00:00.2  (   6.5 % )     0:00:00.2 /  0:00:00.2    1.0
+[10/11 20:40:24    129s] [ MISC                   ]          0:00:00.1  (   3.1 % )     0:00:00.1 /  0:00:00.1    0.9
+[10/11 20:40:24    129s] ---------------------------------------------------------------------------------------------
+[10/11 20:40:24    129s]  time_design #2 TOTAL               0:00:03.2  ( 100.0 % )     0:00:03.2 /  0:00:01.3    0.4
+[10/11 20:40:24    129s] ---------------------------------------------------------------------------------------------
+[10/11 20:40:24    129s] @flow 5: #- Reports that describe timing health
+[10/11 20:40:24    129s] @@flow 6: report_timing_summary -checks {setup drv} > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]setup.analysis_summary.rpt]
+[10/11 20:40:24    129s] @@flow 7: report_timing_summary -checks {setup drv} -expand_views > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]setup.view_summary.rpt]
+[10/11 20:40:24    129s] The -expand_views option of report_timing_summary does not provide additional information when running a single-mode/single-corner analysis. You can use this option in multi-mode/multi-corner analysis to generate a view-by-view summary.  This option will be ignored.
+[10/11 20:40:24    129s] @@flow 8: report_timing_summary -checks {setup drv} -expand_views -expand_clocks launch_capture  > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]setup.group_summary.rpt]
+[10/11 20:40:24    129s] The -expand_views option of report_timing_summary does not provide additional information when running a single-mode/single-corner analysis. You can use this option in multi-mode/multi-corner analysis to generate a view-by-view summary.  This option will be ignored.
+[10/11 20:40:24    129s] @@flow 9: report_constraint -late -all_violators -drv_violation_type {max_capacitance max_transition max_fanout} > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]setup.all_violators.rpt]
+[10/11 20:40:24    129s] @@flow 10: set_metric -name timing.setup.type -value gba
+[10/11 20:40:24    129s] @@flow 11: set_metric -name timing.drv.report_file -value [file join [get_db flow_report_name] [get_db flow_report_prefix]setup.all_violators.rpt]
+[10/11 20:40:24    129s] #@ End verbose flow_step report_late_summary_innovus
+[10/11 20:40:25    130s] UM: Running setup category ...
+[10/11 20:40:25    130s] **WARN: (TCLCMD-1469):	No timing paths found matching the specified criteria. Empty collection returned.
+[10/11 20:40:26    131s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:40:26    131s] UM:          11.66             13          0.000 ns          0.004 ns  report_late_summary_innovus
+[10/11 20:40:34    139s] #@ Begin verbose flow_step report_late_paths
+[10/11 20:40:34    139s] @flow 2: #- Reports that show detailed timing with Graph Based Analysis (GBA)
+[10/11 20:40:34    139s] @@flow 3: report_timing -max_paths 5   -nworst 1 -path_type endpoint        > [file join [get_db flow_report_directory] [get_db flow_report_name] setup.endpoint.rpt]
+[10/11 20:40:34    139s] @@flow 4: report_timing -max_paths 1   -nworst 1 -path_type full_clock -net > [file join [get_db flow_report_directory] [get_db flow_report_name] setup.worst.rpt]
+[10/11 20:40:34    139s] @@flow 5: report_timing -max_paths 500 -nworst 1 -path_type full_clock      > [file join [get_db flow_report_directory] [get_db flow_report_name] setup.gba.rpt]
+[10/11 20:40:34    139s] @flow 6: if {![get_feature report_pba]} {
+[10/11 20:40:34    139s] @flow 7:
+[10/11 20:40:34    139s] @flow 8:     #- Reports that show detailed timing with Path Based Analysis (PBA)
+[10/11 20:40:34    139s] @flow 9: if {[is_flow -quiet -inside flow:sta]} {...}
+[10/11 20:40:34    139s] @flow 12: }
+[10/11 20:40:34    139s] #@ End verbose flow_step report_late_paths
+[10/11 20:40:36    141s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:40:36    141s] UM:            9.7              9                                      report_late_paths
+[10/11 20:40:44    148s] #@ Begin verbose flow_step report_clock_timing
+[10/11 20:40:44    148s] @flow 2: #- Reports that check clock implementation
+[10/11 20:40:44    148s] @@flow 3: report_clock_timing -type summary > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]clock.summary.rpt]
+[10/11 20:40:44    148s] @@flow 4: report_clock_timing -type latency > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]clock.latency.rpt]
+[10/11 20:40:44    148s] @@flow 5: report_clock_timing -type skew    > [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]clock.skew.rpt]
+[10/11 20:40:44    148s] #@ End verbose flow_step report_clock_timing
+[10/11 20:40:45    149s] UM: Running clock category ...
+[10/11 20:40:45    149s] Updating ideal nets and annotations...
+[10/11 20:40:45    149s] Clock tree spec update: Ideal nets, transition and delay annotations were updated to match active timing constraints.
+[10/11 20:40:45    149s] Updating ideal nets and annotations done. (took cpu=0:00:00.0 real=0:00:00.0)
+[10/11 20:40:45    149s] No differences between SDC and CTS ideal net status found.
+[10/11 20:40:45    149s] Clock tree timing engine global stage delay update for tt_v1.8_25C_Nominal_25:both.early...
+[10/11 20:40:45    149s] End AAE Lib Interpolated Model. (MEM=3179.164062 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/11 20:40:45    149s] Clock tree timing engine global stage delay update for tt_v1.8_25C_Nominal_25:both.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+[10/11 20:40:45    149s] Clock tree timing engine global stage delay update for tt_v1.8_25C_Nominal_25:both.late...
+[10/11 20:40:45    149s] Clock tree timing engine global stage delay update for tt_v1.8_25C_Nominal_25:both.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+[10/11 20:40:45    149s] Clock DAG hash : ef8a78a0119a9b68 a5272ddd8734fe1d
+[10/11 20:40:45    149s] CTS services accumulated run-time stats :
+[10/11 20:40:45    149s]   delay calculator: calls=3288, total_wall_time=0.310s, mean_wall_time=0.094ms
+[10/11 20:40:45    149s]   steiner router: calls=3279, total_wall_time=0.041s, mean_wall_time=0.013ms
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG stats:
+[10/11 20:40:45    149s] ================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] --------------------------------------------------------
+[10/11 20:40:45    149s] Cell type                 Count    Area      Capacitance
+[10/11 20:40:45    149s] --------------------------------------------------------
+[10/11 20:40:45    149s] Buffers                     4      74.272       0.020
+[10/11 20:40:45    149s] Inverters                   0       0.000       0.000
+[10/11 20:40:45    149s] Integrated Clock Gates      0       0.000       0.000
+[10/11 20:40:45    149s] Discrete Clock Gates        0       0.000       0.000
+[10/11 20:40:45    149s] Clock Logic                 0       0.000       0.000
+[10/11 20:40:45    149s] All                         4      74.272       0.020
+[10/11 20:40:45    149s] --------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG miscellaneous counts:
+[10/11 20:40:45    149s] ===============================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] ------------------------------
+[10/11 20:40:45    149s] Type                     Count
+[10/11 20:40:45    149s] ------------------------------
+[10/11 20:40:45    149s] Roots                      1
+[10/11 20:40:45    149s] Preserved Ports            0
+[10/11 20:40:45    149s] Multiple Clock Inputs      0
+[10/11 20:40:45    149s] ------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG sink counts:
+[10/11 20:40:45    149s] ======================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] -------------------------
+[10/11 20:40:45    149s] Sink type           Count
+[10/11 20:40:45    149s] -------------------------
+[10/11 20:40:45    149s] Regular              90
+[10/11 20:40:45    149s] Enable Latch          0
+[10/11 20:40:45    149s] Load Capacitance      0
+[10/11 20:40:45    149s] Antenna Diode         0
+[10/11 20:40:45    149s] Node Sink             0
+[10/11 20:40:45    149s] Port                  0
+[10/11 20:40:45    149s] Total                90
+[10/11 20:40:45    149s] -------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG wire lengths:
+[10/11 20:40:45    149s] =======================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] --------------------
+[10/11 20:40:45    149s] Type     Wire Length
+[10/11 20:40:45    149s] --------------------
+[10/11 20:40:45    149s] Top          0.000
+[10/11 20:40:45    149s] Trunk      669.120
+[10/11 20:40:45    149s] Leaf      2033.120
+[10/11 20:40:45    149s] Total     2702.240
+[10/11 20:40:45    149s] --------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG hp wire lengths:
+[10/11 20:40:45    149s] ==========================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] -----------------------
+[10/11 20:40:45    149s] Type     hp Wire Length
+[10/11 20:40:45    149s] -----------------------
+[10/11 20:40:45    149s] Top            0.000
+[10/11 20:40:45    149s] Trunk        666.080
+[10/11 20:40:45    149s] Leaf        1463.580
+[10/11 20:40:45    149s] Total       2129.660
+[10/11 20:40:45    149s] -----------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG capacitances:
+[10/11 20:40:45    149s] =======================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] --------------------------------
+[10/11 20:40:45    149s] Type     Gate     Wire     Total
+[10/11 20:40:45    149s] --------------------------------
+[10/11 20:40:45    149s] Top      0.000    0.000    0.000
+[10/11 20:40:45    149s] Trunk    0.053    0.109    0.162
+[10/11 20:40:45    149s] Leaf     0.190    0.340    0.531
+[10/11 20:40:45    149s] Total    0.243    0.449    0.692
+[10/11 20:40:45    149s] --------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG sink capacitances:
+[10/11 20:40:45    149s] ============================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] -----------------------------------------------
+[10/11 20:40:45    149s] Total    Average    Std. Dev.    Min      Max
+[10/11 20:40:45    149s] -----------------------------------------------
+[10/11 20:40:45    149s] 0.190     0.002       0.001      0.002    0.007
+[10/11 20:40:45    149s] -----------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG net violations:
+[10/11 20:40:45    149s] =========================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] None
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG primary half-corner transition distribution:
+[10/11 20:40:45    149s] ======================================================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] --------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Net Type    Target    Count    Average    Std. Dev.    Min      Max      Distribution                                                              Over Target
+[10/11 20:40:45    149s] --------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Trunk       0.600       1       0.011       0.000      0.011    0.011    {1 <= 0.360ns, 0 <= 0.480ns, 0 <= 0.540ns, 0 <= 0.570ns, 0 <= 0.600ns}         -
+[10/11 20:40:45    149s] Leaf        0.150       3       0.138       0.009      0.129    0.147    {0 <= 0.090ns, 0 <= 0.120ns, 1 <= 0.135ns, 1 <= 0.142ns, 1 <= 0.150ns}         -
+[10/11 20:40:45    149s] Leaf        0.500       1       0.203       0.000      0.203    0.203    {1 <= 0.300ns, 0 <= 0.400ns, 0 <= 0.450ns, 0 <= 0.475ns, 0 <= 0.500ns}         -
+[10/11 20:40:45    149s] --------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock DAG library cell distribution:
+[10/11 20:40:45    149s] ====================================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] -----------------------------------------
+[10/11 20:40:45    149s] Name        Type      Inst     Inst Area 
+[10/11 20:40:45    149s]                       Count    (um^2)
+[10/11 20:40:45    149s] -----------------------------------------
+[10/11 20:40:45    149s] CLKBUFX8    buffer      3        62.845
+[10/11 20:40:45    149s] CLKBUFX4    buffer      1        11.426
+[10/11 20:40:45    149s] -----------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Please note that the following tables reflect only the defined clock trees, so the flop counts might not include all flops in your design.
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock Tree Summary:
+[10/11 20:40:45    149s] ===================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] ---------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Clock Tree  Clock  Bufs  Invs  Other  Max       Max     Max     Max          Standard   Wire   Gate   Clock Tree Root
+[10/11 20:40:45    149s] Name        Gates              Clock  Non-leaf  Leaf    Length  Source-sink  cell area  cap    cap    
+[10/11 20:40:45    149s]                                Cells  Fanout    Fanout  (um)    Resistance   (um^2)     (pF)   (pF)   
+[10/11 20:40:45    149s]                                                                 (Ohms)                                
+[10/11 20:40:45    149s] ---------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] core_clock    0     4     0      0       4        36    652.52    1289.55     74.272    0.449  0.243  clk
+[10/11 20:40:45    149s] ---------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock Sink Summary:
+[10/11 20:40:45    149s] ===================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] -------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Clock Tree  Explicit      Implicit      Explicit     Implicit     Explicit   Implicit   Posedge  Negedge  Memory  Enable  Non enable  Other
+[10/11 20:40:45    149s] Name        exclude pins  exclude pins  ignore pins  ignore pins  stop pins  stop pins  Flops    Flops    Clock   Latch   Latch       Sinks
+[10/11 20:40:45    149s]                                                                                                           Pins    Sinks   Sinks       
+[10/11 20:40:45    149s] -------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] core_clock       0             0             0            0           0          0        86        0       4       0         0         0
+[10/11 20:40:45    149s] -------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Summary across all clock trees:
+[10/11 20:40:45    149s] ===============================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] ------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Clock  Bufs  Invs  Other  Max       Average   Max     Average  Max      Max          Standard   Wire   Gate
+[10/11 20:40:45    149s] Gates              Clock  Non-leaf  Non-leaf  Leaf    Leaf     Length   Source-sink  cell area  cap    cap
+[10/11 20:40:45    149s]                    Cells  Fanout    Fanout    Fanout  Fanout   (um)     Resistance   (um^2)     (pF)   (pF)
+[10/11 20:40:45    149s]                                                                         (Ohms)                         
+[10/11 20:40:45    149s] ------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s]   0     4     0      0       4         4        36     22.5    652.520    128.955     74.272    0.449  0.243
+[10/11 20:40:45    149s] ------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock Sink Summary across all clock trees:
+[10/11 20:40:45    149s] ==========================================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] -------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Explicit      Implicit      Explicit     Implicit     Explicit   Implicit   Posedge  Negedge  Memory  Enable  Non enable  Other
+[10/11 20:40:45    149s] exclude pins  exclude pins  ignore pins  ignore pins  stop pins  stop pins  Flops    Flops    Clock   Latch   Latch       Sinks
+[10/11 20:40:45    149s]                                                                                               Pins    Sinks   Sinks       
+[10/11 20:40:45    149s] -------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s]      0             0             0            0           0          0        86        0       4       0         0         0
+[10/11 20:40:45    149s] -------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Physical metrics across all clock trees:
+[10/11 20:40:45    149s] ========================================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] -----------------------------------------------------------------------
+[10/11 20:40:45    149s] Metric                               Minimum  Average  Maximum  Std.dev
+[10/11 20:40:45    149s] -----------------------------------------------------------------------
+[10/11 20:40:45    149s] Source-sink routed net length (um)   278.830  437.290  652.520  153.819
+[10/11 20:40:45    149s] Source-sink manhattan distance (um)  251.160  411.568  652.280  154.505
+[10/11 20:40:45    149s] Source-sink resistance (Ohm)          87.387  105.210  128.955   15.710
+[10/11 20:40:45    149s] -----------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Transition distribution for half-corner tt_v1.8_25C_Nominal_25:both.late:
+[10/11 20:40:45    149s] =========================================================================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] --------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Net Type    Target    Count    Average    Std. Dev.    Min      Max      Distribution                                                              Over Target
+[10/11 20:40:45    149s] --------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Trunk       0.600       1       0.011       0.000      0.011    0.011    {1 <= 0.360ns, 0 <= 0.480ns, 0 <= 0.540ns, 0 <= 0.570ns, 0 <= 0.600ns}         -
+[10/11 20:40:45    149s] Leaf        0.150       3       0.138       0.009      0.129    0.147    {0 <= 0.090ns, 0 <= 0.120ns, 1 <= 0.135ns, 1 <= 0.142ns, 1 <= 0.150ns}         -
+[10/11 20:40:45    149s] Leaf        0.500       1       0.203       0.000      0.203    0.203    {1 <= 0.300ns, 0 <= 0.400ns, 0 <= 0.450ns, 0 <= 0.475ns, 0 <= 0.500ns}         -
+[10/11 20:40:45    149s] --------------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Count of violations across all clock trees:
+[10/11 20:40:45    149s] ===========================================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] ---------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Clock Tree  # Max capacitance  # Max resistance  # Max length  # Max fanout  # Slew
+[10/11 20:40:45    149s] Name        violations         violations        violations    violations    violations
+[10/11 20:40:45    149s] ---------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] core_clock          0                 0               0             0            0
+[10/11 20:40:45    149s] ---------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Total               0                 0               0             0            0
+[10/11 20:40:45    149s] ---------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Note the above table per clock tree is based on CCOpt clock tree view. The violations are counted across half corners.
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Found a total of 0 clock tree pins with max capacitance violations.
+[10/11 20:40:45    149s] Found a total of 0 clock tree nets with max resistance violations.
+[10/11 20:40:45    149s] Found a total of 0 clock tree nets with max length violations.
+[10/11 20:40:45    149s] Found a total of 0 clock tree nets with max fanout violations.
+[10/11 20:40:45    149s] Found a total of 0 clock tree pins with a slew violation.
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Clock Timing Summary:
+[10/11 20:40:45    149s] =====================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Target and measured clock slews (in ns):
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] --------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Clock tree  Timing Corner                      Worst Rising  Worst Falling  Worst Rising  Worst Falling  Leaf Slew    Leaf Slew  Trunk Slew   Trunk Slew
+[10/11 20:40:45    149s]                                                Leaf Slew     Leaf Slew      Trunk Slew    Trunk Slew     Target Type  Target     Target Type  Target
+[10/11 20:40:45    149s] --------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] core_clock  tt_v1.8_25C_Nominal_25:both.early     0.220          0.136         0.011          0.011      ignored          -      ignored          -
+[10/11 20:40:45    149s] core_clock  tt_v1.8_25C_Nominal_25:both.late      0.224          0.138         0.011          0.011      explicit      100.000   explicit      100.000
+[10/11 20:40:45    149s] --------------------------------------------------------------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] * - indicates that target was not met.
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] auto extracted - target was extracted from SDC.
+[10/11 20:40:45    149s] auto computed - target was computed when balancing trees.
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Total Transition Slacks Summary:
+[10/11 20:40:45    149s] ================================
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] -------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] Total       Total Leaf    Total        Total Leaf    Mean        Median      Std.Dev     Worst
+[10/11 20:40:45    149s] Overslew    Overslew      Underslew    Underslew     Overslew    Overslew    Overslew    Overslew
+[10/11 20:40:45    149s] -------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s]  0.000        0.000        -0.921        -0.332       0.000       0.000       0.000       0.000
+[10/11 20:40:45    149s] -------------------------------------------------------------------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Transition times measured in the half-corner tt_v1.8_25C_Nominal_25:both.late
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] Top Underslews:
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] -------------------------------------
+[10/11 20:40:45    149s] Driving node           Underslew (ns)
+[10/11 20:40:45    149s] -------------------------------------
+[10/11 20:40:45    149s] core_clock                 -0.588
+[10/11 20:40:45    149s] CTS_ccl_a_buf_00004        -0.296
+[10/11 20:40:45    149s] CTS_ccl_a_buf_00003        -0.021
+[10/11 20:40:45    149s] CTS_ccl_a_buf_00002        -0.012
+[10/11 20:40:45    149s] CTS_ccl_a_buf_00001        -0.003
+[10/11 20:40:45    149s] -------------------------------------
+[10/11 20:40:45    149s] 
+[10/11 20:40:45    149s] 
+[10/11 20:40:46    150s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:40:46    150s] UM:           9.49              9                                      report_clock_timing
+[10/11 20:40:54    158s] #@ Begin verbose flow_step report_power_innovus
+[10/11 20:40:54    158s] @@flow 2: report_power -no_wrap -out_file [file join [get_db flow_report_directory] [get_db flow_report_name] [get_db flow_report_prefix]power.all.rpt]
+[10/11 20:40:54    158s] env CDS_WORKAREA is set to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Power Net Detected:
+[10/11 20:40:54    158s]         Voltage	    Name
+[10/11 20:40:54    158s]              0V	    VSS
+[10/11 20:40:54    158s]            1.8V	    VDD
+[10/11 20:40:54    158s]              0V	    VSS
+[10/11 20:40:54    158s]            1.8V	    VDD
+[10/11 20:40:54    158s] Using Power View tt_v1.8_25C_Nominal_25_func
+[10/11 20:40:54    158s] .
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Power Analysis
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s]              0V	    VSS
+[10/11 20:40:54    158s]            1.8V	    VDD
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Processing Timing Library for Power Calculation
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3206.88MB/6237.93MB/3206.88MB)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Processing Power Net/Grid for Power Calculation
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3206.88MB/6237.93MB/3206.88MB)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Processing Timing Window Data for Power Calculation
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] core_clock(589.971MHz) CK: assigning clock core_clock to net clk
+[10/11 20:40:54    158s] Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3206.88MB/6237.93MB/3206.88MB)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Processing User Attributes
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3206.88MB/6237.93MB/3206.88MB)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Processing Signal Activity
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Starting Levelizing
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT)
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 10%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 20%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 30%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 40%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 50%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 60%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 70%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 80%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 90%
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Finished Levelizing
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Starting Activity Propagation
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT)
+[10/11 20:40:54    158s] ** INFO:  (VOLTUS_POWR-1356): No default input activity has been set. Defaulting to 0.2.
+[10/11 20:40:54    158s] Use 'set_default_switching_activity -input_activity' command to change the default activity value.
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 10%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 20%
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Finished Activity Propagation
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT)
+[10/11 20:40:54    158s] Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3207.13MB/6237.93MB/3207.13MB)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Power Computation
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s]       ----------------------------------------------------------
+[10/11 20:40:54    158s]       # of cell(s) missing both power/leakage table: 0
+[10/11 20:40:54    158s]       # of cell(s) missing power table: 1
+[10/11 20:40:54    158s]       # of cell(s) missing leakage table: 0
+[10/11 20:40:54    158s]       ----------------------------------------------------------
+[10/11 20:40:54    158s] CellName                                  Missing Table(s)
+[10/11 20:40:54    158s] TIEHI                                     internal power, 
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Starting Calculating power
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT)
+[10/11 20:40:54    158s]  ... Calculating switching power
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 10%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 20%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 30%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 40%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 50%
+[10/11 20:40:54    158s]  ... Calculating internal and leakage power
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 60%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 70%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 80%
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT): 90%
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Finished Calculating power
+[10/11 20:40:54    158s] 2025-Oct-11 20:40:54 (2025-Oct-12 00:40:54 GMT)
+[10/11 20:40:54    158s]       # of MSMV cell(s) missing power_level: 0
+[10/11 20:40:54    158s] Ended Power Computation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3207.89MB/6237.93MB/3207.89MB)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Processing User Attributes
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Processing set_power
+[10/11 20:40:54    158s] Ended Processing set_power: (cpu=0:00:00, real=0:00:00,
+[10/11 20:40:54    158s] mem(process/total/peak)=3207.89MB/6237.93MB/3207.89MB)
+[10/11 20:40:54    158s] Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3207.89MB/6237.93MB/3207.89MB)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=3207.89MB/6237.93MB/3207.89MB)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Begin Boundary Leakage Calculation
+[10/11 20:40:54    158s] Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+[10/11 20:40:54    158s] mem(process/total/peak)=3208.01MB/6237.93MB/3208.01MB)
+[10/11 20:40:54    158s] Begin Static Power Report Generation
+[10/11 20:40:54    158s] *
+
+
+
+[10/11 20:40:54    158s] Total Power
+[10/11 20:40:54    158s] -----------------------------------------------------------------------------------------
+[10/11 20:40:54    158s] Total Internal Power:       71.15897440 	   89.5512%
+[10/11 20:40:54    158s] *
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Total Switching Power:       8.26644832 	   10.4031%
+[10/11 20:40:54    158s] Total Leakage Power:         0.03631905 	    0.0457%
+[10/11 20:40:54    158s] Total Power
+[10/11 20:40:54    158s] -----------------------------------------------------------------------------------------
+[10/11 20:40:54    158s] Total Internal Power:       71.15897440 	   89.5512%
+[10/11 20:40:54    158s] Total Power:                79.46174176
+[10/11 20:40:54    158s] Total Switching Power:       8.26644832 	   10.4031%
+[10/11 20:40:54    158s] Total Leakage Power:         0.03631905 	    0.0457%
+[10/11 20:40:54    158s] -----------------------------------------------------------------------------------------
+[10/11 20:40:54    158s] Total Power:                79.46174176
+[10/11 20:40:54    158s] -----------------------------------------------------------------------------------------
+[10/11 20:40:54    158s] ** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+[10/11 20:40:54    158s] mem(process/total/peak)=3208.01MB/6237.93MB/3208.01MB)
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] 
+[10/11 20:40:54    158s] Output file is reports/postcts/power.all.rpt
+[10/11 20:40:54    158s] #@ End verbose flow_step report_power_innovus
+[10/11 20:40:55    159s] UM: Running power category ...
+[10/11 20:40:56    160s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:40:56    160s] UM:           9.83              9                                      report_power_innovus
+[10/11 20:41:04    168s] #@ Begin verbose flow_step report_finish
+[10/11 20:41:04    168s] #@ End verbose flow_step report_finish
+[10/11 20:41:06    170s]       flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+[10/11 20:41:06    170s] UM:           9.82              9                                      report_finish
+[10/11 20:41:15    179s] 
+[10/11 20:41:15    179s] Program version = 25.11-s102_1
+[10/11 20:41:15    179s] Working directory = /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design
+[10/11 20:41:15    179s] Databases directory = /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs
+[10/11 20:41:15    179s] Starting time = Oct 11, 2025 20:39:01
+[10/11 20:41:15    179s] Ending time = Oct 11, 2025 20:41:14
+[10/11 20:41:15    179s] 
+[10/11 20:41:15    179s] Run Flow Summary
+[10/11 20:41:15    179s] ---------------------
+[10/11 20:41:15    179s] 
+[10/11 20:41:15    179s] Steps run:  report_start init_innovus.init_innovus_yaml init_innovus.init_innovus_user report_check_design report_area_innovus report_early_summary_innovus report_early_paths report_late_summary_innovus report_late_paths report_clock_timing report_power_innovus report_finish
+[10/11 20:41:15    179s] 
+[10/11 20:41:15    179s] Step status:
+[10/11 20:41:15    179s]      report_start                           success
+[10/11 20:41:15    179s]      init_innovus.init_innovus_yaml         success
+[10/11 20:41:15    179s]      init_innovus.init_innovus_user         success
+[10/11 20:41:15    179s]      report_check_design                    success
+[10/11 20:41:15    179s]      report_area_innovus                    success
+[10/11 20:41:15    179s]      report_early_summary_innovus           success
+[10/11 20:41:15    179s]      report_early_paths                     success
+[10/11 20:41:15    179s]      report_late_summary_innovus            success
+[10/11 20:41:15    179s]      report_late_paths                      success
+[10/11 20:41:15    179s]      report_clock_timing                    success
+[10/11 20:41:15    179s]      report_power_innovus                   success
+[10/11 20:41:15    179s]      report_finish                          success
+[10/11 20:41:15    179s] 
+[10/11 20:41:15    179s]  ---------------------------------------------------------------------------------------------------- 
+[10/11 20:41:15    179s] | Snapshot    | flow.cputime (s) | flow.realtime (s) | timing.setup.tns (ns) | timing.setup.wns (ns) |
+[10/11 20:41:15    179s] |-------------+------------------+-------------------+-----------------------+-----------------------|
+[10/11 20:41:15    179s] | syn_generic | 0:02:32          | 0:02:47           |                    -0 |                -0.019 |
+[10/11 20:41:15    179s] | syn_map     | 0:01:46          | 0:01:53           |                     0 |                 0.041 |
+[10/11 20:41:15    179s] | syn_opt     | 0:01:36          | 0:01:45           |                     0 |                 0.003 |
+[10/11 20:41:15    179s] | floorplan   | 0:04:17          | 0:04:23           |                       |                       |
+[10/11 20:41:15    179s] | prects      | 0:04:03          | 0:05:07           |                     0 |                 0.007 |
+[10/11 20:41:15    179s] | cts         | 0:02:47          | 0:03:36           |                     0 |                 0.010 |
+[10/11 20:41:15    179s] | postcts     | 0:03:12          | 0:03:26           |                     0 |                 0.004 |
+[10/11 20:41:15    179s]  ---------------------------------------------------------------------------------------------------- 
+[10/11 20:41:15    179s] 
+[10/11 20:41:15    179s] *** Summary of all messages that are not suppressed in this session:
+[10/11 20:41:15    179s] Severity  ID               Count  Summary                                  
+[10/11 20:41:15    179s] WARNING   IMPLF-200           60  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[10/11 20:41:15    179s] WARNING   IMPLF-201           64  Pin '%s' in macro '%s' has no ANTENNADIF...
+[10/11 20:41:15    179s] WARNING   IMPFP-10013          2  Halo should be created around block %s a...
+[10/11 20:41:15    179s] ERROR     IMPFP-10000          1  Macro-Macro overlap between %s and %s.   
+[10/11 20:41:15    179s] ERROR     IMPFP-10030          1  Fixed macro %s is overlapping with other...
+[10/11 20:41:15    179s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[10/11 20:41:15    179s] ERROR     IMPFP-10119          2  %s has been chosen to fit to %s but it's...
+[10/11 20:41:15    179s] WARNING   IMPDBTCL-321        15  The attribute '%s' still works but will ...
+[10/11 20:41:15    179s] WARNING   IMPDB-6501           3  "set_db design_process_node" will be obs...
+[10/11 20:41:15    179s] WARNING   IMPESI-3505          1  set_db delaycal_eng_%s (default=%s) will...
+[10/11 20:41:15    179s] WARNING   IMPSP-362            1  Site '%s' has %s std.Cell height, so ign...
+[10/11 20:41:15    179s] ERROR     CHKPLC-11            1  Macro cell <%s> should have a fully cove...
+[10/11 20:41:15    179s] WARNING   IMPOPT-2908          1  Maximum transition %.3f is too small com...
+[10/11 20:41:15    179s] WARNING   CHKCTS-16            2  Preferred routing layers for route_type ...
+[10/11 20:41:15    179s] WARNING   CHKCTS-4             1  An auto generated scaled skew target of ...
+[10/11 20:41:15    179s] WARNING   CHKCTS-5             1  CTS skew target must be set to a numeric...
+[10/11 20:41:15    179s] ERROR     CHKCTS-24            1  Insufficient number of clock gating cell...
+[10/11 20:41:15    179s] WARNING   CHKCTS-10            1  Route type(s) %s used for trunk or top c...
+[10/11 20:41:15    179s] WARNING   CHKCTS-60            2  CTS maximum transition target %s is too ...
+[10/11 20:41:15    179s] ERROR     IMPOAX-124           2  OpenAccess (OA) shared library installat...
+[10/11 20:41:15    179s] ERROR     IMPOAX-332           2  Failed to initialize OpenAccess (OA) dat...
+[10/11 20:41:15    179s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[10/11 20:41:15    179s] WARNING   CHKTIM-4           152   Clock pin %s of instance %s has no cloc...
+[10/11 20:41:15    179s] WARNING   TCLCMD-1469          2  No timing paths found matching the speci...
+[10/11 20:41:15    179s] *** Message Summary: 313 warning(s), 10 error(s)
+[10/11 20:41:15    179s] 
+[10/11 20:41:15    179s] 
+[10/11 20:41:15    179s] *** Memory Usage v#1 (Current mem = 3138.719M, initial mem = 930.488M) ***
+[10/11 20:41:15    179s] --- Ending "Innovus" (totcpu=0:03:00, real=0:03:12, mem=3138.7M) ---

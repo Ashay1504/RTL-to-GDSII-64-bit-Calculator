@@ -1,0 +1,43 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Sun Oct 12 01:44:47 2025                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v25.11-s102_1 (64bit) 08/27/2025 13:03 (Linux 4.18.0-305.el8.x86_64)
+#@(#)CDS: NanoRoute 25.11-s102_1 NR250730-0928/25_11-UB (database version 18.20.674) {superthreading v2.20}
+#@(#)CDS: AAE 25.11-s028 (64bit) 08/27/2025 (Linux 4.18.0-305.el8.x86_64)
+#@(#)CDS: CTE 25.11-s034_1 () Aug 18 2025 08:55:47 ( )
+#@(#)CDS: SYNTECH 25.11-s013_1 () Jul 30 2025 05:18:51 ( )
+#@(#)CDS: CPE v25.11-s029
+#@(#)CDS: IQuantus/TQuantus 24.1.0-s290 (64bit) Sun Jul 20 21:40:56 PDT 2025 (Linux 4.18.0-305.el8.x86_64)
+
+pwd /nethome/user/Physical-Design-Onboarding-Project/RTL2GDS/design
+read_db dbs/postroute.enc_8
+place_inst top_lvl/sram_A {115.12800 85.17900} R0 -fixed
+gui_select -point {59.88100 94.01900}
+place_inst top_lvl/sram_A {145.12800 85.17900} R0 -fixed
+place_inst top_lvl/sram_A {345.12800 385.17900} R0 -fixed
+place_inst top_lvl/sram_A {745.12800 785.17900} R0 -fixed
+place_inst top_lvl/sram_A {20.0 20.0} R0 -fixed
+place_inst top_lvl/sram_B {20.0 380.416} R0 -fixed
+check_drc
+place_inst top_lvl/sram_B {20.0 680.416} R0 -fixed
+check_drc
+place_inst top_lvl/sram_B {420.0 680.416} R0 -fixed
+check_drc
+place_inst top_lvl/sram_B {320.0 680.416} R0 -fixed
+check_drc
+place_inst top_lvl/sram_A {20.0 680.416} R0 -fixed
+check_drc
+place_inst top_lvl/sram_A {20.0 20} R0 -fixed
+place_inst top_lvl/sram_B {20.0 680.416} R0 -fixed
+check_Drc
+check_drc
+place_inst top_lvl/sram_A {420.0 420} R0 -fixed
+place_inst top_lvl/sram_B {420.0 840} R0 -fixed
+check_drc
+place_inst top_lvl/sram_A {20.0 20} R0 -fixed
+place_inst top_lvl/sram_B {20.0 680.416} R0 -fixed
+check_drc

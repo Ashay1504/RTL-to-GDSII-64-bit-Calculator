@@ -1,0 +1,2968 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v25.11-s102_1, built Wed Aug 27 13:03:08 PDT 2025
+Options:	-stylus 
+Date:		Sat Oct 11 12:45:31 2025
+Host:		ece-rschsrv.ece.gatech.edu (x86_64 w/Linux 4.18.0-553.69.1.el8_10.x86_64) (22cores*88cpus*Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz 56320KB)
+OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+
+License:
+		[12:45:31.185729] Configured Lic search path (25.01-s002): 5280@ece-winlic.ece.gatech.edu
+
+		invs	Innovus Implementation System	25.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+**ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+Type 'man IMPOAX-124' for more detail.
+**ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+Type 'man IMPOAX-332' for more detail.
+INFO: OA features are disabled in this session.
+
+
+Create and set the environment variable TMPDIR to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/innovus_temp_1128978_a1382a52-969c-4ee9-8149-509d9de251d5_ece-rschsrv.ece.gatech.edu_akumar933_BJT5ut.
+
+Change the soft stacksize limit to 0.2%RAM (515 mbytes). Set global soft_stack_size_limit to change the value.
+[INFO] Loading Pegasus 24.13 fill procedures
+Info: Process UID = 1128978 / a1382a52-969c-4ee9-8149-509d9de251d5 / asSs7bpOhE
+
+**INFO:  MMMC transition support version v31-84 
+
+@innovus 1> pwd /nethome/user/Physical-Design-Onboarding-Project/RTL2GDS/design
+wrong # args: should be "pwd"
+wrong # args: should be "pwd"
+@innovus 2> read_db dbs/postroute.enc_2
+#% Begin load design ... (date=10/11 12:47:09, mem=2005.6M)
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+AAE_INFO: switching set_db delaycal_enable_si from false to true ...
+AAE_INFO: The setting is changed from false to true in set_db delaycal_enable_si
+**WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+Loading design 'top_lvl' saved by 'Innovus' '25.11-s102_1' on 'Sat Oct 11 01:25:07 2025'.
+**ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+Type 'man IMPOAX-124' for more detail.
+**ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+Type 'man IMPOAX-332' for more detail.
+Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/cadence_sky130/sky130_scl_9T_0.0.5/lib/sky130_tt_1.8_25_nldm.lib' ...
+Read 109 cells in library 'sky130_tt_1.8_25' 
+Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/sram_sky130/lib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib' ...
+Read 1 cells in library 'sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib' 
+ff_v1.98_0C tt_v1.8_25C ss_v1.62_125C
+Nominal_25C
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/libs/lef/sky130_scl_9T.tlef ...
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/libs/lef/sky130_scl_9T.lef ...
+Set DBUPerIGU to M2 pitch 460.
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/libs/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef ...
+**WARN: (IMPLF-200):	Pin 'din0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPLF-201):	Pin 'dout0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/viewDefinition.tcl
+% Begin Load netlist data ... (date=10/11 12:47:12, mem=2028.9M)
+*** Begin netlist parsing (mem=2028.9M) ***
+Created 110 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.v.bin'
+
+*** Memory Usage v#1 (Current mem = 2036.133M, initial mem = 918.660M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2036.1M) ***
+% End Load netlist data ... (date=10/11 12:47:12, total cpu=0:00:00.1, real=0:00:01.0, peak res=2036.6M, current mem=2036.6M)
+Top level cell is top_lvl.
+Hooked 110 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell top_lvl ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 119 modules.
+** info: there are 897 stdCell insts.
+** info: there are 897 stdCell insts with at least one signal pin.
+** info: there are 2 macros.
+
+*** Memory Usage v#1 (Current mem = 2074.918M, initial mem = 918.660M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+Loading preference file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/gui.pref.tcl ...
+**WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+Change floorplan default-technical-site to 'CoreSite'.
+*Info: initialize multi-corner CTS.
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.fp.gz (mem = 2408.0M).
+% Begin Load floorplan data ... (date=10/11 12:47:16, mem=2408.6M)
+*info: reset 1353 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 1025800 1301800)
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+ ... processed partition successfully.
+Reading binary special route file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.fp.spr.gz (Created by Innovus v25.11-s102_1 on Sat Oct 11 01:25:03 2025, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2410.3M, current mem=2410.3M)
+There are 5 nets with weight being set
+There are 5 nets with bottomPreferredRoutingLayer being set
+There are 19 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Delete all existing relative floorplan constraints.
+% End Load floorplan data ... (date=10/11 12:47:16, total cpu=0:00:00.1, real=0:00:00.0, peak res=2411.0M, current mem=2411.0M)
+% Begin Load SymbolTable ... (date=10/11 12:47:16, mem=2411.0M)
+Reading congestion map file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.route.congmap.gz ...
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=10/11 12:47:17, total cpu=0:00:00.1, real=0:00:01.0, peak res=2413.5M, current mem=2413.5M)
+Loading place ...
+% Begin Load placement data ... (date=10/11 12:47:17, mem=2413.5M)
+Reading placement file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v25.11-s102_1 on Sat Oct 11 01:25:05 2025, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2414.9M) ***
+Total net length = 1.009e+05 (3.598e+04 6.487e+04) (ext = 2.526e+04)
+% End Load placement data ... (date=10/11 12:47:17, total cpu=0:00:00.1, real=0:00:00.0, peak res=2415.2M, current mem=2414.8M)
+Reading PG file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.pg.gz, version#2, (Created by Innovus v25.11-s102_1 on       Sat Oct 11 01:25:03 2025)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:01.0 mem=2415.1M) ***
+% Begin Load routing data ... (date=10/11 12:47:18, mem=2415.2M)
+Reading routing file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.route.gz.
+Reading Innovus routing data (Created by Innovus v25.11-s102_1 on Sat Oct 11 01:25:05 2025 Format: 23.1) ...
+*** Total 1335 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2416.5M) ***
+% End Load routing data ... (date=10/11 12:47:18, total cpu=0:00:00.1, real=0:00:00.0, peak res=2416.5M, current mem=2415.5M)
+Loading Drc markers ...
+... 390 markers are loaded ...
+... 354 geometry drc markers are loaded ...
+... 36 antenna drc markers are loaded ...
+TAT_INFO: ::restoreCongMap REAL = 1 : CPU = 0 : MEM = 0.
+Reading property file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2419.1M) ***
+Reading dirtyarea snapshot file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.db.da.gz (Create by Innovus v25.11-s102_1 on Sat Oct 11 01:25:06 2025, version: 8).
+ff_v1.98_0C_Nominal_25 tt_v1.8_25C_Nominal_25 ss_v1.62_125C_Nominal_25
+Change floorplan default-technical-site to 'CoreSite'.
+Extraction setup Started for TopCell top_lvl 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Loading preRoute extracted patterns from file '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl.techData.gz' ...
+Completed (cpu: 0:00:00.3 real: 0:00:00.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: tt_v1.8_25C_Nominal_25_func
+    RC-Corner Name        : Nominal_25C
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/libs/mmmc/Nominal_25C/qrcTechFile'
+Initializing multi-corner resistance tables ...
+Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=10/11 12:47:20, mem=2439.1M)
+source /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/top_lvl_power_constraints.tcl
+'set_default_switching_activity' finished successfully.
+% End Load power constraints ... (date=10/11 12:47:20, total cpu=0:00:00.1, real=0:00:00.0, peak res=2460.9M, current mem=2460.9M)
+ff_v1.98_0C_Nominal_25 tt_v1.8_25C_Nominal_25 ss_v1.62_125C_Nominal_25
+% Begin load AAE data ... (date=10/11 12:47:20, mem=2477.9M)
+**WARN: (IMPESI-3505):	set_db delaycal_eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+AAE DB initialization (MEM=2496.121094 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End load AAE data ... (date=10/11 12:47:20, total cpu=0:00:00.6, real=0:00:00.0, peak res=2496.5M, current mem=2496.5M)
+Restoring CCOpt config...
+  Extracting original clock gating for core_clock...
+    clock_tree core_clock contains 90 sinks and 0 clock gates.
+  Extracting original clock gating for core_clock done.
+  The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+  The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+timing_aocv_enable_gba_combine_launch_capture
+timing_enable_backward_compatible_latch_thru_mt_mode
+timing_enable_separate_device_slew_effect_sensitivities
+#% End load design ... (date=10/11 12:47:21, total cpu=0:00:09.0, real=0:00:12.0, peak res=2508.2M, current mem=2500.7M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200           60  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-201           64  Pin '%s' in macro '%s' has no ANTENNADIF...
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   IMPDBTCL-321        15  The attribute '%s' still works but will ...
+WARNING   IMPDB-6501           2  "set_db design_process_node" will be obs...
+WARNING   IMPESI-3505          1  set_db delaycal_eng_%s (default=%s) will...
+ERROR     IMPOAX-124           1  OpenAccess (OA) shared library installat...
+ERROR     IMPOAX-332           1  Failed to initialize OpenAccess (OA) dat...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+*** Message Summary: 148 warning(s), 2 error(s)
+
+0
+@innovus 3> check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 2724.3) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+
+  Verification Complete : 177 Viols.
+
+ Violation Summary By Layer and Type:
+
+	          Short   MetSpc   CShort   Totals
+	met4         98       63        0      161
+	via4          0        0        8        8
+	met5          8        0        0        8
+	Totals      106       63        8      177
+
+ *** End Verify DRC (CPU TIME: 0:00:00.5  ELAPSED TIME: 0:00:01.0  MEM: 3.2M) ***
+
+1
+@innovus 4> delete routes -regular_wire_with_drc
+ambiguous command name "delete": delete_all_cell_padding delete_all_density_area delete_all_floorplan_objs delete_all_partition_cuts delete_all_partition_feedthrus delete_all_power_preroutes delete_all_scan_cells delete_all_signal_preroutes delete_analysis_view delete_area_io_fillers delete_assigns delete_base_cell_edge_type delete_black_boxes delete_buffer delete_buffer_trees delete_bump_connect_target_constraints delete_bump_grid delete_bumps delete_bus_guides delete_bus_net delete_bus_sink_group delete_cell_edge_spacing delete_cell_obs delete_cell_padding delete_cell_stack_area delete_cell_stack_group delete_cell_virtual_align delete_clock_tree_drivers delete_clock_tree_source_group delete_clock_tree_spec delete_clock_trees delete_dangling_ports delete_decaps delete_drc_markers delete_empty_hinsts delete_exclude_net_attribute delete_exclusive_groups delete_feedthru_buffer delete_filler delete_fillet delete_flexible_htrees delete_floating_constants delete_floating_nets delete_flow_config delete_gate_array_filler_group delete_global_net_connections delete_hinst delete_hpin delete_inst delete_inst_padding delete_inst_space_group delete_integration_route_constraints delete_io_fillers delete_io_insts delete_io_row_fillers delete_markers delete_metric delete_metric_header delete_metric_page delete_metric_run delete_metric_table delete_metric_table_heading delete_mim_cap delete_mimcap_fill delete_net_group delete_nets delete_nets_from_net_group delete_notch_fill delete_obj delete_partition_cuts delete_partitions delete_path_category delete_pg_keep_out delete_pg_pins delete_pin_blockages delete_pin_from_pin_group delete_pin_groups delete_pin_guides delete_pipeline_net_group delete_place_halo delete_power_intent delete_power_switches delete_relative_floorplan delete_route_blockages delete_route_halos delete_routes delete_row delete_scan_cell delete_scan_chain delete_scan_chain_partition delete_scan_groups delete_sdp_rows_blockages delete_secondary_pg_net delete_selected_from_floorplan delete_shields delete_skew_groups delete_spare_module delete_thru_substrate_insts delete_tieoffs delete_tracks delete_tsv delete_uninstantiated_modules delete_workspace
+ambiguous command name "delete": delete_all_cell_padding delete_all_density_area delete_all_floorplan_objs delete_all_partition_cuts delete_all_partition_feedthrus delete_all_power_preroutes delete_all_scan_cells delete_all_signal_preroutes delete_analysis_view delete_area_io_fillers delete_assigns delete_base_cell_edge_type delete_black_boxes delete_buffer delete_buffer_trees delete_bump_connect_target_constraints delete_bump_grid delete_bumps delete_bus_guides delete_bus_net delete_bus_sink_group delete_cell_edge_spacing delete_cell_obs delete_cell_padding delete_cell_stack_area delete_cell_stack_group delete_cell_virtual_align delete_clock_tree_drivers delete_clock_tree_source_group delete_clock_tree_spec delete_clock_trees delete_dangling_ports delete_decaps delete_drc_markers delete_empty_hinsts delete_exclude_net_attribute delete_exclusive_groups delete_feedthru_buffer delete_filler delete_fillet delete_flexible_htrees delete_floating_constants delete_floating_nets delete_flow_config delete_gate_array_filler_group delete_global_net_connections delete_hinst delete_hpin delete_inst delete_inst_padding delete_inst_space_group delete_integration_route_constraints delete_io_fillers delete_io_insts delete_io_row_fillers delete_markers delete_metric delete_metric_header delete_metric_page delete_metric_run delete_metric_table delete_metric_table_heading delete_mim_cap delete_mimcap_fill delete_net_group delete_nets delete_nets_from_net_group delete_notch_fill delete_obj delete_partition_cuts delete_partitions delete_path_category delete_pg_keep_out delete_pg_pins delete_pin_blockages delete_pin_from_pin_group delete_pin_groups delete_pin_guides delete_pipeline_net_group delete_place_halo delete_power_intent delete_power_switches delete_relative_floorplan delete_route_blockages delete_route_halos delete_routes delete_row delete_scan_cell delete_scan_chain delete_scan_chain_partition delete_scan_groups delete_sdp_rows_blockages delete_secondary_pg_net delete_selected_from_floorplan delete_shields delete_skew_groups delete_spare_module delete_thru_substrate_insts delete_tieoffs delete_tracks delete_tsv delete_uninstantiated_modules delete_workspace
+@innovus 5> delete_routes -regular_wire_with_drc
+@innovus 6> route_design
+#% Begin route_design (date=10/11 12:49:12, mem=2730.3M)
+#route_design: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2730.31 (MB), peak = 2733.92 (MB)
+AAE_INFO: Pre Route call back at the beginning of routeDesign
+#**INFO: setDesignMode -flowEffort standard
+#**INFO: setDesignMode -powerEffort none
+**INFO: User settings:
+delaycal_enable_high_fanout                                                         true
+delaycal_enable_ideal_seq_async_pins                                                false
+delaycal_enable_si                                                                  true
+delaycal_eng_enablepreplacedflow                                                    false
+delaycal_ignore_net_load                                                            false
+delaycal_socv_accuracy_mode                                                         low
+setAnalysisMode -monteCarlo                                                         false
+setDelayCalMode -enable_hier_save_restore_flow                                      false
+setDelayCalMode -engine                                                             aae
+design_bottom_routing_layer                                                         met1
+design_flow_effort                                                                  standard
+design_power_effort                                                                 none
+design_process_node                                                                 130
+design_top_routing_layer                                                            met5
+extract_rc_assume_metal_fill                                                        0.0
+extract_rc_coupled                                                                  true
+extract_rc_coupling_cap_threshold                                                   0.4
+extract_rc_engine                                                                   post_route
+extract_rc_net_count_in_memory                                                      100000
+extract_rc_post_route_no_clean_rcdb                                                 true
+extract_rc_pre_place_site_size                                                      4.6
+extract_rc_pre_place_wire_length_slope                                              1.9
+extract_rc_pre_place_wire_length_y0                                                 2.0
+extract_rc_relative_cap_threshold                                                   1.0
+extract_rc_shrink_factor                                                            1.0
+extract_rc_total_cap_threshold                                                      0.0
+extract_design_signature                                                            80136074
+extract_rc_model_file                                                               /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/libs/misc/rc_model.bin
+route_detail_antenna_factor                                                         1.0
+route_detail_post_route_spread_wire                                                 auto
+route_detail_use_lef_pin_taper_rule                                                 true
+route_detail_use_min_spacing_for_blockage                                           auto
+route_exp_design_mode_bottom_routing_layer                                          1
+route_exp_design_mode_top_routing_layer                                             5
+route_exp_import_backside_layer_on_frontside                                        true
+route_extract_third_party_compatible                                                false
+route_global_exp_timing_driven_std_delay                                            37.6
+route_global_exp_timing_driven_use_tif_timing_engine_for_import_design              false
+route_re_insert_filler_cell_list                                                    {FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64}
+route_re_insert_filler_cell_list_from_file                                          false
+route_route_side                                                                    front
+route_strict_honor_route_rule                                                       false
+route_with_si_post_route_fix                                                        false
+setNanoRouteMode -drouteStartIteration                                              0
+setNanoRouteMode -timingEngine                                                      .timing_file_2978393_9b899925-3e44-4f1b-92eb-230d00572c8e.tif.gz
+setActiveLogicViewMode -keepHighFanoutCriticalInsts                                 false
+getAnalysisMode -monteCarlo                                                         false
+getDelayCalMode -enable_hier_save_restore_flow                                      false
+getDelayCalMode -engine                                                             aae
+getImportMode -config                                                               true
+getHierMode -disableArt                                                             false
+getHierMode -reportPostRouteArtTiming                                               false
+get_power_analysis_mode -honor_net_activity_for_tcf                                 false
+get_power_analysis_mode -honor_sublevel_activity                                    true
+getNanoRouteMode -drouteStartIteration                                              0
+getNanoRouteMode -timingEngine                                                      .timing_file_2978393_9b899925-3e44-4f1b-92eb-230d00572c8e.tif.gz
+getAnalysisMode -monteCarlo                                                         false
+#**INFO: multi-cut via swapping will be performed after routing.
+#**INFO: All auto set options tuned by route_design will be restored to their original settings on command completion.
+**WARN: (IMPSP-362):	Site 'CoreSite' has one std.Cell height, so ignoring its X-symmetry.
+Type 'man IMPSP-362' for more detail.
+Begin checking placement ... (start mem=2730.5M, init mem=2742.1M)
+Overlapping with other instance:    2
+*info: Placed = 10706          (Fixed = 6)
+*info: Unplaced = 0           
+Placement Density:100.00%(914140/914140)
+Placement Density (including fixed std cells):100.00%(914140/914140)
+Finished check_place (total: cpu=0:00:00.2, real=0:00:00.0; vio checks: cpu=0:00:00.1, real=0:00:00.0; mem=2744.5M)
+#WARNING (NRIG-77) Found placement violations. Please investigate and correct before routing. Routing with placement violations can cause long runtime and may be irresolvable.
+#Use route_design -placement_check to stop on violations. Use route_design -no_placement_check to skip the check.
+#WARNING (NRIG-87) Timing file ".timing_file_2978393_9b899925-3e44-4f1b-92eb-230d00572c8e.tif.gz" not found, resetting timing engine to default for this session.
+
+changeUseClockNetStatus Option :  -ignoreSkipRoutingNets -noFixedNetWires 
+*** Changed status on (0) nets in Clock.
+*** End changeUseClockNetStatus (cpu=0:00:00.0, real=0:00:00.0, mem=2745.3M) ***
+#Start route 5 clock and analog nets...
+
+route_global_detail
+
+#Start route_global_detail on Sat Oct 11 12:49:12 2025
+#
+Initializing multi-corner resistance tables ...
+#NanoRoute Version 25.11-s102_1 NR250730-0928/25_11-UB
+#Skip comparing routing design signature in db-snapshot flow
+#Total number of trivial nets (e.g. < 2 pins) = 323 (skipped).
+#Total number of nets with skipped attribute = 1025 (skipped).
+#Total number of routable nets = 5.
+#Total number of nets in the design = 1353.
+#5 routable nets have routed wires.
+#1025 skipped nets have only detail routed wires.
+#5 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#No nets have been global routed.
+#Start routing data preparation on Sat Oct 11 12:49:12 2025
+#
+#WARNING (NRDB-2040) Rule LEF_DEFAULT doesn't specify any vias that satisfy all of the area rules for layer met3 
+#Rebuild pin access data for design.
+#WARNING (NRDB-1028) Some option affecting pin access calculation is set by the user. Pin access is to be recalculated. This incurs runtime.
+#Initial pin access analysis.
+#Detail pin access analysis.
+#Done pin access analysis.
+# met1         H   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met2         V   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met3         H   Track-Pitch = 0.6100    Line-2-Via Pitch = 0.6100
+# met4         V   Track-Pitch = 0.6150    Line-2-Via Pitch = 0.6150
+# met5         H   Track-Pitch = 3.6600    Line-2-Via Pitch = 3.2000
+#Bottom routing layer index=1(met1), bottom routing layer for shielding=1(met1), bottom shield layer=1(met1) top shield layer=5(met5)
+#shield_bottom_stripe_layer=1(met1), shield_top_stripe_layer=5(met5)
+#pin_access_rlayer=2(met2) num_routing_layer=5 top_routing_layer=5 top_ripin_layer=5
+#shield_top_dpt_rlayer=-1 top_rlayer=5 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2759.54 (MB), peak = 2789.93 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer met3's pitch = 0.6150.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2770.62 (MB), peak = 2789.93 (MB)
+#
+#Finished routing data preparation on Sat Oct 11 12:49:13 2025
+#
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 22.22 (MB)
+#Total memory = 2770.62 (MB)
+#Peak memory = 2789.93 (MB)
+#
+#
+#Start global routing on Sat Oct 11 12:49:13 2025
+#
+#
+#Start global routing initialization on Sat Oct 11 12:49:13 2025
+#
+#WARNING (NRGR-22) Design is already detail routed.
+#Routing data preparation, pin analysis, global routing and track assignment statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 22.29 (MB)
+#Total memory = 2770.70 (MB)
+#Peak memory = 2789.93 (MB)
+#
+#Start Detail Routing..
+#start initial detail routing ...
+# ECO: 9.66% of the total area was rechecked for DRC, and 0.00% required routing.
+#   number of violations = 0
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 2782.03 (MB), peak = 2846.18 (MB)
+#Complete Detail Routing.
+#Total number of nets with non-default rule or having extra spacing = 5
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |          4|   94|
+#  met2 ( 2V) |        106|   85|
+#  met3 ( 3H) |       1260|   66|
+#  met4 ( 4V) |       1313|    6|
+#  met5 ( 5H) |          9|    0|
+#-------------+-----------+-----+
+#  Total      |       2693|  251|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 2178 um.
+#Total number of DRC violations = 0
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 11.40 (MB)
+#Total memory = 2782.09 (MB)
+#Peak memory = 2846.18 (MB)
+#route_detail Statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 11.40 (MB)
+#Total memory = 2782.09 (MB)
+#Peak memory = 2846.18 (MB)
+#
+#route_global_detail statistics:
+#Cpu time = 00:00:02
+#Elapsed time = 00:00:02
+#Increased memory = 29.25 (MB)
+#Total memory = 2775.12 (MB)
+#Peak memory = 2846.18 (MB)
+#Number of warnings = 3
+#Total number of warnings = 5
+#Number of fails = 0
+#Total number of fails = 0
+#Complete route_global_detail on Sat Oct 11 12:49:14 2025
+#
+#**INFO: auto set of droutePostRouteSwapVia to multiCut
+
+route_global_detail
+
+#Start route_global_detail on Sat Oct 11 12:49:14 2025
+#
+#Warning: design is detail-routed. Trial route is skipped!
+Initializing multi-corner resistance tables ...
+#NanoRoute Version 25.11-s102_1 NR250730-0928/25_11-UB
+#Total number of trivial nets (e.g. < 2 pins) = 323 (skipped).
+#Total number of routable nets = 1030.
+#Total number of nets in the design = 1353.
+#149 routable nets do not have any wires.
+#881 routable nets have routed wires.
+#149 nets will be global routed.
+#14 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#Start routing data preparation on Sat Oct 11 12:49:14 2025
+#
+#Initial pin access analysis.
+#Detail pin access analysis.
+#Done pin access analysis.
+# met1         H   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met2         V   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met3         H   Track-Pitch = 0.6100    Line-2-Via Pitch = 0.6100
+# met4         V   Track-Pitch = 0.6150    Line-2-Via Pitch = 0.6150
+# met5         H   Track-Pitch = 3.6600    Line-2-Via Pitch = 3.2000
+#Bottom routing layer index=1(met1), bottom routing layer for shielding=1(met1), bottom shield layer=1(met1) top shield layer=5(met5)
+#shield_bottom_stripe_layer=1(met1), shield_top_stripe_layer=5(met5)
+#pin_access_rlayer=2(met2) num_routing_layer=5 top_routing_layer=5 top_ripin_layer=5
+#shield_top_dpt_rlayer=-1 top_rlayer=5 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2782.85 (MB), peak = 2846.18 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer met3's pitch = 0.6150.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2792.64 (MB), peak = 2846.18 (MB)
+#
+#Finished routing data preparation on Sat Oct 11 12:49:14 2025
+#
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 17.70 (MB)
+#Total memory = 2792.64 (MB)
+#Peak memory = 2846.18 (MB)
+#
+#
+#Start global routing on Sat Oct 11 12:49:14 2025
+#
+#
+#Start global routing initialization on Sat Oct 11 12:49:14 2025
+#
+#Number of eco nets is 0
+#
+#Start global routing data preparation on Sat Oct 11 12:49:14 2025
+#
+#Start routing resource analysis on Sat Oct 11 12:49:14 2025
+#
+#Routing resource analysis is done on Sat Oct 11 12:49:14 2025
+#
+#  Resource Analysis:
+#
+#               Routing  #Avail      #Track     #Total     %Gcell
+#  Layer      Direction   Track     Blocked      Gcell    Blocked
+#  --------------------------------------------------------------
+#  met1           H        1921         908       15651    21.70%
+#  met2           V        1459         770       15651    20.99%
+#  met3           H        1496         620       15651    20.85%
+#  met4           V        1085         582       15651    20.99%
+#  met5           H         230         125       15651    11.79%
+#  --------------------------------------------------------------
+#  Total                   6192      33.20%       78255    19.26%
+#
+#  14 nets (1.03%) with 1 preferred extra spacing.
+#
+#
+#
+#Global routing data preparation is done on Sat Oct 11 12:49:14 2025
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2794.23 (MB), peak = 2846.18 (MB)
+#
+#
+#Global routing initialization is done on Sat Oct 11 12:49:14 2025
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2794.23 (MB), peak = 2846.18 (MB)
+#
+#start global routing iteration 1...
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 2799.39 (MB), peak = 2846.18 (MB)
+#
+#start global routing iteration 2...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2799.39 (MB), peak = 2846.18 (MB)
+#
+#
+#Total number of trivial nets (e.g. < 2 pins) = 323 (skipped).
+#Total number of routable nets = 1030.
+#Total number of nets in the design = 1353.
+#
+#1030 routable nets have routed wires.
+#14 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#
+#Routed nets constraints summary:
+#-----------------------------
+#        Rules   Unconstrained  
+#-----------------------------
+#      Default             149  
+#-----------------------------
+#        Total             149  
+#-----------------------------
+#
+#Routing constraints summary of the whole design:
+#------------------------------------------------
+#        Rules   Pref Extra Space   Unconstrained  
+#------------------------------------------------
+#      Default                 14            1016  
+#------------------------------------------------
+#        Total                 14            1016  
+#------------------------------------------------
+#
+#
+#  Congestion Analysis: (blocked Gcells are excluded)
+#
+#                 OverCon          
+#                  #Gcell    %Gcell
+#     Layer           (1)   OverCon  Flow/Cap
+#  ----------------------------------------------
+#  met1          0(0.00%)   (0.00%)     0.14  
+#  met2          3(0.02%)   (0.02%)     0.18  
+#  met3          1(0.01%)   (0.01%)     0.12  
+#  met4          1(0.01%)   (0.01%)     0.02  
+#  met5          0(0.00%)   (0.00%)     0.02  
+#  ----------------------------------------------
+#     Total      5(0.01%)   (0.01%)
+#
+#  The worst congested Gcell overcon (routing demand over resource in number of tracks) = 1
+#  Overflow after GR: 0.00% H + 0.01% V
+#
+#Hotspot report including placement blocked areas
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |      layer     |    max hotspot    |   total hotspot   |            hotspot bbox             |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |     met1(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |     met2(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |     met3(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |     met4(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |     met5(H)    |              1.00 |              1.00 |    49.68   496.80    66.23   513.36 |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |      worst     |   (met5)     1.00 |   (met5)     1.00 |                                     |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |   all layers   |              0.00 |              0.00 |                                     |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+Local HotSpot Analysis (blockage included) (3d): normalized congestion max/total hotspot area = 0.00/0.00 (area is in unit of 4 std-cell row bins)
+#Complete Global Routing.
+#Total number of nets with non-default rule or having extra spacing = 14
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      28140| 3193|
+#  met2 ( 2V) |      56854| 1456|
+#  met3 ( 3H) |      47293|  523|
+#  met4 ( 4V) |      18069|   99|
+#  met5 ( 5H) |       5235|    0|
+#-------------+-----------+-----+
+#  Total      |     155592| 5271|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 103681 um.
+#Max overcon = 1 tracks.
+#Total overcon = 0.01%.
+#Worst layer Gcell overcon rate = 0.01%.
+#
+#Global routing statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 6.25 (MB)
+#Total memory = 2798.89 (MB)
+#Peak memory = 2846.18 (MB)
+#
+#Finished global routing on Sat Oct 11 12:49:15 2025
+#
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2797.62 (MB), peak = 2846.18 (MB)
+#Start Track Assignment.
+#Done with 215 horizontal wires in 5 hboxes and 315 vertical wires in 4 hboxes.
+#Done with 13 horizontal wires in 5 hboxes and 21 vertical wires in 4 hboxes.
+#Done with 5 horizontal wires in 5 hboxes and 4 vertical wires in 4 hboxes.
+#
+#Track assignment summary:
+# layer   (wire length)   (overlap)     (long ovlp)	(with obs/pg/clk)  
+#------------------------------------------------------------------------
+# met1       12329.28 	 30.51%  	  1.70% 	 28.66%
+# met2       25557.39 	  0.10%  	  0.00% 	  0.00%
+# met3       23958.04 	  0.09%  	  0.00% 	  0.00%
+# met4       14460.65 	 21.61%  	  0.00% 	 19.17%
+# met5        1784.88 	  0.00%  	  0.00% 	  0.00%
+#------------------------------------------------------------------------
+# All       78090.22  	  8.88% 	  0.27% 	  0.00%
+#Complete Track Assignment.
+#Total number of nets with non-default rule or having extra spacing = 14
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      28163| 3193|
+#  met2 ( 2V) |      56814| 1456|
+#  met3 ( 3H) |      47384|  523|
+#  met4 ( 4V) |      18004|   99|
+#  met5 ( 5H) |       5232|    0|
+#-------------+-----------+-----+
+#  Total      |     155597| 5271|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 103681 um.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2797.83 (MB), peak = 2846.18 (MB)
+#
+#number of short segments in preferred routing layers
+#	
+#	
+#
+#Routing data preparation, pin analysis, global routing and track assignment statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 22.90 (MB)
+#Total memory = 2797.84 (MB)
+#Peak memory = 2846.18 (MB)
+#Start reading timing information from file .timing_file_1128978_a1382a52-969c-4ee9-8149-509d9de251d5.tif.gz ...
+#WARNING (NRCM-25) File .timing_file_1128978_a1382a52-969c-4ee9-8149-509d9de251d5.tif.gz does not exist.
+#WARNING (NRDB-187) Cannot open file .timing_file_1128978_a1382a52-969c-4ee9-8149-509d9de251d5.tif.gz.
+#WARNING (NRDB-121) No slack were found on nets, SI driven not effective.
+#
+#Start Detail Routing..
+#start initial detail routing ...
+#   number of violations = 164
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|    10|      0|     12|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      2|     0|      0|      2|
+#  met4   |     10|   138|      1|    149|
+#  met5   |      0|     1|      0|      1|
+#  Totals |     14|   149|      1|    164|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:10, elapsed time = 00:00:10, memory = 2809.37 (MB), peak = 2906.28 (MB)
+#start 1st optimization iteration ...
+#   number of violations = 193
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      1|     8|      0|      9|
+#  met2   |      1|     0|      0|      1|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     63|   104|      8|    175|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     65|   120|      8|    193|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 76
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2810.38 (MB), peak = 2906.28 (MB)
+#start 2nd optimization iteration ...
+#   number of violations = 201
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      1|     9|      0|     10|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     70|   103|      9|    182|
+#  met5   |      0|     9|      0|      9|
+#  Totals |     71|   121|      9|    201|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 76
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 2811.11 (MB), peak = 2906.28 (MB)
+#start 3rd optimization iteration ...
+#   number of violations = 205
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      1|     8|      0|      9|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      1|     0|      0|      1|
+#  met4   |     75|   104|      8|    187|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     77|   120|      8|    205|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 2811.26 (MB), peak = 2906.28 (MB)
+#start 4th optimization iteration ...
+#   number of violations = 195
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      1|     8|      0|      9|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      1|     0|      0|      1|
+#  met4   |     69|   100|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     71|   116|      8|    195|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2810.27 (MB), peak = 2906.28 (MB)
+#start 5th optimization iteration ...
+#   number of violations = 198
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      1|     8|      0|      9|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|   104|      8|    181|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     70|   120|      8|    198|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2811.65 (MB), peak = 2906.28 (MB)
+#start 6th optimization iteration ...
+#   number of violations = 194
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      1|     8|      0|      9|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     68|   101|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   117|      8|    194|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2809.53 (MB), peak = 2926.68 (MB)
+#start 7th optimization iteration ...
+#   number of violations = 196
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      1|     9|      0|     10|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     68|   102|      8|    178|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   119|      8|    196|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2811.34 (MB), peak = 2926.68 (MB)
+#start 8th optimization iteration ...
+#   number of violations = 198
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      1|     8|      0|      9|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|   102|      9|    180|
+#  met5   |      0|     9|      0|      9|
+#  Totals |     70|   119|      9|    198|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 2811.14 (MB), peak = 2926.68 (MB)
+#start 9th optimization iteration ...
+#   number of violations = 190
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+-------+
+#  -      | MetSpc| Short| CutSpc| CShort| Totals|
+#---------+-------+------+-------+-------+-------+
+#  met1   |      0|     6|      0|      0|      6|
+#  met2   |      0|     0|      0|      0|      0|
+#  met3   |      0|     0|      0|      0|      0|
+#  met4   |     67|   100|      1|      8|    176|
+#  met5   |      0|     8|      0|      0|      8|
+#  Totals |     67|   114|      1|      8|    190|
+#---------+-------+------+-------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:04, elapsed time = 00:00:03, memory = 2811.26 (MB), peak = 2926.68 (MB)
+#start 10th optimization iteration ...
+#   number of violations = 185
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+-------+
+#  -      | MetSpc| Short| CutSpc| CShort| Totals|
+#---------+-------+------+-------+-------+-------+
+#  met1   |      1|     5|      0|      0|      6|
+#  met2   |      0|     0|      0|      0|      0|
+#  met3   |      0|     0|      0|      0|      0|
+#  met4   |     67|    95|      1|      8|    171|
+#  met5   |      0|     8|      0|      0|      8|
+#  Totals |     68|   108|      1|      8|    185|
+#---------+-------+------+-------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2810.71 (MB), peak = 2926.68 (MB)
+#start 11th optimization iteration ...
+#   number of violations = 191
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      1|     5|      0|      6|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     66|   103|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   116|      8|    191|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2812.01 (MB), peak = 2926.68 (MB)
+#start 12th optimization iteration ...
+#   number of violations = 187
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     1|      0|      3|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     66|   102|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     68|   111|      8|    187|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2809.45 (MB), peak = 2926.68 (MB)
+#start 13th optimization iteration ...
+#   number of violations = 182
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     1|      0|      3|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    96|      8|    171|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   105|      8|    182|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2810.86 (MB), peak = 2926.68 (MB)
+#start 14th optimization iteration ...
+#   number of violations = 189
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     1|      0|      3|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|    99|      9|    177|
+#  met5   |      0|     9|      0|      9|
+#  Totals |     71|   109|      9|    189|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 2810.61 (MB), peak = 2926.68 (MB)
+#start 15th optimization iteration ...
+#   number of violations = 189
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      3|     1|      0|      4|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|   102|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     70|   111|      8|    189|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2810.48 (MB), peak = 2926.68 (MB)
+#start 16th optimization iteration ...
+#   number of violations = 188
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      4|     0|      0|      4|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     65|   103|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   111|      8|    188|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2810.58 (MB), peak = 2926.68 (MB)
+#start 17th optimization iteration ...
+#   number of violations = 186
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      4|     0|      0|      4|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     64|   102|      8|    174|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     68|   110|      8|    186|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2811.32 (MB), peak = 3017.92 (MB)
+#start 18th optimization iteration ...
+#   number of violations = 186
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      4|     0|      0|      4|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     65|   101|      8|    174|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   109|      8|    186|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2812.13 (MB), peak = 3017.92 (MB)
+#start 19th optimization iteration ...
+#   number of violations = 181
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     0|      0|      2|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     65|    98|      8|    171|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   106|      8|    181|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2812.36 (MB), peak = 3017.92 (MB)
+#start 20th optimization iteration ...
+#   number of violations = 187
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     0|      0|      2|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     68|    99|      9|    176|
+#  met5   |      0|     9|      0|      9|
+#  Totals |     70|   108|      9|    187|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 2811.63 (MB), peak = 3017.92 (MB)
+#start 21th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     0|      0|      2|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     66|   100|      8|    174|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     68|   108|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2811.63 (MB), peak = 3017.92 (MB)
+#start 22th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     0|      0|      2|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    99|      8|    174|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   107|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2811.79 (MB), peak = 3017.92 (MB)
+#start 23th optimization iteration ...
+#   number of violations = 187
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     0|      0|      2|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     66|   103|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     68|   111|      8|    187|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2811.29 (MB), peak = 3017.92 (MB)
+#start 24th optimization iteration ...
+#   number of violations = 186
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     0|      0|      2|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     68|   100|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     70|   108|      8|    186|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2811.88 (MB), peak = 3017.92 (MB)
+#start 25th optimization iteration ...
+#   number of violations = 187
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     0|      0|      2|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      1|     0|      0|      1|
+#  met4   |     66|   102|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   110|      8|    187|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2813.29 (MB), peak = 3017.92 (MB)
+#start 26th optimization iteration ...
+#   number of violations = 182
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      2|     0|      0|      2|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     65|    99|      8|    172|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   107|      8|    182|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2811.39 (MB), peak = 3017.92 (MB)
+#start 27th optimization iteration ...
+#   number of violations = 182
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     65|   101|      8|    174|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     65|   109|      8|    182|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2812.43 (MB), peak = 3017.92 (MB)
+#start 28th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|   101|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   109|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2813.29 (MB), peak = 3017.92 (MB)
+#start 29th optimization iteration ...
+#   number of violations = 187
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|   104|      8|    179|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   112|      8|    187|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2811.41 (MB), peak = 3017.92 (MB)
+#start 30th optimization iteration ...
+#   number of violations = 185
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     66|   103|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     66|   111|      8|    185|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2811.18 (MB), peak = 3017.92 (MB)
+#start 31th optimization iteration ...
+#   number of violations = 182
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     65|   101|      8|    174|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     65|   109|      8|    182|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2812.83 (MB), peak = 3017.92 (MB)
+#start 32th optimization iteration ...
+#   number of violations = 183
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     65|   102|      8|    175|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     65|   110|      8|    183|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2812.76 (MB), peak = 3017.92 (MB)
+#start 33th optimization iteration ...
+#   number of violations = 185
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     66|   103|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     66|   111|      8|    185|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2811.35 (MB), peak = 3017.92 (MB)
+#start 34th optimization iteration ...
+#   number of violations = 181
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-----+-------+-------+
+#  -      | MetSpc| Short| Loop| CShort| Totals|
+#---------+-------+------+-----+-------+-------+
+#  met1   |      0|     0|    0|      0|      0|
+#  met2   |      0|     0|    0|      0|      0|
+#  met3   |      0|     0|    0|      0|      0|
+#  met4   |     65|    99|    1|      8|    173|
+#  met5   |      0|     8|    0|      0|      8|
+#  Totals |     65|   107|    1|      8|    181|
+#---------+-------+------+-----+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2812.11 (MB), peak = 3017.92 (MB)
+#start 35th optimization iteration ...
+#   number of violations = 186
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|   103|      8|    178|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   111|      8|    186|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2812.43 (MB), peak = 3017.92 (MB)
+#start 36th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|    99|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   107|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:08, elapsed time = 00:00:08, memory = 2811.46 (MB), peak = 3017.92 (MB)
+#start 37th optimization iteration ...
+#   number of violations = 186
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|   101|      8|    178|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   109|      8|    186|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:08, elapsed time = 00:00:08, memory = 2812.01 (MB), peak = 3017.92 (MB)
+#start 38th optimization iteration ...
+#   number of violations = 183
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|    98|      8|    175|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   106|      8|    183|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:08, elapsed time = 00:00:08, memory = 2810.53 (MB), peak = 3017.92 (MB)
+#start 39th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|    99|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   107|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:10, elapsed time = 00:00:10, memory = 2812.38 (MB), peak = 3017.92 (MB)
+#start 40th optimization iteration ...
+#   number of violations = 185
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     70|    99|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     70|   107|      8|    185|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:09, elapsed time = 00:00:09, memory = 2812.18 (MB), peak = 3017.92 (MB)
+#start 41th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|    99|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   107|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2812.68 (MB), peak = 3017.92 (MB)
+#start 42th optimization iteration ...
+#   number of violations = 185
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     70|    99|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     70|   107|      8|    185|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2812.27 (MB), peak = 3017.92 (MB)
+#start 43th optimization iteration ...
+#   number of violations = 180
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    97|      8|    172|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   105|      8|    180|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.04 (MB), peak = 3017.92 (MB)
+#start 44th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     70|    98|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     70|   106|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.01 (MB), peak = 3017.92 (MB)
+#start 45th optimization iteration ...
+#   number of violations = 187
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     71|   100|      8|    179|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     71|   108|      8|    187|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:08, elapsed time = 00:00:09, memory = 2814.32 (MB), peak = 3017.92 (MB)
+#start 46th optimization iteration ...
+#   number of violations = 187
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     70|   101|      8|    179|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     70|   109|      8|    187|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2813.49 (MB), peak = 3017.92 (MB)
+#start 47th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|    99|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   107|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2814.06 (MB), peak = 3017.92 (MB)
+#start 48th optimization iteration ...
+#   number of violations = 185
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|   100|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   108|      8|    185|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2812.29 (MB), peak = 3017.92 (MB)
+#start 49th optimization iteration ...
+#   number of violations = 182
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|    97|      8|    174|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   105|      8|    182|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2813.99 (MB), peak = 3017.92 (MB)
+#start 50th optimization iteration ...
+#   number of violations = 181
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    98|      8|    173|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   106|      8|    181|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.01 (MB), peak = 3017.92 (MB)
+#start 51th optimization iteration ...
+#   number of violations = 182
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|    97|      8|    174|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   105|      8|    182|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2813.95 (MB), peak = 3017.92 (MB)
+#start 52th optimization iteration ...
+#   number of violations = 186
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|   101|      8|    178|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   109|      8|    186|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.01 (MB), peak = 3017.92 (MB)
+#start 53th optimization iteration ...
+#   number of violations = 183
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|    98|      8|    175|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   106|      8|    183|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2814.23 (MB), peak = 3017.92 (MB)
+#start 54th optimization iteration ...
+#   number of violations = 185
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     69|   100|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     69|   108|      8|    185|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2812.33 (MB), peak = 3017.92 (MB)
+#start 55th optimization iteration ...
+#   number of violations = 186
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      1|     0|      0|      1|
+#  met4   |     71|    98|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     72|   106|      8|    186|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2813.94 (MB), peak = 3017.92 (MB)
+#start 56th optimization iteration ...
+#   number of violations = 191
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     74|   101|      8|    183|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     74|   109|      8|    191|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:03, elapsed time = 00:00:04, memory = 2813.95 (MB), peak = 3017.92 (MB)
+#start 57th optimization iteration ...
+#   number of violations = 188
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     73|    99|      8|    180|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     73|   107|      8|    188|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2813.89 (MB), peak = 3017.92 (MB)
+#start 58th optimization iteration ...
+#   number of violations = 190
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-----+-------+-------+
+#  -      | MetSpc| Short| Loop| CShort| Totals|
+#---------+-------+------+-----+-------+-------+
+#  met1   |      0|     0|    0|      0|      0|
+#  met2   |      0|     0|    0|      0|      0|
+#  met3   |      0|     0|    0|      0|      0|
+#  met4   |     70|   102|    2|      8|    182|
+#  met5   |      0|     8|    0|      0|      8|
+#  Totals |     70|   110|    2|      8|    190|
+#---------+-------+------+-----+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2813.79 (MB), peak = 3017.92 (MB)
+#start 59th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     70|    98|      8|    176|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     70|   106|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2813.98 (MB), peak = 3017.92 (MB)
+#start 60th optimization iteration ...
+#   number of violations = 188
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     70|   102|      8|    180|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     70|   110|      8|    188|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2812.95 (MB), peak = 3017.92 (MB)
+#start 61th optimization iteration ...
+#   number of violations = 189
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     73|   100|      8|    181|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     73|   108|      8|    189|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 74
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2814.00 (MB), peak = 3017.92 (MB)
+#start 62th optimization iteration ...
+#   number of violations = 188
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     72|   100|      8|    180|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     72|   108|      8|    188|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 2814.34 (MB), peak = 3017.92 (MB)
+#start 63th optimization iteration ...
+#   number of violations = 186
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     71|    99|      8|    178|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     71|   107|      8|    186|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.34 (MB), peak = 3017.92 (MB)
+#start 64th optimization iteration ...
+#   number of violations = 185
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     71|    98|      8|    177|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     71|   106|      8|    185|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2814.34 (MB), peak = 3017.92 (MB)
+#start 65th optimization iteration ...
+#   number of violations = 177
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    94|      8|    169|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   102|      8|    177|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2814.49 (MB), peak = 3017.92 (MB)
+#start 66th optimization iteration ...
+#   number of violations = 179
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    96|      8|    171|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   104|      8|    179|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2813.20 (MB), peak = 3017.92 (MB)
+#start 67th optimization iteration ...
+#   number of violations = 181
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    98|      8|    173|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   106|      8|    181|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.79 (MB), peak = 3017.92 (MB)
+#start 68th optimization iteration ...
+#   number of violations = 178
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    95|      8|    170|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   103|      8|    178|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.62 (MB), peak = 3017.92 (MB)
+#start 69th optimization iteration ...
+#   number of violations = 180
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    97|      8|    172|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   105|      8|    180|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.82 (MB), peak = 3017.92 (MB)
+#start 70th optimization iteration ...
+#   number of violations = 180
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     67|    97|      8|    172|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   105|      8|    180|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.82 (MB), peak = 3017.92 (MB)
+#start 71th optimization iteration ...
+#   number of violations = 184
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      1|     0|      0|      1|
+#  met4   |     65|   101|      8|    174|
+#  met5   |      1|     8|      0|      9|
+#  Totals |     67|   109|      8|    184|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 73
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 2815.49 (MB), peak = 3017.92 (MB)
+#start 72th optimization iteration ...
+#   number of violations = 181
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      1|     0|      0|      1|
+#  met4   |     66|    98|      8|    172|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     67|   106|      8|    181|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 2813.68 (MB), peak = 3017.92 (MB)
+#start 73th optimization iteration ...
+#   number of violations = 174
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     62|    96|      8|    166|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     62|   104|      8|    174|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2815.02 (MB), peak = 3017.92 (MB)
+#start 74th optimization iteration ...
+#   number of violations = 173
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     60|    97|      8|    165|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     60|   105|      8|    173|
+#---------+-------+------+-------+-------+
+#
+#    number of process antenna violations = 72
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 2814.98 (MB), peak = 3017.92 (MB)
+#Complete Detail Routing.
+#Total number of nets with non-default rule or having extra spacing = 14
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      28298| 3270|
+#  met2 ( 2V) |      56679| 1509|
+#  met3 ( 3H) |      46909|  663|
+#  met4 ( 4V) |      17802|  189|
+#  met5 ( 5H) |       5966|    0|
+#-------------+-----------+-----+
+#  Total      |     155654| 5631|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 103681 um.
+#Total number of DRC violations = 173
+#Cpu time = 00:06:48
+#Elapsed time = 00:06:49
+#Increased memory = 16.70 (MB)
+#Total memory = 2814.55 (MB)
+#Peak memory = 3017.92 (MB)
+#
+#start routing for process antenna violation fix ...
+#- start antenna fix number of process antenna vio = 30.
+#- start antenna fix number of net violated process antenna rule = 21.
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     60|    97|      8|    165|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     60|   105|      8|    173|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2817.34 (MB), peak = 3017.92 (MB)
+#
+#Total number of nets with non-default rule or having extra spacing = 14
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      28298| 3270|
+#  met2 ( 2V) |      56674| 1525|
+#  met3 ( 3H) |      46884|  679|
+#  met4 ( 4V) |      17794|  241|
+#  met5 ( 5H) |       6088|    0|
+#-------------+-----------+-----+
+#  Total      |     155738| 5715|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 103681 um.
+#Total number of DRC violations = 173
+#Total number of process antenna violations = 3
+#Total number of net violated process antenna rule = 3
+#
+#WARNING (NRDR-309) There are more than 100 DRCs. The router will not invoke the process of delete and reroute to fix antenna violation. 
+#
+#Total number of nets with non-default rule or having extra spacing = 14
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      28298| 3270|
+#  met2 ( 2V) |      56674| 1525|
+#  met3 ( 3H) |      46884|  679|
+#  met4 ( 4V) |      17794|  241|
+#  met5 ( 5H) |       6088|    0|
+#-------------+-----------+-----+
+#  Total      |     155738| 5715|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 103681 um.
+#Total number of DRC violations = 173
+#Total number of process antenna violations = 3
+#Total number of net violated process antenna rule = 3
+#
+#
+#Start Post Route via swapping...
+#21.61% of area are rerouted by ECO routing.
+#   number of violations = 224
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |    111|    97|      8|    216|
+#  met5   |      0|     8|      0|      8|
+#  Totals |    111|   105|      8|    224|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 2818.83 (MB), peak = 3017.92 (MB)
+#CELL_VIEW top_lvl,init has 224 DRC violations
+#Total number of DRC violations = 224
+#Total number of process antenna violations = 3
+#Total number of net violated process antenna rule = 3
+#No via is swapped.
+#Post Route via swapping is done.
+#Total number of nets with non-default rule or having extra spacing = 14
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      28298| 3270|
+#  met2 ( 2V) |      56674| 1525|
+#  met3 ( 3H) |      46884|  679|
+#  met4 ( 4V) |      17794|  241|
+#  met5 ( 5H) |       6088|    0|
+#-------------+-----------+-----+
+#  Total      |     155738| 5715|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 103681 um.
+#route_detail Statistics:
+#Cpu time = 00:06:49
+#Elapsed time = 00:06:50
+#Increased memory = 16.41 (MB)
+#Total memory = 2814.26 (MB)
+#Peak memory = 3017.92 (MB)
+#
+#route_global_detail statistics:
+#Cpu time = 00:06:51
+#Elapsed time = 00:06:52
+#Increased memory = 20.65 (MB)
+#Total memory = 2795.84 (MB)
+#Peak memory = 3017.92 (MB)
+#Number of warnings = 4
+#Total number of warnings = 10
+#Number of fails = 0
+#Total number of fails = 0
+#Complete route_global_detail on Sat Oct 11 12:56:06 2025
+#
+#Default setup view is reset to tt_v1.8_25C_Nominal_25_func.
+#Default setup view is reset to tt_v1.8_25C_Nominal_25_func.
+AAE_INFO: Post Route call back at the end of routeDesign
+#route_design: cpu time = 00:06:53, elapsed time = 00:06:54, memory = 2792.71 (MB), peak = 3017.92 (MB)
+#
+#  Scalability Statistics
+#
+#--------------------------+---------+-------------+------------+
+#  route_design            | cpu time| elapsed time| scalability|
+#--------------------------+---------+-------------+------------+
+#  Pre Callback            | 00:00:00|     00:00:00|         1.0|
+#  Post Callback           | 00:00:00|     00:00:00|         1.0|
+#  Timing Data Generation  | 00:00:00|     00:00:00|         1.0|
+#  DB Import               | 00:00:00|     00:00:00|         1.0|
+#  DB Export               | 00:00:00|     00:00:00|         1.0|
+#  Cell Pin Access         | 00:00:00|     00:00:00|         1.0|
+#  Data Preparation        | 00:00:00|     00:00:00|         1.0|
+#  Global Routing          | 00:00:01|     00:00:01|         1.0|
+#  Track Assignment        | 00:00:00|     00:00:00|         1.0|
+#  Detail Routing          | 00:06:50|     00:06:50|         1.0|
+#  Antenna Fixing          | 00:00:01|     00:00:01|         1.0|
+#  Post Route Via Swapping | 00:00:01|     00:00:01|         1.0|
+#  Entire Command          | 00:06:53|     00:06:54|         1.0|
+#--------------------------+---------+-------------+------------+
+#
+#% End route_design (date=10/11 12:56:06, total cpu=0:06:53, real=0:06:54, peak res=3017.9M, current mem=2792.7M)
+@innovus 7> check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 2799.6) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 181 Viols.
+
+ Violation Summary By Layer and Type:
+
+	          Short   MetSpc   CShort   Totals
+	met4        105       60        0      165
+	via4          0        0        8        8
+	met5          8        0        0        8
+	Totals      113       60        8      181
+
+ *** End Verify DRC (CPU TIME: 0:00:00.5  ELAPSED TIME: 0:00:02.0  MEM: 7.4M) ***
+
+1
+@innovus 8> route_eco -fix_drc
+
+**INFO: User settings:
+design_bottom_routing_layer                                                         met1
+design_flow_effort                                                                  standard
+design_power_effort                                                                 none
+design_process_node                                                                 130
+design_top_routing_layer                                                            met5
+extract_design_signature                                                            80136074
+extract_rc_model_file                                                               /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc_2/libs/misc/rc_model.bin
+route_detail_antenna_factor                                                         1.0
+route_detail_post_route_spread_wire                                                 auto
+route_detail_use_lef_pin_taper_rule                                                 true
+route_detail_use_min_spacing_for_blockage                                           auto
+route_exp_design_mode_bottom_routing_layer                                          1
+route_exp_design_mode_top_routing_layer                                             5
+route_exp_import_backside_layer_on_frontside                                        true
+route_extract_third_party_compatible                                                false
+route_global_exp_timing_driven_std_delay                                            37.6
+route_global_exp_timing_driven_use_tif_timing_engine_for_import_design              true
+route_re_insert_filler_cell_list                                                    {FILL1 FILL2 FILL4 FILL8 FILL16 FILL32 FILL64}
+route_re_insert_filler_cell_list_from_file                                          false
+route_route_side                                                                    none
+route_strict_honor_route_rule                                                       false
+route_with_si_post_route_fix                                                        false
+setNanoRouteMode -drouteStartIteration                                              0
+setNanoRouteMode -timingEngine                                                      .timing_file_2978393_9b899925-3e44-4f1b-92eb-230d00572c8e.tif.gz
+setActiveLogicViewMode -keepHighFanoutCriticalInsts                                 false
+getAnalysisMode -monteCarlo                                                         false
+getDelayCalMode -enable_hier_save_restore_flow                                      false
+getDelayCalMode -engine                                                             aae
+getImportMode -config                                                               true
+getHierMode -disableArt                                                             false
+getHierMode -reportPostRouteArtTiming                                               false
+get_power_analysis_mode -honor_net_activity_for_tcf                                 false
+get_power_analysis_mode -honor_sublevel_activity                                    true
+getNanoRouteMode -drouteStartIteration                                              0
+getNanoRouteMode -timingEngine                                                      .timing_file_2978393_9b899925-3e44-4f1b-92eb-230d00572c8e.tif.gz
+getAnalysisMode -monteCarlo                                                         false
+
+route_detail -fix_drc
+
+#Start route_detail on Sat Oct 11 12:57:36 2025
+#
+#NanoRoute Version 25.11-s102_1 NR250730-0928/25_11-UB
+#WARNING (NRDB-942) Reset route_exp_with_eco_for_shielding to false because there is no existing shielding wire.
+#Start routing data preparation on Sat Oct 11 12:57:36 2025
+#
+#Initial pin access analysis.
+#Detail pin access analysis.
+#Done pin access analysis.
+# met1         H   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met2         V   Track-Pitch = 0.4600    Line-2-Via Pitch = 0.3400
+# met3         H   Track-Pitch = 0.6100    Line-2-Via Pitch = 0.6100
+# met4         V   Track-Pitch = 0.6150    Line-2-Via Pitch = 0.6150
+# met5         H   Track-Pitch = 3.6600    Line-2-Via Pitch = 3.2000
+#Bottom routing layer index=1(met1), bottom routing layer for shielding=1(met1), bottom shield layer=1(met1) top shield layer=5(met5)
+#shield_bottom_stripe_layer=1(met1), shield_top_stripe_layer=5(met5)
+#pin_access_rlayer=2(met2) num_routing_layer=5 top_routing_layer=5 top_ripin_layer=5
+#shield_top_dpt_rlayer=-1 top_rlayer=5 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#Processed 0/0 dirty instances, 400/0 dirty terms, 0/0 dirty fterms, 0/0 dirty pgterms, 0/0 misc dirty regions(0 insts marked dirty, reset pre-exisiting dirty flag on 0 insts, 0 nets marked need extraction)
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3069.08 (MB), peak = 3114.03 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer met3's pitch = 0.6150.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3078.82 (MB), peak = 3114.03 (MB)
+#
+#Start Detail Routing..
+#start initial detail routing ...
+# ECO: 6.04% of the total area was rechecked for DRC, and 0.00% required routing.
+#   number of violations = 177
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     61|   100|      8|    169|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     61|   108|      8|    177|
+#---------+-------+------+-------+-------+
+#
+#0 out of 10706 instances (0.0%) need to be verified(marked ipoed), dirty area = 0.0%.
+#0.72% of the total area is being checked for drcs
+#0.7% of the total area was checked
+#   number of violations = 177
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     61|   100|      8|    169|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     61|   108|      8|    177|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3082.52 (MB), peak = 3175.23 (MB)
+#start 1st fixing drc iteration ...
+#   number of violations = 177
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     64|    97|      8|    169|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     64|   105|      8|    177|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3084.45 (MB), peak = 3175.23 (MB)
+#start 2nd fixing drc iteration ...
+#   number of violations = 179
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     65|    98|      8|    171|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     65|   106|      8|    179|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3083.20 (MB), peak = 3175.23 (MB)
+#start 3rd fixing drc iteration ...
+#   number of violations = 182
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     66|   100|      8|    174|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     66|   108|      8|    182|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3082.12 (MB), peak = 3175.23 (MB)
+#start 4th fixing drc iteration ...
+#   number of violations = 180
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     65|    99|      8|    172|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     65|   107|      8|    180|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 3083.82 (MB), peak = 3175.23 (MB)
+#start 5th fixing drc iteration ...
+#   number of violations = 181
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     62|   103|      8|    173|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     62|   111|      8|    181|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 3079.43 (MB), peak = 3175.23 (MB)
+#start 6th fixing drc iteration ...
+#   number of violations = 180
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     62|   102|      8|    172|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     62|   110|      8|    180|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 3079.30 (MB), peak = 3270.51 (MB)
+#start 7th fixing drc iteration ...
+#   number of violations = 177
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     60|   101|      8|    169|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     60|   109|      8|    177|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3079.68 (MB), peak = 3270.51 (MB)
+#start 8th fixing drc iteration ...
+#   number of violations = 174
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     59|    99|      8|    166|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     59|   107|      8|    174|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3079.55 (MB), peak = 3270.51 (MB)
+#start 9th fixing drc iteration ...
+#   number of violations = 174
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     59|    99|      8|    166|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     59|   107|      8|    174|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 3079.70 (MB), peak = 3270.51 (MB)
+#start 10th fixing drc iteration ...
+#   number of violations = 174
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      1|     0|      0|      1|
+#  met4   |     59|    98|      8|    165|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     60|   106|      8|    174|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 3079.35 (MB), peak = 3270.51 (MB)
+#start 11th fixing drc iteration ...
+#   number of violations = 177
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     59|   102|      8|    169|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     59|   110|      8|    177|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:06, elapsed time = 00:00:06, memory = 3079.77 (MB), peak = 3277.80 (MB)
+#start 12th fixing drc iteration ...
+#   number of violations = 178
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     59|   103|      8|    170|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     59|   111|      8|    178|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 3079.32 (MB), peak = 3277.80 (MB)
+#start 13th fixing drc iteration ...
+#   number of violations = 172
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     57|    99|      8|    164|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     57|   107|      8|    172|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3080.45 (MB), peak = 3277.80 (MB)
+#start 14th fixing drc iteration ...
+#   number of violations = 173
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     57|   100|      8|    165|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     57|   108|      8|    173|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3081.58 (MB), peak = 3277.80 (MB)
+#start 15th fixing drc iteration ...
+#   number of violations = 175
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     59|   100|      8|    167|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     59|   108|      8|    175|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 3081.46 (MB), peak = 3277.80 (MB)
+#start 16th fixing drc iteration ...
+#   number of violations = 175
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     56|   103|      8|    167|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     56|   111|      8|    175|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:04, elapsed time = 00:00:04, memory = 3080.47 (MB), peak = 3277.80 (MB)
+#start 17th fixing drc iteration ...
+#   number of violations = 174
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     55|   103|      8|    166|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     55|   111|      8|    174|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:05, elapsed time = 00:00:05, memory = 3080.60 (MB), peak = 3277.80 (MB)
+#start 18th fixing drc iteration ...
+#   number of violations = 174
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     55|   103|      8|    166|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     55|   111|      8|    174|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:07, elapsed time = 00:00:07, memory = 3080.51 (MB), peak = 3277.80 (MB)
+#start 19th fixing drc iteration ...
+#   number of violations = 175
+#
+#  By Layer and Type:
+#
+#---------+-------+------+-------+-------+
+#  -      | MetSpc| Short| CShort| Totals|
+#---------+-------+------+-------+-------+
+#  met1   |      0|     0|      0|      0|
+#  met2   |      0|     0|      0|      0|
+#  met3   |      0|     0|      0|      0|
+#  met4   |     56|   103|      8|    167|
+#  met5   |      0|     8|      0|      8|
+#  Totals |     56|   111|      8|    175|
+#---------+-------+------+-------+-------+
+#
+#cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3080.77 (MB), peak = 3277.80 (MB)
+#Complete Detail Routing.
+#Total number of nets with non-default rule or having extra spacing = 14
+#
+#  Routing Statistics
+#
+#-------------+-----------+-----+
+#  Layer      | Length(um)| Vias|
+#-------------+-----------+-----+
+#  poly ( 0H) |          0|    0|
+#  met1 ( 1H) |      28320| 3272|
+#  met2 ( 2V) |      56678| 1527|
+#  met3 ( 3H) |      46854|  681|
+#  met4 ( 4V) |      17813|  227|
+#  met5 ( 5H) |       6073|    0|
+#-------------+-----------+-----+
+#  Total      |     155739| 5707|
+#-------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 103681 um.
+#Total number of DRC violations = 175
+#Cpu time = 00:01:25
+#Elapsed time = 00:01:25
+#Increased memory = 19.02 (MB)
+#Total memory = 3080.25 (MB)
+#Peak memory = 3277.80 (MB)
+#
+#route_detail statistics:
+#Cpu time = 00:01:25
+#Elapsed time = 00:01:25
+#Increased memory = -51.74 (MB)
+#Total memory = 3062.29 (MB)
+#Peak memory = 3277.80 (MB)
+#Number of warnings = 1
+#Total number of warnings = 12
+#Number of fails = 0
+#Total number of fails = 0
+#Complete route_detail on Sat Oct 11 12:59:02 2025
+#
+#
+#  Scalability Statistics
+#
+#-------------------------+---------+-------------+------------+
+#  ecoRoute               | cpu time| elapsed time| scalability|
+#-------------------------+---------+-------------+------------+
+#  Pre Callback           | 00:00:00|     00:00:00|         1.0|
+#  Post Callback          | 00:00:00|     00:00:00|         1.0|
+#  Timing Data Generation | 00:00:00|     00:00:00|         1.0|
+#  DB Import              | 00:00:00|     00:00:00|         1.0|
+#  DB Export              | 00:00:00|     00:00:00|         1.0|
+#  Cell Pin Access        | 00:00:00|     00:00:00|         1.0|
+#  Data Preparation       | 00:00:00|     00:00:00|         1.0|
+#  Detail Routing         | 00:01:25|     00:01:25|         1.0|
+#  Entire Command         | 00:01:25|     00:01:25|         1.0|
+#-------------------------+---------+-------------+------------+
+#
+@innovus 9> set_layer_preference violation -is_visible 1
+@innovus 10> check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 3080.7) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 169 Viols.
+
+ Violation Summary By Layer and Type:
+
+	          Short   MetSpc   CShort   Totals
+	met4         98       55        0      153
+	via4          0        0        8        8
+	met5          8        0        0        8
+	Totals      106       55        8      169
+
+ *** End Verify DRC (CPU TIME: 0:00:00.6  ELAPSED TIME: 0:00:02.0  MEM: 0.3M) ***
+
+1
+@innovus 11> set_layer_preference violation -is_visible 1
+@innovus 12> gui_select -point {622.39200 446.40000}
+@innovus 13> gui_select -point {622.39200 446.31300}
+@innovus 14> gui_select -point {622.38200 445.89800}
+sram_A
+AAE DB initialization (MEM=3124.562500 CPU=0:00:00.0 REAL=0:00:00.0) 
+@innovus 15> sram_A
+check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 3138.8) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+
+  Verification Complete : 169 Viols.
+
+ Violation Summary By Layer and Type:
+
+	          Short   MetSpc   CShort   Totals
+	met4         98       55        0      153
+	via4          0        0        8        8
+	met5          8        0        0        8
+	Totals      106       55        8      169
+
+ *** End Verify DRC (CPU TIME: 0:00:00.5  ELAPSED TIME: 0:00:01.0  MEM: 0.2M) ***
+
+1
+@innovus 16> delete_selected_from_floorplan 
+@innovus 17> gui_select -point {622.38700 446.35100}
+@innovus 18> delete_selected_from_floorplan 
+@innovus 19> gui_select -point {622.45400 445.53500}
+@innovus 20> check_drc
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 3139.0) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 169 Viols.
+
+ Violation Summary By Layer and Type:
+
+	          Short   MetSpc   CShort   Totals
+	met4         98       55        0      153
+	via4          0        0        8        8
+	met5          8        0        0        8
+	Totals      106       55        8      169
+
+ *** End Verify DRC (CPU TIME: 0:00:00.5  ELAPSED TIME: 0:00:02.0  MEM: 0.1M) ***
+
+1
+@innovus 21> **INFO (INTERRUPT): One more Ctrl-C to exit Innovus ...
+Innovus terminated by user interrupt.
+
+*** Memory Usage v#1 (Current mem = 3118.578M, initial mem = 918.660M) ***
+*** Message Summary: 150 warning(s), 4 error(s)
+
+--- Ending "Innovus" (totcpu=0:10:09, real=0:27:04, mem=3118.6M) ---

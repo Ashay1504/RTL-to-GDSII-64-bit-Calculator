@@ -1,0 +1,892 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v25.11-s102_1, built Wed Aug 27 13:03:08 PDT 2025
+Options:	-stylus 
+Date:		Fri Oct 10 22:51:42 2025
+Host:		ece-rschsrv.ece.gatech.edu (x86_64 w/Linux 4.18.0-553.69.1.el8_10.x86_64) (22cores*88cpus*Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz 56320KB)
+OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+
+License:
+		[22:51:42.185729] Configured Lic search path (25.01-s002): 5280@ece-winlic.ece.gatech.edu
+
+		invs	Innovus Implementation System	25.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+**ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+Type 'man IMPOAX-124' for more detail.
+**ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+Type 'man IMPOAX-332' for more detail.
+INFO: OA features are disabled in this session.
+
+
+Create and set the environment variable TMPDIR to /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/innovus_temp_2880_388d354b-8626-45af-b95b-c960fdb1fcaa_ece-rschsrv.ece.gatech.edu_akumar933_tAMqGj.
+
+Change the soft stacksize limit to 0.2%RAM (515 mbytes). Set global soft_stack_size_limit to change the value.
+[INFO] Loading Pegasus 24.13 fill procedures
+Info: Process UID = 2880 / 388d354b-8626-45af-b95b-c960fdb1fcaa / jsIAuZ095q
+
+**INFO:  MMMC transition support version v31-84 
+
+@innovus 1> pwd /nethome/user/Physical-Design-Onboarding-Project/RTL2GDS/design
+wrong # args: should be "pwd"
+wrong # args: should be "pwd"
+@innovus 2> read_db dbs/postroute.enc
+#% Begin load design ... (date=10/10 22:53:53, mem=2041.5M)
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+AAE_INFO: switching set_db delaycal_enable_si from false to true ...
+AAE_INFO: The setting is changed from false to true in set_db delaycal_enable_si
+**WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+Loading design 'top_lvl' saved by 'Innovus' '25.11-s102_1' on 'Fri Oct 10 22:26:55 2025'.
+**ERROR: (IMPOAX-124):	OpenAccess (OA) shared library installation is older than the one that was used to build this Innovus version. For using the OA installation built and tested with this Innovus version, unset the shell variable OA_HOME. For using 'p010' or higher version of OA, reset OA_HOME to point to that installation.
+Type 'man IMPOAX-124' for more detail.
+**ERROR: (IMPOAX-332):	Failed to initialize OpenAccess (OA) database. OA related commands cannot be run in this session. Confirm that the OA shared library is installed and OA_HOME is set correctly. Typically the OA_HOME environment variable should not be set.
+Type 'man IMPOAX-332' for more detail.
+Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/cadence_sky130/sky130_scl_9T_0.0.5/lib/sky130_tt_1.8_25_nldm.lib' ...
+Read 109 cells in library 'sky130_tt_1.8_25' 
+Reading tt_v1.8_25C timing library '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/SiliconJackets/sram_sky130/lib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib' ...
+Read 1 cells in library 'sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib' 
+ff_v1.98_0C tt_v1.8_25C ss_v1.62_125C
+Nominal_25C
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/libs/lef/sky130_scl_9T.tlef ...
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/libs/lef/sky130_scl_9T.lef ...
+Set DBUPerIGU to M2 pitch 460.
+
+Loading LEF file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/libs/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef ...
+**WARN: (IMPLF-200):	Pin 'din0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'din0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPLF-201):	Pin 'dout0[0]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[1]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[2]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[3]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[4]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[5]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[6]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[7]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[8]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[9]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[10]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[11]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[12]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[13]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[14]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[15]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[16]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[17]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[18]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'dout0[19]' in macro 'sky130_sram_2kbyte_1rw1r_32x512_8' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/viewDefinition.tcl
+% Begin Load netlist data ... (date=10/10 22:53:56, mem=2065.9M)
+*** Begin netlist parsing (mem=2065.9M) ***
+Created 110 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.v.bin'
+
+*** Memory Usage v#1 (Current mem = 2073.789M, initial mem = 948.586M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2073.8M) ***
+% End Load netlist data ... (date=10/10 22:53:56, total cpu=0:00:00.1, real=0:00:00.0, peak res=2073.7M, current mem=2073.7M)
+Top level cell is top_lvl.
+Hooked 110 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell top_lvl ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 119 modules.
+** info: there are 1122 stdCell insts.
+** info: there are 1122 stdCell insts with at least one signal pin.
+** info: there are 2 macros.
+
+*** Memory Usage v#1 (Current mem = 2111.133M, initial mem = 948.586M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+Loading preference file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/gui.pref.tcl ...
+**WARN: (IMPDB-6501):	"set_db design_process_node" will be obsoleted in future release. Remove it from the script to avoid the interruption of running the script in future.
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+Change floorplan default-technical-site to 'CoreSite'.
+*Info: initialize multi-corner CTS.
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.fp.gz (mem = 2442.1M).
+% Begin Load floorplan data ... (date=10/10 22:53:59, mem=2442.8M)
+*info: reset 1578 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 1025800 1301800)
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+ ... processed partition successfully.
+Reading binary special route file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.fp.spr.gz (Created by Innovus v25.11-s102_1 on Fri Oct 10 22:26:53 2025, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2444.4M, current mem=2444.4M)
+There are 6 nets with weight being set
+There are 6 nets with bottomPreferredRoutingLayer being set
+There are 22 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Delete all existing relative floorplan constraints.
+% End Load floorplan data ... (date=10/10 22:54:00, total cpu=0:00:00.1, real=0:00:01.0, peak res=2445.2M, current mem=2445.2M)
+Reading congestion map file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=10/10 22:54:00, mem=2445.2M)
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=10/10 22:54:01, total cpu=0:00:00.1, real=0:00:01.0, peak res=2447.6M, current mem=2447.6M)
+Loading place ...
+% Begin Load placement data ... (date=10/10 22:54:01, mem=2447.6M)
+Reading placement file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v25.11-s102_1 on Fri Oct 10 22:26:54 2025, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2448.8M) ***
+Total net length = 1.744e+05 (9.558e+04 7.885e+04) (ext = 2.269e+04)
+% End Load placement data ... (date=10/10 22:54:01, total cpu=0:00:00.1, real=0:00:00.0, peak res=2449.3M, current mem=2448.9M)
+Reading PG file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.pg.gz, version#2, (Created by Innovus v25.11-s102_1 on       Fri Oct 10 22:26:53 2025)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:01.0 mem=2449.2M) ***
+% Begin Load routing data ... (date=10/10 22:54:02, mem=2449.2M)
+Reading routing file - /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.route.gz.
+Reading Innovus routing data (Created by Innovus v25.11-s102_1 on Fri Oct 10 22:26:54 2025 Format: 23.1) ...
+*** Total 1560 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2450.5M) ***
+% End Load routing data ... (date=10/10 22:54:02, total cpu=0:00:00.1, real=0:00:00.0, peak res=2450.6M, current mem=2449.6M)
+Loading Drc markers ...
+... 7770 markers are loaded ...
+... 7770 geometry drc markers are loaded ...
+... 0 antenna drc markers are loaded ...
+TAT_INFO: ::restoreCongMap REAL = 1 : CPU = 0 : MEM = 0.
+Reading property file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2452.8M) ***
+Reading dirtyarea snapshot file /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.db.da.gz (Create by Innovus v25.11-s102_1 on Fri Oct 10 22:26:54 2025, version: 8).
+ff_v1.98_0C_Nominal_25 tt_v1.8_25C_Nominal_25 ss_v1.62_125C_Nominal_25
+Change floorplan default-technical-site to 'CoreSite'.
+Extraction setup Started for TopCell top_lvl 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Loading preRoute extracted patterns from file '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl.techData.gz' ...
+Completed (cpu: 0:00:00.3 real: 0:00:01.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: tt_v1.8_25C_Nominal_25_func
+    RC-Corner Name        : Nominal_25C
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+    RC-Corner Technology file: '/nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/libs/mmmc/Nominal_25C/qrcTechFile'
+Initializing multi-corner resistance tables ...
+Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=10/10 22:54:04, mem=2476.1M)
+source /nethome/akumar933/Physical-Design-Onboarding/RTL2GDS/design/dbs/postroute.enc/top_lvl_power_constraints.tcl
+'set_default_switching_activity' finished successfully.
+% End Load power constraints ... (date=10/10 22:54:04, total cpu=0:00:00.1, real=0:00:00.0, peak res=2497.9M, current mem=2497.9M)
+ff_v1.98_0C_Nominal_25 tt_v1.8_25C_Nominal_25 ss_v1.62_125C_Nominal_25
+% Begin load AAE data ... (date=10/10 22:54:04, mem=2515.0M)
+**WARN: (IMPESI-3505):	set_db delaycal_eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+AAE DB initialization (MEM=2529.671875 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End load AAE data ... (date=10/10 22:54:05, total cpu=0:00:00.7, real=0:00:01.0, peak res=2530.1M, current mem=2530.1M)
+Restoring CCOpt config...
+  Extracting original clock gating for core_clock...
+    clock_tree core_clock contains 90 sinks and 0 clock gates.
+  Extracting original clock gating for core_clock done.
+  The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+  The skew group core_clock/func was created. It contains 90 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: CLKBUFX2 BUFX2 CLKBUFX4 BUFX4 CLKBUFX8 BUFX8 BUFX16
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INVX2 INVX1 CLKINVX2 CLKINVX1 INVX4 CLKINVX4 INVX8 CLKINVX8 INVX16
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+timing_aocv_enable_gba_combine_launch_capture
+timing_enable_backward_compatible_latch_thru_mt_mode
+timing_enable_separate_device_slew_effect_sensitivities
+#% End load design ... (date=10/10 22:54:05, total cpu=0:00:09.0, real=0:00:12.0, peak res=2545.5M, current mem=2534.4M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200           60  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-201           64  Pin '%s' in macro '%s' has no ANTENNADIF...
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   IMPDBTCL-321        15  The attribute '%s' still works but will ...
+WARNING   IMPDB-6501           2  "set_db design_process_node" will be obs...
+WARNING   IMPESI-3505          1  set_db delaycal_eng_%s (default=%s) will...
+ERROR     IMPOAX-124           1  OpenAccess (OA) shared library installat...
+ERROR     IMPOAX-332           1  Failed to initialize OpenAccess (OA) dat...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+*** Message Summary: 148 warning(s), 2 error(s)
+
+0
+@innovus 3> gui_select -rect {638.86100 460.85300 702.94600 219.98000}
+@innovus 4> gui_select -rect {1909.52200 303.95400 2020.01500 659.73900}
+@innovus 5> gui_select -point {672.00900 642.06100}
+@innovus 6> gui_select -point {1600.14400 586.81400}
+@innovus 7> gui_select -point {1262.03700 494.00100}
+@innovus 8> gui_select -point {751.56300 524.93900}
+@innovus 9> gui_select -point {1465.34300 600.07300}
+@innovus 10> help place_instances
+No help entry for place_instances
+
+@innovus 11> help *place*
+Commands:
+  check_macro_place_constraint:
+  check_place:
+  create_pg_model_for_macro_place:
+  create_place_blockage:
+  create_place_halo:
+  delete_place_halo:
+  get_macro_place_constraint:
+  place_area_ios:
+  place_blocks_refine:
+  place_bond_pad:
+  place_bond_pad_by_stagger:
+  place_bump_tsv_detail:
+  place_cells_at_center_for_feedthrus:
+  place_clones:
+  place_connected:
+  place_design:
+  place_detail:
+  place_detail_clock_tree:
+  place_eco:
+  place_fix_congestion:
+  place_inst:
+  place_jtag:
+  place_macro_detail:
+  place_opt_design:
+  place_pad:
+  place_pad_ios:
+  place_partition_clone:
+  place_peripheral_ios:
+  place_pipelines:
+  place_sdps:
+  place_spare_modules:
+  power_integrity_place:
+  reset_macro_place_constraint:
+  set_bumps_place_status:
+  set_instance_placement_status:
+  set_jtag_to_unplaced:
+  set_macro_place_constraint:
+  unplace_obj:
+  update_floorplan_for_macro_place:
+  write_macro_place_constraint:
+
+Objects:
+  place_blockage:       Placement blockage(hard, soft, partial).
+
+Attributes:
+  place_status(bump)    # enum {unplaced placed fixed cover soft_fixed}, read/write, default={}, indices={}
+                        # Placement status of bump.
+  is_io_placed(design)  # bool, read-only, default={}, indices={}
+                        # Design status: Is IO placed
+  is_placed(design)     # bool, read/write, default=false, indices={}
+                        # Design status: Placed
+  place_blockages(design)
+                        # place_blockage*, read-only, default={}, indices={}
+                        # List of  placement blockages.
+  place_status(hpin)    # enum {unplaced placed fixed cover}, read/write, default=unplaced, indices={}
+                        # Returns the place_status if this hpin is also for a partition (see .partition_pin), otherwise it returns "". The edit_pin command can be used to set it.
+  is_place_halo(inst)   # bool, read/write, default=false, indices={}
+                        # Indicates that the instance has a placement halo.
+  place_halo_bbox(inst)
+                        # rect, read-only, default={}, indices={}
+                        # Bounding box of the inst placement halo. For a rectilinear block this might include area that is not covered by the place halo.
+  place_halo_bottom(inst)
+                        # coord, read-only, default={}, indices={}
+                        # Specifies an extra halo of space along the bottom edges of the inst that should not be used during placement.  This area can still be used later during optimization and clock tree
+                        # creation to add repeaters. It can only be used on blocks and cannot be added to standard-cells. See the padding attributes on the base_cell to add extra space to standard-cells.
+  place_halo_left(inst)
+                        # coord, read-only, default={}, indices={}
+                        # Specifies an extra halo of space along the left edges of the inst that should not be used during placement.  This area can still be used later during optimization and clock tree
+                        # creation to add repeaters. It can only be used on blocks and cannot be added to standard-cells. See the padding attributes on the base_cell to add extra space to standard-cells.
+  place_halo_polygon(inst)
+                        # point, read-only, default={}, indices={}
+                        # Specifies the polygon shape of the inst placement halo. When the inst is unplaced, it pretends the inst is placed at coordinate origin and use it's base_cell to calulate polygon. For
+                        # Example, if the base_cell's size is X by Y, then the polygon of the unplaced inst is {0 0 . . . . }. Based on that, the place_halo_polygon is calculated.
+  place_halo_right(inst)
+                        # coord, read-only, default={}, indices={}
+                        # Specifies an extra halo of space along the right edges of the inst that should not be used during placement.  This area can still be used later during optimization and clock tree
+                        # creation to add repeaters. It can only be used on blocks and cannot be added to standard-cells. See the padding attributes on the base_cell to add extra space to standard-cells.
+  place_halo_top(inst)  # coord, read-only, default={}, indices={}
+                        # Specifies an extra halo of space along the top edges of the inst that should not be used during placement.  This area can still be used later during optimization and clock tree creation
+                        # to add repeaters. It can only be used on blocks and cannot be added to standard-cells. See the padding attributes on the base_cell to add extra space to standard-cells.
+  place_status(inst)    # enum {unplaced placed fixed cover soft_fixed}, read/write, default=unplaced, indices={}
+                        # This attribute is the placement status of an instance during placement and optimization. The placer will look at both place_status and place_status_cts and use the more restrictive
+                        # value.  When this attribute is explicitly set by the user, it will reset the place_status_cts attribute so the user intent has precedence.
+                        # Supported values:
+                        # unplaced        # Unconstrained
+                        # placed          # Is placed but can be moved
+                        # soft_fixed      # Is fixed, but can move a short distance to legalize it
+                        # fixed           # Is fixed and can only be moved by the user, will not be moved by placement or optimization commands.
+                        # cover           # Is fixed and cannot be moved by any commands, you must change the place_status to move it.
+  place_status_cts(inst)
+                        # enum {unset fixed soft_fixed}, read/write, default=unset, indices={}
+                        # This attribute is the CTS placement status of an instance during placement and optimization. The placer will look at both place_status and place_status_cts and use the more restrictive
+                        # value.
+                        # Supported values:
+                        # unset           # Unconstrained
+                        # soft_fixed      # For future use
+                        # fixed           # Cannot be moved
+  place_status_effective(inst)
+                        # enum {unplaced placed fixed cover soft_fixed}, read-only, default={}, indices={}
+                        # This attribute is the effective placement status for the instance. It is the worst case of the instance place_status, instance place_status_cts, and hinst parent read only attribute
+                        # (closest hinst above that is not set to none). See place_status for the description of possible values.
+  place_halo_bottom(partition)
+                        # coord, read/write, default=no_value, indices={}
+                        # Specifies extra spacing around the partition that should not be used for placement
+  place_halo_left(partition)
+                        # coord, read/write, default=no_value, indices={}
+                        # Specifies extra spacing around the partition that should not be used for placement
+  place_halo_right(partition)
+                        # coord, read/write, default=no_value, indices={}
+                        # Specifies extra spacing around the partition that should not be used for placement
+  place_halo_top(partition)
+                        # coord, read/write, default=no_value, indices={}
+                        # Specifies extra spacing around the partition that should not be used for placement
+  place_status(port)    # enum {unplaced placed fixed cover}, read/write, default=unplaced, indices={}
+                        # Placement Status of terminal (not for base_cell terms)
+  cts_exit_if_no_placeable_area(root)
+                        # bool, read/write, default=true, indices={}
+                        # Specifies that CTS should exit if the design has zero placeable area.
+                        # Setting this attribute may be useful to temporarily work-around problems with row
+                        # definition and/or blockages causing placeable area to be zero.
+                        # Valid values: true false
+
+  cts_flexible_htree_placement_legalization_effort(root)
+                        # string, read/write, default=low, indices={}
+                        # The legalization effort for finding placement unblocked points on the synthesis grid for flexible H-trees. High placement legalization effort can avoid having to relax placement
+                        # constraints when implementing H-trees but may lead to increased runtime.
+                        # Valid values: low, high (default low)
+  dft_enable_flop_placement_in_test_point_insertion(root)
+                        # bool, read/write, default=false, indices={}
+                        # Enable physical placement of testpoint flop during testpoint insertion. Requires MOD400 license.
+  eco_refine_place(root)
+                        # bool, read/write, default=true, indices={}
+                        # Refine placement after ECO
+  floorplan_cut_off_place_blockage_outside_die(root)
+                        # bool, read/write, default=true, indices={}
+                        # When creating placement blockages, will cut the part outside of die and snap it by default.
+  floorplan_finfet_placement_grid(root)
+                        # rect, read-only, default=0.0 0.0 0.0 0.0, indices={}
+                        # The finfet_placement grid {x_origin y_origin x_pitch y_pitch}. The x _origin y_origin is lower left corner of die box (the design .boundary). The x_pitch is the pitch of lowest vertical
+                        # metal layer and separates the vertical grid lines. The y_pitch is FinFET pitch as defined in LEF and separates the horizontal grid lines.
+  floorplan_move_preplaced_std_cell_only(root)
+                        # bool, read/write, default=false, indices={}
+                        # Specify only pre-placed std cells move with constraint modules at the same time.
+  floorplan_placement_grid(root)
+                        # rect, read-only, default=0.0 0.0 0.0 0.0, indices={}
+                        # The placement grid {x_origin y_origin x_pitch y_pitch}. The x_origin y_origin is lower left corner of die box (the design .boundary). The x_pitch is the pitch of lowest  vertical metal
+                        # layer and separates the vertical grid lines. The y_pitch is pitch of lowest horizontal metal layer and separates the horizontal grid lines.
+  floorplan_snap_place_blockage_grid(root)
+                        # enum {manufacturing inst user_define}, read/write, default=inst, indices={}
+                        # Specify the placement blockage snap rules. The default is inst.
+  floorplan_snap_place_blockage_type(root)
+                        # enum {closest upsize sequential}, read/write, default=closest, indices={}
+                        # Specify the snapping type.
+  generate_special_via_hookup_preplace_fix(root)
+                        # int, read/write, default=0, indices={}
+                        # Enhance hookup via generation runtime
+  oa_inst_placed_if_none(root)
+                        # bool, read/write, default=true, indices={}
+                        # Whether to map OA Placement status oacNonePlacementStatus of an instance to Placed(true)/ Unplaced(false). 
+  place_3d_use_existing_bump_tsv(root)
+                        # bool, read/write, default=false, indices={}
+                        # reuse pre-placed bumps or TSVs
+  place_blockages(root)
+                        # place_blockage*, read-only, default={}, indices={}
+                        # Short-cut for [get_db current_design .place_blockages]
+  place_cell_edge_spacing(root)
+                        # string, read-only, default={}, indices={}
+                        # List of cell edge-type spacing values from LEF CELLEDGESPACINGTABLE or OA techfile that affects the placer. It specifies the min-spacing between different edge-types of std-cells, in a
+                        # list format: {cell_edge_type1 cell_edge_type2 spacing}. The edge-type names match the base_cell's right_edge_type and left_edge_type attribute values.
+  place_design_enable_3d(root)
+                        # bool, read/write, default=false, indices={}
+                        # enable 3d placement
+  place_design_floorplan_mode(root)
+                        # bool, read/write, default=false, indices={}
+                        # run placement in floorplan mode
+  place_design_integrity_ir_fix_effort(root)
+                        # enum {low medium high}, read/write, default=medium, indices={}
+                        # set power integrity placement IR fixing effort
+  place_design_refine_macro(root)
+                        # bool, read/write, default=false, indices={}
+                        # specify whether to run refine_macro_place after place_design -concurrent_macro
+  place_design_refine_place(root)
+                        # bool, read/write, default=true, indices={}
+                        # if set to false, calls to refinePlace from other apps (such as place_opt_design, opt_design) will not run refinePlace
+  place_detail_activity_power_driven(root)
+                        # bool, read/write, default=false, indices={}
+  place_detail_allow_border_pin_abut(root)
+                        # bool, read/write, default=false, indices={}
+                        # allow instance abut with its neighbors when it has pins near by the cell boundary
+  place_detail_allow_single_height_row_symmetry_x(root)
+                        # string, read/write, default={}, indices={}
+                        # allow single height row to be symmetryX
+  place_detail_check_cut_spacing(root)
+                        # bool, read/write, default=false, indices={}
+                        # Check via cut spacing during DRC checking
+  place_detail_check_inst_space_group(root)
+                        # bool, read/write, default=false, indices={}
+                        # check inst space group
+  place_detail_check_route(root)
+                        # bool, read/write, default=false, indices={}
+                        # do DRV checks against FIXED wires during legalization, along with preroutes
+  place_detail_color_aware_legal(root)
+                        # bool, read/write, default=false, indices={}
+                        # enable adjacent cell color conflict check in legalization
+  place_detail_context_aware_legal(root)
+                        # enum* {none all optional required user ignore_soft}, read/write, default=all, indices={}
+                        # specify the types of cell context rules the placer needs to honor. The argument values [optional, required, user ignore_soft] can be used separately or combined, but they are exclusive
+                        # to all | none (default=all)
+  place_detail_eco_max_distance(root)
+                        # double, read/write, default=0.0, indices={}
+                        # specify max distance (in micron) for refinePlace ECO mode
+  place_detail_eco_priority_insts(root)
+                        # enum {placed fixed eco}, read/write, default=placed, indices={}
+                        # select instance priority for refinePlace ECO mode
+  place_detail_fixed_shifter(root)
+                        # bool, read/write, default=false, indices={}
+                        # mark shifters FIXED once placed
+  place_detail_honor_inst_pad(root)
+                        # bool, read/write, default=false, indices={}
+                        # honor padding from set_inst_padding in detail placement
+  place_detail_io_pin_blockage(root)
+                        # bool, read/write, default=false, indices={}
+                        # ioPins from top-level are treated as pre-routes during DRV checks     in legalization
+  place_detail_ir_aware_max_drive_strength(root)
+                        # double, read/write, default=0.0, indices={}
+  place_detail_irdrop_aware_effort(root)
+                        # enum {none low medium high}, read/write, default=none, indices={}
+                        # selects which IR drop optimization effort level to use during refinePlace
+  place_detail_irdrop_aware_timing_effort(root)
+                        # enum {none standard high}, read/write, default=high, indices={}
+                        # selects which timing effort level to use during refinePlace
+  place_detail_irdrop_region_number(root)
+                        # int, read/write, default=100, indices={}
+                        # value for debug_irdrop -nregion in native API
+  place_detail_legalization_inst_gap(root)
+                        # int, read/write, default=0, indices={}
+                        # minimum gap between instances (unit sites)
+  place_detail_m3_stripe_push_down(root)
+                        # int, read/write, default=-1, indices={}
+                        # Width threshold in site-units for 'virtual' push-down of M3 stripe to M2 for M1 pin-access. Value of 0 means all M3 stripes will be pushed-down.
+  place_detail_m3_stripe_shrink(root)
+                        # int, read/write, default=0, indices={}
+                        # Shrink the virtual M2 stripe (see spgM3StripePushDown) by given total site units, splitting value to each side, starting on left. e.g. value of 1 shrinks by 1 site on left, 2 shrinks by
+                        # 1 site on each side, value of 3 shrinks 2 sites on left and 1 on right.
+  place_detail_max_shifter_column_depth(root)
+                        # double, read/write, default=9999.0, indices={}
+                        # maximum distance from vertical power domain boundary that a shifter can be placed
+  place_detail_max_shifter_depth(root)
+                        # double, read/write, default=9999.0, indices={}
+                        # maximum distance from a horizontal or vertical power domain boundary that a shifter can be placed
+  place_detail_max_shifter_row_depth(root)
+                        # double, read/write, default=9999.0, indices={}
+                        # maximum distance from a horizontal power domain bounary that a shifter can be placed
+  place_detail_no_filler_without_implant(root)
+                        # bool, read/write, default=false, indices={}
+                        # there is no cell which  has no implant obs
+  place_detail_pad_fixed_insts(root)
+                        # bool, read/write, default=false, indices={}
+                        # honor cell-padding for FIXED instances in refinePlace
+  place_detail_pad_physical_cells(root)
+                        # bool, read/write, default=false, indices={}
+                        # padding overlap with physcial cells would be honored
+  place_detail_pgftv_insertion_cell_list(root)
+                        # string, read/write, default={}, indices={}
+                        # Specify list of cells as PG FTV cells
+  place_detail_preroute_as_obs(root)
+                        # string, read/write, default={}, indices={}
+                        # specify layers on which preroute are taken as OBS
+  place_detail_preserve_routing(root)
+                        # bool, read/write, default=true, indices={}
+                        # do not delete routed wires during refinePlace
+  place_detail_remove_affected_routing(root)
+                        # bool, read/write, default=false, indices={}
+                        # delete only wires whose nets were touched due to moved cells
+  place_detail_swap_eeq_cells(root)
+                        # bool, read/write, default=false, indices={}
+                        # replace master cells by its EEQ cell during legalization, to keep max-dist move low
+  place_detail_use_check_drc(root)
+                        # bool, read/write, default=false, indices={}
+                        # Use FGC based DRC engine in legalization
+  place_detail_use_diffusion_transition_fill(root)
+                        # bool, read/write, default=false, indices={}
+                        # insert OD transition filler in 1X gap
+  place_detail_use_gate_array_filler_groups(root)
+                        # bool, read/write, default=false, indices={}
+                        # filler cell insts will only be replaced by logic insts that belong to same GA groups.
+  place_detail_use_no_diffusion_one_site_filler(root)
+                        # bool, read/write, default=false, indices={}
+                        # override -fillerGapMinGap to 0 and all source-drain spacing rule to 1 site during legalizing
+  place_detail_wire_length_opt_effort(root)
+                        # enum {none medium high}, read/write, default=medium, indices={}
+                        # selects which wire-length optimization effort level to use during refinePlace
+  place_global_activity_power_driven(root)
+                        # enum {false true}, read/write, default=false, indices={}
+                        # identifies and constrains power-critical nets to reduce switching power
+  place_global_activity_power_driven_effort(root)
+                        # enum {standard high}, read/write, default=standard, indices={}
+                        # -place_global_activity_power_driven_effort mode
+  place_global_align_macro(root)
+                        # bool, read/write, default=true, indices={}
+                        # enable mixed-placer to align nearby same-size macros during global placement
+  place_global_allow_3d_stack(root)
+                        # bool, read/write, default=false, indices={}
+  place_global_auto_blockage_in_channel(root)
+                        # enum {none soft partial}, read/write, default=partial, indices={}
+                        # Placement will (temporarily) block channels between areas with limited routing capacity
+  place_global_clock_gate_aware(root)
+                        # bool, read/write, default=true, indices={}
+                        # find better placement for clock gating elements towards the center of gravity for fanout
+  place_global_clock_power_driven(root)
+                        # bool, read/write, default=true, indices={}
+                        # clock power driven
+  place_global_clock_power_driven_effort(root)
+                        # enum {low standard high}, read/write, default=low, indices={}
+                        # -place_global_clock_power_driven_effort mode
+  place_global_cong_effort(root)
+                        # enum {low medium high extreme auto}, read/write, default=auto, indices={}
+                        # level of effort for congestion driven global placer
+  place_global_cpg_effort(root)
+                        # enum {low medium high extreme}, read/write, default=low, indices={}
+                        # level of effort for CPG
+  place_global_cpg_file(root)
+                        # string, read/write, default={}, indices={}
+  place_global_enable_advanced_pipeline(root)
+                        # bool, read/write, default=false, indices={}
+  place_global_enable_distributed_place(root)
+                        # bool, read/write, default=false, indices={}
+                        # enable distributed placement platform
+  place_global_ignore_scan(root)
+                        # enum {true 1 false 0 auto}, read/write, default=true, indices={}
+                        # ignore scan net during placement
+  place_global_ignore_spare(root)
+                        # bool, read/write, default=false, indices={}
+                        # discard spare cell connections during global placement
+  place_global_max_density(root)
+                        # double, read/write, default=-1.0, indices={}
+                        # placement strives to not let density exceed given value, in any part of design
+  place_global_module_aware_spare(root)
+                        # bool, read/write, default=false, indices={}
+                        # Spare insts are placed randomly along with the containing module's insts
+  place_global_module_padding(root)
+                        # string, read/write, default={}, indices={}
+                        # define the padding factor for the given module to reduce the local density and congestion
+  place_global_place_io_pins(root)
+                        # bool, read/write, default=false, indices={}
+                        # place IO Pins concurrently with std.cell placement, and do layer assignment
+  place_global_reorder_scan(root)
+                        # bool, read/write, default=true, indices={}
+                        # turn on reorder scan during placement
+  place_global_soft_guide_strength(root)
+                        # enum {low medium high}, read/write, default=low, indices={}
+                        # level of effort for user definded softGuide for global placer
+  place_global_timing_effort(root)
+                        # enum {medium high}, read/write, default=medium, indices={}
+                        # level of effort for timing driven global placer
+  place_global_uniform_density(root)
+                        # enum {false true}, read/write, default=false, indices={}
+                        # enable even cell distribution for designs with less than 70% utilization
+  place_hard_fence(root)
+                        # bool, read/write, default=true, indices={}
+                        # honor fence and region constraints in refinePlace
+  place_hierarchical_flow(root)
+                        # bool, read/write, default=false, indices={}
+                        # enable hierarchical pin assignment flow
+  place_opt_post_place_tcl(root)
+                        # string, read/write, default={}, indices={}
+                        # a tcl script to be sourced after initial placement and before preCTS optimization in place_opt_design
+  place_opt_run_global_place(root)
+                        # enum {none seed full}, read/write, default=full, indices={}
+                        # place opt run global place
+  place_sdp_clock_location(root)
+                        # string, read/write, default=center, indices={}
+                        # ICG cell location
+  place_sdp_disable_extend_core(root)
+                        # bool, read/write, default=true, indices={}
+                        # disable the extended core flag
+  place_sdp_honor_dont_use(root)
+                        # bool, read/write, default=false, indices={}
+                        # honor dont_use on base_cells during EEQ swapping in SDP legalization
+  place_sdp_honor_orient(root)
+                        # bool, read/write, default=false, indices={}
+                        # honor user specified orient during legalization
+  place_sdp_legalization(root)
+                        # enum {NONE SW SE NW NE AUTO}, read/write, default=NONE, indices={}
+                        # Specify fixed corner of sdp box during legalizing sdp instance
+  place_sdp_legalization_effort(root)
+                        # enum {low medium high}, read/write, default=low, indices={}
+                        # Specifies the legalization effort in placing SDP groups
+  place_sdp_max_move_distance(root)
+                        # double, read/write, default=0.0, indices={}
+                        # max sdp group move distance, default is half perimeter of the core box
+  place_sdp_num_column(root)
+                        # int, read/write, default=2, indices={}
+                        # number of column for sdp group
+  place_sdp_place_report(root)
+                        # string, read/write, default={}, indices={}
+                        # Output a detailed sdp placement data. Use empty string to reset to no output
+  place_sdp_pre_fixed_cells_blockage_direction(root)
+                        # enum* {NONE X Y}, read/write, default=NONE, indices={}
+                        # Specify the direction when covering preplaced std cells using placement blockages
+  place_spare_update_timing_graph(root)
+                        # bool, read/write, default=true, indices={}
+                        # update timing graph during place_spare_modules
+  proto_design_place_macro(root)
+                        # bool, read/write, default=true, indices={}
+                        # control if do macro placement in plan_design
+  report_place_density_map_grid_size(root)
+                        # int, read/write, default=10, indices={}
+                        # specify the value (in row-height) of side of square grid for density calculations.
+  report_place_density_map_grid_unit(root)
+                        # double, read/write, default=50.0, indices={}
+                        # specify the value (in micron) of side of square grid for density calculations.
+  report_place_density_map_ignore_block(root)
+                        # bool, read/write, default=false, indices={}
+  report_place_density_map_ignore_filler(root)
+                        # bool, read/write, default=false, indices={}
+  report_place_density_map_threshold(root)
+                        # double, read/write, default=0.75, indices={}
+                        # threshold value over which the densities must be reported.
+  is_placed(sdp)        # bool, read-only, default={}, indices={}
+                        # Specifies if the data path is placed. This attribute is only available when .is_top = 1.
+    Type 'help <obj_type> <attribute_name>' to get full description of object attribute
+
+@innovus 12> help place_inst
+Command: place_inst:
+
+Usage: place_inst [-help] <inst> <location> [{r0 r90 r180 r270 mx mx90 my my90}] [{ -fixed  | -placed  | -soft_fixed  }]
+
+-help                                  # Prints out the command usage
+<inst>                                 # instance name ((inst), required)
+<location>                             # coordinate of new origin (point, required)
+{r0 r90 r180 r270 mx mx90 my my90}     # new orientation (enum, optional)
+-fixed                                 # mark instance as fixed (bool, optional)
+-placed                                # mark instance as placed (bool, optional)
+-soft_fixed                            # mark instance as softFixed (bool, optional)
+
+
+
+@innovus 13> create_placement_blockage
+invalid command name "create_placement_blockage"
+invalid command name "create_placement_blockage"
+@innovus 14> create_route_blockage
+
+Usage: create_route_blockage [-help] [-inst <name>] [-mask <integer>] [-no_wrong_way] [-pushdown] { -cover | -polygon {{x1 y1} {x2 y2}...} | -rects {{lx1 ly1 ux1 uy1} {lx2 ly2 ux2 uy2}...} } [-except_pg_nets | -pg_nets | -partial <integer>] [-spacing <double> | -design_rule_width <double>] [-fills | -except_fill ] [-name <blk> | -use_prefix ] [ [[-layers <layer+>] [-all {cut route drc_region trim_metal}]]]
+
+**ERROR: (IMPTCM-32):	Wrong number of arguments specified for command "create_route_blockage".
+
+
+@innovus 15> create_place_blockage
+
+Usage: create_place_blockage [-help] [-pushdown] { { [ -polygon {{x1 y1} {x2 y2}...} | -rects {{lx1 ly1 ux1 uy1} {lx2 ly2 ux2 uy2}...} | -all_partitions | -all_macros ] [-inst <inst> | -hinst <hinst>] } [-name <string> | -use_prefix ] [{-type {hard soft partial macro_only}} [-density <integer>] [-exclude_flops ]] [-no_cut_by_core ] [-snap_to_site ] } [ {-inst <inst> | -hinst <hinst> | -all_partitions | -all_macros } [-cover ] [-inner_ring_by_side {<left> <bottom> <right> <top>} | -inner_ring_by_edge {<edge1> <edge2> ...}] [-outer_ring_by_side {<left> <bottom> <right> <top>} | -outer_ring_by_edge {<edge1> <edge2> ...}] ]
+
+**ERROR: (IMPTCM-32):	Wrong number of arguments specified for command "create_place_blockage".
+
+
+@innovus 16> help @innovus 15> create_place_blockage
+
+Usage: help [-help] <pattern1> [<pattern2>] [-category <string>] [-detail  | -summary ] [-command  | -attribute  | -obj  | -message ]
+
+  
+**ERROR: (IMPTCM-48):	"create_place_blockage" is not a legal option for command "help". Either the current option or an option prior to it is not specified correctly.
+  
+@innovus 17> 
+
+@innovus 17> Usage: create_place_blockage [-help] [-pushdown] { { [ -polygon {{x1 y1} {x2 y2}...} | -rects {{lx1 ly1 ux1 uy1} {lx2 ly2 ux2 uy2}...} | -all_partitions | -all_macros ] [-inst <inst> | -hinst <hinst [1G>] } [-name <string> | -use_prefix ] [{-type {hard soft partial macro_only}} [-density <integer>] [-exclude_flops ]] [-no_cut_by_core ] [-snap_to_site ] } [ {-inst <inst> | -hinst <hinst> | -all_partitions | -al [1Gl_macros } [-cover ] [-inner_ring_by_side {<left> <bottom> <right> <top>} | -inner_ring_by_edge {<edge1> <edge2> ...}] [-outer_ring_by_side {<left> <bottom> <right> <top>} | -outer_ring_by_edge {<edge1> <edge2>  [1G...}] ]
+Usage: create_place_blockage [-help] [-pushdown] { { [ -polygon {{x1 y1} {x2 y2}...} | -rects {{lx1 ly1 ux1 uy1} {lx2 ly2 ux2 uy2}...} | -all_partitions | -all_macros ] [-inst <inst> | -hinst <hinst>] } [-name <string> | -use_prefix ] [{-type {hard soft partial macro_only}} [-density <integer>] [-exclude_flops ]] [-no_cut_by_core ] [-snap_to_site ] } [ {-inst <inst> | -hinst <hinst> | -all_partitions | -all_macros } [-cover ] [-inner_ring_by_side {<left> <bottom> <right> <top>} | -inner_ring_by_edge {<edge1> <edge2> ...}] [-outer_ring_by_side {<left> <bottom> <right> <top>} | -outer_ring_by_edge {<edge1> <edge2> ...}] ]
+invalid command name "-help"
+invalid command name "-help"
+@innovus 18> 
+
+@innovus 18> **ERROR: (IMPTCM-32):Wrong number of arguments specified for command "create_place_blockage".
+**ERROR: (IMPTCM-32):Wrong number of arguments specified for command "create_place_blockage".
+extra characters after close-quote
+extra characters after close-quote
+@innovus 19> 
+
+@innovus 16> 
+@innovus 19> @innovus 16> 
+invalid command name "@innovus"
+invalid command name "@innovus"
+@innovus 20> 
+--------------------------------------------------------------------------------
+Exiting Innovus on Fri Oct 10 23:27:59 2025
+  Total CPU time:     0:02:27
+  Total real time:    0:36:19
+  Peak memory (main): 3069.50MB
+
+
+*** Memory Usage v#1 (Current mem = 3069.352M, initial mem = 948.586M) ***
+*** Message Summary: 148 warning(s), 7 error(s)
+
+--- Ending "Innovus" (totcpu=0:02:24, real=0:36:17, mem=3069.4M) ---
